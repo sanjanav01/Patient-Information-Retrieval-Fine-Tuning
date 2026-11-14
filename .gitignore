@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.env
+.DS_Store
+
+# Source pages are not redistributed; keep the URLs and the chunking script instead
+data/raw/*
+!data/raw/sample_placeholder.md
+!data/raw/README.md
+
+# Model checkpoints and large outputs live in Google Drive, not in git
+checkpoints/
+models/
+results/ranks_*.jsonl
