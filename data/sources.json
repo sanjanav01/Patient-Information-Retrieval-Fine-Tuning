@@ -1,0 +1,402 @@
+[
+  {
+    "id": "pcos_guideline",
+    "layer": "hub",
+    "url": "https://doi.org/10.1093/humrep/dead156",
+    "fetched_from": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10477934/fullTextXML",
+    "source": "Teede et al. (2023). Recommendations from the 2023 International Evidence-based Guideline for the Assessment and Management of Polycystic Ovary Syndrome. Human Reproduction 38(9). CC BY-NC 4.0",
+    "n_recommendations": 257
+  },
+  {
+    "id": "owh_a_z_topics_acne",
+    "layer": "neighbour",
+    "url": "https://www.womenshealth.gov/a-z-topics/acne",
+    "title": "Acne",
+    "words": 2180,
+    "selected_by": "index: acne"
+  },
+  {
+    "id": "owh_a_z_topics_birth_control_methods",
+    "layer": "neighbour",
+    "url": "https://www.womenshealth.gov/a-z-topics/birth-control-methods",
+    "title": "Birth control methods",
+    "words": 3045,
+    "selected_by": "seed"
+  },
+  {
+    "id": "owh_a_z_topics_depression",
+    "layer": "neighbour",
+    "url": "https://www.womenshealth.gov/a-z-topics/depression",
+    "title": "Depression",
+    "words": 2188,
+    "selected_by": "seed"
+  },
+  {
+    "id": "owh_a_z_topics_diabetes",
+    "layer": "neighbour",
+    "url": "https://www.womenshealth.gov/a-z-topics/diabetes",
+    "title": "Diabetes",
+    "words": 2365,
+    "selected_by": "index: diabetes"
+  },
+  {
+    "id": "owh_a_z_topics_endometriosis",
+    "layer": "neighbour",
+    "url": "https://www.womenshealth.gov/a-z-topics/endometriosis",
+    "title": "Endometriosis",
+    "words": 1882,
+    "selected_by": "index: endometriosis"
+  },
+  {
+    "id": "owh_a_z_topics_hashimotos_disease",
+    "layer": "neighbour",
+    "url": "https://www.womenshealth.gov/a-z-topics/hashimotos-disease",
+    "title": "Hashimoto's disease",
+    "words": 1271,
+    "selected_by": "index: hashimoto's disease"
+  },
+  {
+    "id": "owh_a_z_topics_infertility",
+    "layer": "neighbour",
+    "url": "https://www.womenshealth.gov/a-z-topics/infertility",
+    "title": "Infertility",
+    "words": 2740,
+    "selected_by": "seed"
+  },
+  {
+    "id": "owh_a_z_topics_insomnia",
+    "layer": "neighbour",
+    "url": "https://www.womenshealth.gov/a-z-topics/insomnia",
+    "title": "Insomnia",
+    "words": 3083,
+    "selected_by": "seed"
+  },
+  {
+    "id": "owh_a_z_topics_irritable_bowel_syndrome",
+    "layer": "neighbour",
+    "url": "https://www.womenshealth.gov/a-z-topics/irritable-bowel-syndrome",
+    "title": "Irritable bowel syndrome",
+    "words": 1235,
+    "selected_by": "index: irritable bowel syndrome (ibs)"
+  },
+  {
+    "id": "owh_a_z_topics_ovarian_cysts",
+    "layer": "neighbour",
+    "url": "https://www.womenshealth.gov/a-z-topics/ovarian-cysts",
+    "title": "Ovarian cysts",
+    "words": 1592,
+    "selected_by": "seed"
+  },
+  {
+    "id": "owh_a_z_topics_polycystic_ovary_syndrome",
+    "layer": "neighbour",
+    "url": "https://www.womenshealth.gov/a-z-topics/polycystic-ovary-syndrome",
+    "title": "Polycystic ovary syndrome",
+    "words": 2227,
+    "selected_by": "seed"
+  },
+  {
+    "id": "owh_a_z_topics_thyroid_disease",
+    "layer": "neighbour",
+    "url": "https://www.womenshealth.gov/a-z-topics/thyroid-disease",
+    "title": "Thyroid disease",
+    "words": 3087,
+    "selected_by": "seed"
+  },
+  {
+    "id": "owh_healthy_eating_how_eat_health_heart_healthy_eating",
+    "layer": "neighbour",
+    "url": "https://www.womenshealth.gov/healthy-eating/how-eat-health/heart-healthy-eating",
+    "title": "Heart-healthy eating",
+    "words": 1972,
+    "selected_by": "index: heart-healthy eating"
+  },
+  {
+    "id": "owh_healthy_weight_weight_fertility_and_pregnancy",
+    "layer": "neighbour",
+    "url": "https://www.womenshealth.gov/healthy-weight/weight-fertility-and-pregnancy",
+    "title": "Weight, fertility, and pregnancy",
+    "words": 820,
+    "selected_by": "seed"
+  },
+  {
+    "id": "owh_heart_disease_and_stroke_heart_disease_heart_disease_risk_factors_health_conditions",
+    "layer": "neighbour",
+    "url": "https://www.womenshealth.gov/heart-disease-and-stroke/heart-disease/heart-disease-risk-factors/health-conditions",
+    "title": "Heart disease risk factors you can control: Health conditions",
+    "words": 2287,
+    "selected_by": "seed"
+  },
+  {
+    "id": "owh_menstrual_cycle_period_problems",
+    "layer": "neighbour",
+    "url": "https://www.womenshealth.gov/menstrual-cycle/period-problems",
+    "title": "Period problems",
+    "words": 2736,
+    "selected_by": "seed"
+  },
+  {
+    "id": "owh_menstrual_cycle_your_menstrual_cycle_and_your_health",
+    "layer": "neighbour",
+    "url": "https://www.womenshealth.gov/menstrual-cycle/your-menstrual-cycle-and-your-health",
+    "title": "Your menstrual cycle and your health",
+    "words": 1173,
+    "selected_by": "seed"
+  },
+  {
+    "id": "owh_mental_health_good_mental_health_sleep_and_your_health",
+    "layer": "neighbour",
+    "url": "https://www.womenshealth.gov/mental-health/good-mental-health/sleep-and-your-health",
+    "title": "Sleep and your health",
+    "words": 1528,
+    "selected_by": "index: sleep and your health"
+  },
+  {
+    "id": "owh_mental_health_good_mental_health_stress_and_your_health",
+    "layer": "neighbour",
+    "url": "https://www.womenshealth.gov/mental-health/good-mental-health/stress-and-your-health",
+    "title": "Stress and your health",
+    "words": 1940,
+    "selected_by": "index: stress and your health"
+  },
+  {
+    "id": "owh_mental_health_mental_health_conditions_anxiety_disorders",
+    "layer": "neighbour",
+    "url": "https://www.womenshealth.gov/mental-health/mental-health-conditions/anxiety-disorders",
+    "title": "Anxiety disorders",
+    "words": 2254,
+    "selected_by": "index: anxiety disorders"
+  },
+  {
+    "id": "owh_mental_health_mental_health_conditions_eating_disorders_anorexia_nervosa",
+    "layer": "neighbour",
+    "url": "https://www.womenshealth.gov/mental-health/mental-health-conditions/eating-disorders/anorexia-nervosa",
+    "title": "Anorexia nervosa",
+    "words": 1684,
+    "selected_by": "index: anorexia nervosa"
+  },
+  {
+    "id": "owh_mental_health_mental_health_conditions_eating_disorders_binge_eating_disorder",
+    "layer": "neighbour",
+    "url": "https://www.womenshealth.gov/mental-health/mental-health-conditions/eating-disorders/binge-eating-disorder",
+    "title": "Binge eating disorder",
+    "words": 1625,
+    "selected_by": "index: binge eating disorder"
+  },
+  {
+    "id": "owh_mental_health_mental_health_conditions_eating_disorders_bulimia_nervosa",
+    "layer": "neighbour",
+    "url": "https://www.womenshealth.gov/mental-health/mental-health-conditions/eating-disorders/bulimia-nervosa",
+    "title": "Bulimia nervosa",
+    "words": 1675,
+    "selected_by": "index: bulimia nervosa"
+  },
+  {
+    "id": "owh_mental_health_mental_health_conditions_postpartum_depression",
+    "layer": "neighbour",
+    "url": "https://www.womenshealth.gov/mental-health/mental-health-conditions/postpartum-depression",
+    "title": "Postpartum depression",
+    "words": 1691,
+    "selected_by": "index: depression during and after pregnancy"
+  },
+  {
+    "id": "owh_getting_active_how_be_active_health",
+    "layer": "neighbour",
+    "url": "https://www.womenshealth.gov/getting-active/how-be-active-health",
+    "title": "How to be active for health",
+    "words": 1234,
+    "selected_by": "child of /getting-active"
+  },
+  {
+    "id": "owh_getting_active_physical_activity_menstrual_cycle",
+    "layer": "neighbour",
+    "url": "https://www.womenshealth.gov/getting-active/physical-activity-menstrual-cycle",
+    "title": "Physical activity and your menstrual cycle",
+    "words": 604,
+    "selected_by": "child of /getting-active"
+  },
+  {
+    "id": "owh_getting_active_physical_activity_all_women",
+    "layer": "neighbour",
+    "url": "https://www.womenshealth.gov/getting-active/physical-activity-all-women",
+    "title": "Physical activity for all women",
+    "words": 861,
+    "selected_by": "child of /getting-active"
+  },
+  {
+    "id": "owh_getting_active_physical_activity_safety",
+    "layer": "neighbour",
+    "url": "https://www.womenshealth.gov/getting-active/physical-activity-safety",
+    "title": "Stay safe during physical activity",
+    "words": 734,
+    "selected_by": "child of /getting-active"
+  },
+  {
+    "id": "owh_healthy_eating_healthy_eating_and_women",
+    "layer": "neighbour",
+    "url": "https://www.womenshealth.gov/healthy-eating/healthy-eating-and-women",
+    "title": "Healthy eating and women",
+    "words": 2336,
+    "selected_by": "child of /healthy-eating"
+  },
+  {
+    "id": "owh_healthy_eating_how_eat_health_vitamins_and_minerals_women",
+    "layer": "neighbour",
+    "url": "https://www.womenshealth.gov/healthy-eating/how-eat-health/vitamins-and-minerals-women",
+    "title": "Vitamins and minerals for women",
+    "words": 1474,
+    "selected_by": "child of /healthy-eating"
+  },
+  {
+    "id": "owh_healthy_eating_how_eat_health_food_labels",
+    "layer": "neighbour",
+    "url": "https://www.womenshealth.gov/healthy-eating/how-eat-health/food-labels",
+    "title": "Food labels",
+    "words": 558,
+    "selected_by": "child of /healthy-eating"
+  },
+  {
+    "id": "owh_healthy_eating_food_allergies_and_sensitivities_food_allergies",
+    "layer": "neighbour",
+    "url": "https://www.womenshealth.gov/healthy-eating/food-allergies-and-sensitivities/food-allergies",
+    "title": "Food allergies",
+    "words": 864,
+    "selected_by": "child of /healthy-eating"
+  },
+  {
+    "id": "owh_healthy_eating_food_allergies_and_sensitivities_lactose_intolerance",
+    "layer": "neighbour",
+    "url": "https://www.womenshealth.gov/healthy-eating/food-allergies-and-sensitivities/lactose-intolerance",
+    "title": "Lactose intolerance",
+    "words": 905,
+    "selected_by": "child of /healthy-eating"
+  },
+  {
+    "id": "owh_healthy_weight_weight_and_obesity",
+    "layer": "neighbour",
+    "url": "https://www.womenshealth.gov/healthy-weight/weight-and-obesity",
+    "title": "Weight and obesity",
+    "words": 2106,
+    "selected_by": "child of /healthy-weight"
+  },
+  {
+    "id": "owh_healthy_weight_underweight",
+    "layer": "neighbour",
+    "url": "https://www.womenshealth.gov/healthy-weight/underweight",
+    "title": "Underweight",
+    "words": 1162,
+    "selected_by": "child of /healthy-weight"
+  },
+  {
+    "id": "owh_healthy_weight_weight_loss_and_women",
+    "layer": "neighbour",
+    "url": "https://www.womenshealth.gov/healthy-weight/weight-loss-and-women",
+    "title": "Weight loss and women",
+    "words": 1623,
+    "selected_by": "child of /healthy-weight"
+  },
+  {
+    "id": "owh_healthy_weight_tips_successful_weight_loss",
+    "layer": "neighbour",
+    "url": "https://www.womenshealth.gov/healthy-weight/tips-successful-weight-loss",
+    "title": "Tips for successful weight loss",
+    "words": 1845,
+    "selected_by": "child of /healthy-weight"
+  },
+  {
+    "id": "owh_heart_disease_and_stroke_heart_disease_heart_attack_and_women_heart_attack_symptoms",
+    "layer": "neighbour",
+    "url": "https://www.womenshealth.gov/heart-disease-and-stroke/heart-disease/heart-attack-and-women/heart-attack-symptoms",
+    "title": "Heart attack symptoms",
+    "words": 546,
+    "selected_by": "child of /heart-disease-and-stroke"
+  },
+  {
+    "id": "owh_heart_disease_and_stroke_heart_disease_heart_disease_and_women",
+    "layer": "neighbour",
+    "url": "https://www.womenshealth.gov/heart-disease-and-stroke/heart-disease/heart-disease-and-women",
+    "title": "Heart disease and women",
+    "words": 1185,
+    "selected_by": "child of /heart-disease-and-stroke/heart-disease"
+  },
+  {
+    "id": "owh_heart_disease_and_stroke_heart_disease_heart_attack_and_women",
+    "layer": "neighbour",
+    "url": "https://www.womenshealth.gov/heart-disease-and-stroke/heart-disease/heart-attack-and-women",
+    "title": "Heart attack and women",
+    "words": 1937,
+    "selected_by": "child of /heart-disease-and-stroke/heart-disease"
+  },
+  {
+    "id": "owh_heart_disease_and_stroke_heart_disease_heart_disease_prevention",
+    "layer": "neighbour",
+    "url": "https://www.womenshealth.gov/heart-disease-and-stroke/heart-disease/heart-disease-prevention",
+    "title": "Heart disease prevention",
+    "words": 704,
+    "selected_by": "child of /heart-disease-and-stroke/heart-disease"
+  },
+  {
+    "id": "owh_heart_disease_and_stroke_heart_disease_heart_attack_or_surgery_recovery_steps",
+    "layer": "neighbour",
+    "url": "https://www.womenshealth.gov/heart-disease-and-stroke/heart-disease/heart-attack-or-surgery-recovery-steps",
+    "title": "Heart attack or surgery recovery steps",
+    "words": 567,
+    "selected_by": "child of /heart-disease-and-stroke/heart-disease"
+  },
+  {
+    "id": "owh_heart_disease_and_stroke_heart_disease_heart_disease_risk_factors_behaviors",
+    "layer": "neighbour",
+    "url": "https://www.womenshealth.gov/heart-disease-and-stroke/heart-disease/heart-disease-risk-factors/behaviors",
+    "title": "Heart disease risk factors you can control: Behaviors",
+    "words": 994,
+    "selected_by": "child of /heart-disease-and-stroke/heart-disease"
+  },
+  {
+    "id": "owh_menopause_menopause_basics",
+    "layer": "neighbour",
+    "url": "https://www.womenshealth.gov/menopause/menopause-basics",
+    "title": "Menopause basics",
+    "words": 441,
+    "selected_by": "child of /menopause"
+  },
+  {
+    "id": "owh_menopause_menopause_symptoms_and_relief",
+    "layer": "neighbour",
+    "url": "https://www.womenshealth.gov/menopause/menopause-symptoms-and-relief",
+    "title": "Menopause symptoms and relief",
+    "words": 573,
+    "selected_by": "child of /menopause"
+  },
+  {
+    "id": "owh_menopause_menopause_treatment",
+    "layer": "neighbour",
+    "url": "https://www.womenshealth.gov/menopause/menopause-treatment",
+    "title": "Menopause treatment",
+    "words": 864,
+    "selected_by": "child of /menopause"
+  },
+  {
+    "id": "owh_menopause_hormone_therapy_safety",
+    "layer": "neighbour",
+    "url": "https://www.womenshealth.gov/menopause/hormone-therapy-safety",
+    "title": "Hormone therapy safety",
+    "words": 628,
+    "selected_by": "child of /menopause"
+  },
+  {
+    "id": "owh_mental_health_body_image_and_mental_health_body_image",
+    "layer": "neighbour",
+    "url": "https://www.womenshealth.gov/mental-health/body-image-and-mental-health/body-image",
+    "title": "Body image",
+    "words": 1699,
+    "selected_by": "child of /mental-health/body-image-and-mental-health"
+  },
+  {
+    "id": "owh_mental_health_body_image_and_mental_health_pregnancy_and_body_image",
+    "layer": "neighbour",
+    "url": "https://www.womenshealth.gov/mental-health/body-image-and-mental-health/pregnancy-and-body-image",
+    "title": "Pregnancy and body image",
+    "words": 644,
+    "selected_by": "child of /mental-health/body-image-and-mental-health"
+  }
+]

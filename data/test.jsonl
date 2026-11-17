@@ -1,5 +1,5 @@
-{"item_id": "t001", "type": "A", "topic": "menopause", "patient_id": "pt01", "question": "What is the difference between perimenopause and menopause?", "gold_passage_id": "p00_004"}
-{"item_id": "t002", "type": "B", "topic": "pcos", "patient_id": "pt01", "question": "My acne has been much worse this year. What could be behind it?", "gold_passage_id": "p00_000", "relevant_fact_id": "pt01_f1"}
-{"item_id": "t003", "type": "B", "topic": "menopause", "patient_id": "pt02", "question": "Why do I keep waking up in the middle of the night?", "gold_passage_id": "p00_005", "relevant_fact_id": "pt02_f1"}
-{"item_id": "t004", "type": "C", "topic": "pcos", "patient_id": "pt01", "question": "How is this hormonal condition diagnosed?", "gold_passage_id": "p00_001", "lure_passage_id": "p00_003"}
-{"item_id": "t005", "type": "A", "topic": "pcos", "patient_id": "pt02", "question": "Should someone with this hormonal condition be screened for depression or anxiety?", "gold_passage_id": "p00_002"}
+{"item_id": "t001", "type": "A", "topic": "menopause", "patient_id": "pt01", "question": "What is the difference between perimenopause and menopause?", "gold_passage_id": "sample_placeholder_004"}
+{"item_id": "t002", "type": "B", "topic": "pcos", "patient_id": "pt01", "question": "My acne has been much worse this year. What could be behind it?", "gold_passage_id": "sample_placeholder_000", "relevant_fact_id": "pt01_f1"}
+{"item_id": "t003", "type": "B", "topic": "menopause", "patient_id": "pt02", "question": "Why do I keep waking up in the middle of the night?", "gold_passage_id": "sample_placeholder_005", "relevant_fact_id": "pt02_f1"}
+{"item_id": "t004", "type": "C", "topic": "pcos", "patient_id": "pt01", "question": "How is this hormonal condition diagnosed?", "gold_passage_id": "sample_placeholder_001", "lure_passage_id": "sample_placeholder_003"}
+{"item_id": "t005", "type": "A", "topic": "pcos", "patient_id": "pt02", "question": "Should someone with this hormonal condition be screened for depression or anxiety?", "gold_passage_id": "sample_placeholder_002"}
