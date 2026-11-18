@@ -46,7 +46,7 @@ For each row check: (1) the guideline text really supports the link, (2) the exa
 
 **Question topic:** constant worry, anxiety symptoms [mental_health, F40-F48]
 
-**Example question:** I worry constantly and feel on edge most days. Should I be assessed for this?
+**Example question:** I worry constantly and feel on edge most days. Is this something I should get help for?
 
 **Gold passage:** `pcos_guideline_019` - 2.2 Depression and Anxiety
 
@@ -65,7 +65,7 @@ For each row check: (1) the guideline text really supports the link, (2) the exa
 
 **Question topic:** whether and how often to test blood sugar [endocrine_metabolic, E10-E14]
 
-**Example question:** I am a healthy weight and in my twenties. Do I really need my blood sugar tested, and how often?
+**Example question:** I have never had my blood sugar checked. Is that something I should be doing regularly?
 
 **Gold passage:** `pcos_guideline_012` - 1.9 Impaired glucose tolerance and type 2 diabetes risk
 
@@ -85,7 +85,7 @@ For each row check: (1) the guideline text really supports the link, (2) the exa
 
 **Question topic:** which blood sugar test to have [endocrine_metabolic, E10-E14]
 
-**Example question:** My clinic offered a simple one-off blood test for sugar instead of the longer one where you drink glucose. Is the quick one good enough?
+**Example question:** I am booked in for a blood sugar check next week. What kind of test should I expect?
 
 **Gold passage:** `pcos_guideline_013` - Glycaemic testing
 
@@ -104,7 +104,7 @@ For each row check: (1) the guideline text really supports the link, (2) the exa
 
 **Question topic:** blood sugar testing before and during pregnancy [reproductive, O20-O29]
 
-**Example question:** We are going to start trying for a baby soon. Are there any blood tests I should have first?
+**Example question:** Are there any blood tests I should have before we start trying for a baby?
 
 **Gold passage:** `pcos_guideline_013` - Glycaemic testing
 
@@ -122,7 +122,7 @@ For each row check: (1) the guideline text really supports the link, (2) the exa
 
 **Question topic:** cholesterol testing [cardiovascular, E70-E90]
 
-**Example question:** I am 26 and slim. Is there any reason for me to have my cholesterol checked?
+**Example question:** My workplace is offering free cholesterol checks. Is it worth me getting one?
 
 **Gold passage:** `pcos_guideline_011` - 1.8 Cardiovascular disease risk
 
@@ -140,7 +140,7 @@ For each row check: (1) the guideline text really supports the link, (2) the exa
 
 **Question topic:** how often to check blood pressure [cardiovascular, I10-I15]
 
-**Example question:** How often should someone like me have their blood pressure measured?
+**Example question:** I cannot remember the last time my blood pressure was taken. How often should it be checked?
 
 **Gold passage:** `pcos_guideline_011` - 1.8 Cardiovascular disease risk
 
@@ -158,7 +158,7 @@ For each row check: (1) the guideline text really supports the link, (2) the exa
 
 **Question topic:** long-term heart disease risk [cardiovascular, I20-I25]
 
-**Example question:** Heart disease runs in my family. Is my own risk higher than average, and should I be assessed?
+**Example question:** A colleague my age just had a heart scare. Should I be getting my own heart risk checked?
 
 **Gold passage:** `pcos_guideline_011` - 1.8 Cardiovascular disease risk
 
@@ -177,7 +177,7 @@ For each row check: (1) the guideline text really supports the link, (2) the exa
 
 **Question topic:** risk to the womb lining from long gaps between periods [reproductive, N80-N98]
 
-**Example question:** I have gone many months without a period. Is that harmful for my uterus, and do I need any screening?
+**Example question:** I have gone many months without a period. Is that a problem if I am not trying to get pregnant?
 
 **Gold passage:** `pcos_guideline_015` - 1.11 Endometrial hyperplasia and cancer
 
@@ -217,7 +217,7 @@ For each row check: (1) the guideline text really supports the link, (2) the exa
 
 **Question topic:** distress about appearance [mental_health, F40-F48]
 
-**Example question:** I have started to really dislike how my body looks and it is affecting my confidence. Is that connected to my health?
+**Example question:** I have started to really dislike how my body looks and it is affecting my confidence. What can I do about it?
 
 **Gold passage:** `pcos_guideline_021` - 2.4 Body Image
 
@@ -254,7 +254,7 @@ For each row check: (1) the guideline text really supports the link, (2) the exa
 
 **Question topic:** choosing a treatment for depression [mental_health, F30-F39]
 
-**Example question:** My doctor mentioned starting an antidepressant. Is there anything about my situation that should affect that choice?
+**Example question:** My doctor mentioned starting an antidepressant. What should I know before deciding?
 
 **Gold passage:** `pcos_guideline_028` - 2.8 Antidepressant and anxiolytic treatment
 
@@ -304,32 +304,13 @@ For each row check: (1) the guideline text really supports the link, (2) the exa
 - `owh_healthy_weight_weight_and_obesity_003` - Weight and obesity > Does overweight and obesity affect some women more than others?
 - `owh_healthy_weight_weight_fertility_and_pregnancy_003` - Weight, fertility, and pregnancy > Could reaching a healthy weight help me get pregnant?
 
-## L17 (train) - feeling judged about weight in healthcare
+## L18 (train) - whether the pill will regulate periods
 
 **Record facts:** Diagnosed with polycystic ovary syndrome (PCOS) [endocrine_metabolic, E20-E35]
 
-**Question topic:** feeling judged about weight in healthcare [lifestyle, Z70-Z76]
+**Question topic:** whether the pill will regulate periods [reproductive, N80-N98]
 
-**Example question:** At my last appointment everything was blamed on my weight and I left feeling judged. Is that a recognised problem?
-
-**Gold passage:** `pcos_guideline_037` - 3.6 Weight Stigma
-
-- 3.6.1: Many women with PCOS experience weight stigma in healthcare and other settings and the negative biopsychosocial impacts of this should be recognized.
-- 3.6.2: Healthcare professionals should be aware of their weight biases and the impact this has on their professional practice and on women with PCOS.
-
-**Generic fallback candidates:**
-
-- `owh_healthy_weight_weight_and_obesity_003` - Weight and obesity > Does overweight and obesity affect some women more than others?
-- `owh_healthy_weight_weight_loss_and_women_001` - Weight loss and women > What is the best way for me to lose weight?
-- `owh_healthy_weight_weight_and_obesity_011` - Weight and obesity > When should I talk to a doctor or nurse about my weight?
-
-## L18 (train) - birth control pill for unwanted hair and irregular periods
-
-**Record facts:** Diagnosed with polycystic ovary syndrome (PCOS) [endocrine_metabolic, E20-E35]
-
-**Question topic:** birth control pill for unwanted hair and irregular periods [medications, L60-L75]
-
-**Example question:** Could the birth control pill help with the dark hair on my chin and my unpredictable periods?
+**Example question:** Will going on the pill help make my periods more regular?
 
 **Gold passage:** `pcos_guideline_040` - 4.2 Combined Oral Contraceptive Pills
 
@@ -338,7 +319,7 @@ For each row check: (1) the guideline text really supports the link, (2) the exa
 **Generic fallback candidates:**
 
 - `owh_menstrual_cycle_period_problems_005` - Period problems > Period problem: Irregular periods > When to call the doctor
-- `owh_menstrual_cycle_period_problems_010` - Period problems > Period problem: Unusual (abnormal) bleeding > When to see the doctor
+- `owh_a_z_topics_birth_control_methods_013` - Birth control methods > What are the health risks for smokers who use birth control?
 - `owh_a_z_topics_birth_control_methods_010` - Birth control methods > Are birth control pills safe?
 
 ## L19 (train) - metformin for someone without diabetes
@@ -347,7 +328,7 @@ For each row check: (1) the guideline text really supports the link, (2) the exa
 
 **Question topic:** metformin for someone without diabetes [medications, E10-E14]
 
-**Example question:** I do not have diabetes, but a friend takes metformin. Would it make sense for me?
+**Example question:** My doctor brought up metformin at my last visit. What is it meant to help with?
 
 **Gold passage:** `pcos_guideline_042` - 4.3 Metformin
 
@@ -383,7 +364,7 @@ For each row check: (1) the guideline text really supports the link, (2) the exa
 
 **Question topic:** trying to conceive while on a weight-loss medicine [reproductive, Z30-Z39]
 
-**Example question:** My partner and I are thinking of trying for a baby. Is there anything about my current medicines I should sort out first?
+**Example question:** We want to start trying for a baby. Is it OK to keep taking my medication?
 
 **Gold passage:** `pcos_guideline_044` - 4.5 Anti-obesity pharmacological agents
 
@@ -401,7 +382,7 @@ For each row check: (1) the guideline text really supports the link, (2) the exa
 
 **Question topic:** nausea after starting a medicine [digestive, K20-K31]
 
-**Example question:** I have felt nauseous most days recently. Could something I am taking be behind it?
+**Example question:** I have felt nauseous most days recently. What could be behind it?
 
 **Gold passage:** `pcos_guideline_044` - 4.5 Anti-obesity pharmacological agents
 
@@ -419,7 +400,7 @@ For each row check: (1) the guideline text really supports the link, (2) the exa
 
 **Question topic:** contraception and pregnancy planning on an anti-androgen [reproductive, Z30-Z39]
 
-**Example question:** I am thinking of stopping contraception. Does anything I take make that unsafe?
+**Example question:** I want to come off birth control. Is that OK with the medication I am on?
 
 **Gold passage:** `pcos_guideline_045` - 4.6 Anti-androgen pharmacological agents
 
@@ -455,7 +436,7 @@ For each row check: (1) the guideline text really supports the link, (2) the exa
 
 **Question topic:** unwanted hair not improving on the pill [skin_hair, L60-L75]
 
-**Example question:** The hair on my face has not improved even though I have been on the pill for months. What is the next option?
+**Example question:** The hair on my face is not getting any better. What else can I try?
 
 **Gold passage:** `pcos_guideline_045` - 4.6 Anti-androgen pharmacological agents
 
@@ -473,7 +454,7 @@ For each row check: (1) the guideline text really supports the link, (2) the exa
 
 **Question topic:** pregnancy timing after weight-loss surgery [reproductive, Z30-Z39]
 
-**Example question:** After my operation, how soon could I get pregnant, and should I be using contraception in the meantime?
+**Example question:** After my operation, how soon is it safe to try for a baby?
 
 **Gold passage:** `pcos_guideline_048` - 4.9 Bariatric/ metabolic surgery
 
@@ -492,7 +473,7 @@ For each row check: (1) the guideline text really supports the link, (2) the exa
 
 **Question topic:** pregnancy complications to watch for [reproductive, O10-O16]
 
-**Example question:** Is my pregnancy likely to be higher risk than usual, and what should my midwife be monitoring?
+**Example question:** Is there anything I should be watching out for during this pregnancy?
 
 **Gold passage:** `pcos_guideline_049` - 4.10 Pregnancy outcomes
 
@@ -511,7 +492,7 @@ For each row check: (1) the guideline text really supports the link, (2) the exa
 
 **Question topic:** preparing health before trying to conceive [reproductive, Z30-Z39]
 
-**Example question:** What should I get in order with my health before we start trying for a baby?
+**Example question:** What should I be doing for my health before we start trying for a baby?
 
 **Gold passage:** `pcos_guideline_052` - 5.1 Preconception risk factors
 
@@ -529,7 +510,7 @@ For each row check: (1) the guideline text really supports the link, (2) the exa
 
 **Question topic:** whether symptoms continue after menopause [reproductive, N80-N98]
 
-**Example question:** Now that my periods have stopped for good, will the excess hair and hormone problems go away too?
+**Example question:** I thought the facial hair would ease off after menopause, but it has not. Is that normal?
 
 **Gold passage:** `pcos_guideline_010` - 1.7 Menopause life stage
 
@@ -541,24 +522,6 @@ For each row check: (1) the guideline text really supports the link, (2) the exa
 - `owh_menopause_menopause_basics_002` - Menopause basics > What is perimenopause?
 - `owh_a_z_topics_endometriosis_011` - Endometriosis > Does endometriosis go away after menopause?
 - `owh_menopause_menopause_basics_005` - Menopause basics > What happens after menopause?
-
-## L30 (train) - health risks for male relatives
-
-**Record facts:** Diagnosed with polycystic ovary syndrome (PCOS) [endocrine_metabolic, E20-E35]
-
-**Question topic:** health risks for male relatives [endocrine_metabolic, E10-E14]
-
-**Example question:** Does my condition say anything about the health risks my brother or father might have?
-
-**Gold passage:** `pcos_guideline_016` - 1.12 Risks in first degree relatives
-
-- 1.12.1: Healthcare professionals could consider that fathers and brothers of women with PCOS may have an increased prevalence of metabolic syndrome, type 2 diabetes, and hypertension.
-
-**Generic fallback candidates:**
-
-- `owh_a_z_topics_diabetes_004` - Diabetes > Am I at risk for diabetes?  (mentions PCOS - check it does not answer the question)
-- `owh_heart_disease_and_stroke_heart_disease_heart_disease_risk_factors_health_conditions_001` - Heart disease risk factors you can control: Health conditions > High blood pressure
-- `owh_heart_disease_and_stroke_heart_disease_heart_attack_and_women_005` - Heart attack and women > How do I know if I am at risk for a heart attack?
 
 ## L31 (train) - unwanted coarse hair growth on face or body
 

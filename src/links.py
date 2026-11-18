@@ -61,6 +61,8 @@ def main():
             problems.append(f"{lid}: recommendation(s) {missing} not found in exactly one hub passage")
         if len(gold_ids) > 1:
             problems.append(f"{lid}: support_recs span several passages {gold_ids}; keep one passage per link")
+        if link.get("twin", "none") not in {"drop_hub", "none"}:
+            problems.append(f"{lid}: twin must be drop_hub or none")
         if link["split"] not in {"train", "heldout"}:
             problems.append(f"{lid}: split must be train or heldout")
         facts = ([] if link.get("no_hub_fact") else [src["hub_fact"]]) + link["extra_facts"]
@@ -74,6 +76,7 @@ def main():
         generic = bm25.search([link["generic_query"]], k=args.n_generic)[0]
         row = {
             "link_id": lid, "group": link["group"], "split": link["split"],
+            "twin": link.get("twin", "none"), "has_hub_fact": not link.get("no_hub_fact", False),
             "record_facts": facts,
             "topic": link["topic"], "topic_system": link["topic_system"],
             "topic_icd_block": link["topic_icd_block"],
