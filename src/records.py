@@ -132,6 +132,7 @@ def build_query(question, record, condition, k=3, model=None, relevant_fact_id=N
         chosen = select_facts(question, record, k=k, model=model)
         return "\n".join([question, header(record)] + [fact_line(f) for f in chosen])
     if condition == "oracle":
-        chosen = [f for f in record["facts"] if f["fact_id"] == relevant_fact_id]
+        wanted = [relevant_fact_id] if isinstance(relevant_fact_id, str) else list(relevant_fact_id or [])
+        chosen = [f for f in record["facts"] if f["fact_id"] in wanted]
         return "\n".join([question, header(record)] + [fact_line(f) for f in chosen])
     raise ValueError(f"unknown condition {condition!r}; choose from {CONDITIONS}")

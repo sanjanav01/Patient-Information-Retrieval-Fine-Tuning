@@ -1,7 +1,18 @@
 """Evaluate a retriever on the test set under each query condition.
 
-Reports Recall@1, Recall@5, MRR@10 and nDCG@10 by condition and question type, plus the
-over-linking rate on type C (share of items where the lure passage outranks the gold one).
+Test items sit on a two-by-two grid (the `cell` field):
+
+                         topic has a guideline link     topic has no link
+  linking fact present   B  linked_fact_present         A  unlinked_pcos
+  linking fact absent    C  linked_fact_absent          A  unlinked_nearmiss
+
+Metrics, per condition:
+  recall@1, recall@5, mrr@10, ndcg@10   rank of the best correct passage
+  prefers_correct                       B and C only: is the correct passage ranked above the
+                                        contrasting one (guideline vs generic)? This is the
+                                        direct measure of "did the model read the record".
+  overlink                              C only: the guideline passage outranks the generic one
+                                        for a patient who lacks the linking fact.
 
 Usage:
     python -m src.evaluate --retriever bm25 --out results/pilot_bm25.csv
@@ -18,80 +29,92 @@ import pandas as pd
 from .records import CONDITIONS, build_query, load_jsonl, load_records
 from .retrievers import BM25Retriever, DenseRetriever
 
+METRICS = ["recall@1", "recall@5", "mrr@10", "ndcg@10", "prefers_correct", "overlink"]
 
-def rank_of(pid, ranked):
-    """1-based rank of pid in the ranked list, or None if absent."""
-    return ranked.index(pid) + 1 if pid in ranked else None
+
+def best_rank(ids, ranked_pos):
+    """1-based rank of the best-placed passage among ids (None if ids is empty)."""
+    ranks = [ranked_pos[i] for i in ids if i in ranked_pos]
+    return min(ranks) if ranks else None
 
 
 def item_metrics(item, ranked):
-    r = rank_of(item["gold_passage_id"], ranked)
+    pos = {pid: i + 1 for i, pid in enumerate(ranked)}
+    r = best_rank(item["gold_passage_ids"], pos)
     row = {
         "gold_rank": r,
         "recall@1": float(r is not None and r <= 1),
         "recall@5": float(r is not None and r <= 5),
         "mrr@10": 1.0 / r if r is not None and r <= 10 else 0.0,
         "ndcg@10": 1.0 / math.log2(r + 1) if r is not None and r <= 10 else 0.0,
+        "prefers_correct": None, "overlink": None,
     }
-    lure = item.get("lure_passage_id")
-    if lure:
-        lr = rank_of(lure, ranked)
-        row["lure_rank"] = lr
-        # Over-linked when the lure is retrieved and sits above the gold passage.
-        row["overlink"] = float(lr is not None and (r is None or lr < r))
+    contrast = item.get("contrast_passage_ids") or []
+    if contrast:
+        c = best_rank(contrast, pos)
+        row["contrast_rank"] = c
+        row["prefers_correct"] = float(r is not None and (c is None or r < c))
+        if item["type"] == "C":
+            row["overlink"] = 1.0 - row["prefers_correct"]
     return row
 
 
 def validate(test, corpus_ids, records):
     problems = []
     for it in test:
-        if it["type"] not in {"A", "B", "C"}:
-            problems.append(f"{it['item_id']}: type must be A, B or C")
-        if it["gold_passage_id"] not in corpus_ids:
-            problems.append(f"{it['item_id']}: gold passage {it['gold_passage_id']} not in corpus")
-        if it.get("lure_passage_id") and it["lure_passage_id"] not in corpus_ids:
-            problems.append(f"{it['item_id']}: lure passage {it['lure_passage_id']} not in corpus")
-        rec = records.get(it["patient_id"])
+        iid = it.get("item_id", "?")
+        if it.get("type") not in {"A", "B", "C"}:
+            problems.append(f"{iid}: type must be A, B or C")
+        if not it.get("gold_passage_ids"):
+            problems.append(f"{iid}: no gold_passage_ids")
+        for pid in it.get("gold_passage_ids", []) + (it.get("contrast_passage_ids") or []):
+            if pid not in corpus_ids:
+                problems.append(f"{iid}: passage {pid} not in corpus")
+        if set(it.get("gold_passage_ids", [])) & set(it.get("contrast_passage_ids") or []):
+            problems.append(f"{iid}: a passage is both gold and contrast")
+        rec = records.get(it.get("patient_id"))
         if rec is None:
-            problems.append(f"{it['item_id']}: patient {it['patient_id']} not in records")
-        elif it.get("relevant_fact_id") and it["relevant_fact_id"] not in {f["fact_id"] for f in rec["facts"]}:
-            problems.append(f"{it['item_id']}: fact {it['relevant_fact_id']} not in record {it['patient_id']}")
-        if it["type"] == "B" and not it.get("relevant_fact_id"):
-            problems.append(f"{it['item_id']}: type B needs relevant_fact_id")
-        if it["type"] == "C" and not it.get("lure_passage_id"):
-            problems.append(f"{it['item_id']}: type C needs lure_passage_id")
+            problems.append(f"{iid}: patient {it.get('patient_id')} not in records")
+            continue
+        fact_ids = {f["fact_id"] for f in rec["facts"]}
+        for fid in it.get("relevant_fact_ids") or []:
+            if fid not in fact_ids:
+                problems.append(f"{iid}: fact {fid} not in record {it['patient_id']}")
+        if it.get("type") == "B" and not it.get("relevant_fact_ids"):
+            problems.append(f"{iid}: type B needs relevant_fact_ids")
+        if it.get("type") == "C" and not it.get("contrast_passage_ids"):
+            problems.append(f"{iid}: type C needs contrast_passage_ids (the guideline passage)")
     if problems:
-        raise SystemExit("Test set problems:\n  " + "\n  ".join(problems))
+        raise SystemExit("Test set problems:\n  " + "\n  ".join(problems[:30]))
 
 
-def run_eval(corpus, records, test, retriever, conditions, k=10, select_model=None):
-    """Return (per-item DataFrame, summary DataFrame)."""
+def summarise(per_item, by):
+    cols = [m for m in METRICS if m in per_item]
+    g = per_item.groupby(by, sort=False)
+    return g[cols].mean().join(g.size().rename("n")).reset_index()
+
+
+def run_eval(corpus, records, test, retriever, conditions, select_model=None):
+    """Return (per-item DataFrame, summary by condition and type)."""
     rows = []
     for cond in conditions:
         queries = [
-            build_query(
-                it["question"], records[it["patient_id"]], cond,
-                model=select_model, relevant_fact_id=it.get("relevant_fact_id"),
-            )
+            build_query(it["question"], records[it["patient_id"]], cond, model=select_model,
+                        relevant_fact_id=it.get("relevant_fact_ids"))
             for it in test
         ]
-        ranked_lists = retriever.search(queries, k=max(k, 10))
+        ranked_lists = retriever.search(queries, k=len(corpus))   # full ranking
         for it, ranked in zip(test, ranked_lists):
             rows.append({
                 "condition": cond, "item_id": it["item_id"], "type": it["type"],
-                "topic": it.get("topic", ""), **item_metrics(it, ranked),
-                "top5": ranked[:5],
+                "cell": it.get("cell", ""), "link_id": it.get("link_id", ""),
+                "link_split": it.get("link_split", ""), "near_miss_kind": it.get("near_miss_kind"),
+                **item_metrics(it, ranked), "top5": ranked[:5],
             })
     per_item = pd.DataFrame(rows)
-    metric_cols = ["recall@1", "recall@5", "mrr@10", "ndcg@10"]
-    if "overlink" in per_item:
-        metric_cols.append("overlink")
-    summary = (
-        per_item.groupby(["condition", "type"], sort=False)[metric_cols].mean()
-        .join(per_item.groupby(["condition", "type"], sort=False).size().rename("n"))
-        .reset_index()
-    )
-    return per_item, summary
+    for m in ("prefers_correct", "overlink"):
+        per_item[m] = pd.to_numeric(per_item[m], errors="coerce")
+    return per_item, summarise(per_item, ["condition", "type"])
 
 
 def main():
@@ -120,18 +143,22 @@ def main():
 
     per_item, summary = run_eval(corpus, records, test, retriever, args.conditions,
                                  select_model=select_model)
+    by_cell = summarise(per_item, ["condition", "cell", "link_split"])
 
     out = Path(args.out)
     out.parent.mkdir(parents=True, exist_ok=True)
     summary.to_csv(out, index=False)
+    by_cell.to_csv(out.with_name(out.stem + "_by_cell.csv"), index=False)
     ranks_path = out.with_name("ranks_" + out.stem + ".jsonl")
     with ranks_path.open("w", encoding="utf-8") as fh:
         for rec in per_item.to_dict(orient="records"):
-            fh.write(json.dumps(rec, default=lambda v: None) + "\n")
+            fh.write(json.dumps({k: (None if isinstance(v, float) and math.isnan(v) else v)
+                                 for k, v in rec.items()}) + "\n")
 
     print(f"{len(corpus)} passages, {len(test)} test items, retriever={args.retriever}")
     print(summary.round(3).to_string(index=False))
-    print(f"\nsummary -> {out}\nper-item ranks -> {ranks_path}")
+    print(f"\nsummary -> {out}\nby cell -> {out.with_name(out.stem + '_by_cell.csv')}\n"
+          f"per-item ranks -> {ranks_path}")
 
 
 if __name__ == "__main__":

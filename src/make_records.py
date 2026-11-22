@@ -117,7 +117,7 @@ def main():
     ap.add_argument("--links", default="data/links.jsonl")
     ap.add_argument("--bank", default="data/fact_bank.json")
     ap.add_argument("--seed", type=int, default=13)
-    ap.add_argument("--test-per-link", type=int, default=1)
+    ap.add_argument("--test-per-link", type=int, default=2)
     ap.add_argument("--n-train", type=int, default=200, help="training base records (twins are extra)")
     ap.add_argument("--out-dir", default="data")
     args = ap.parse_args()

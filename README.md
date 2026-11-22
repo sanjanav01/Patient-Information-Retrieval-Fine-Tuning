@@ -3,64 +3,70 @@
 Fine-tuning a retriever for personalized, cross-system women's health questions.
 Combined final project for CS388 (track: Supervised Fine-Tuning) and the ML course.
 
-## Layout
+## Idea
 
-```
-src/
-  chunk_corpus.py   raw pages (data/raw/*.md) -> data/corpus.jsonl
-  records.py        patient record schema + the four query renderings
-  retrievers.py     BM25 and dense (sentence-transformers) retrievers
-  evaluate.py       recall / MRR / nDCG by question type, over-linking rate
-notebooks/
-  00_setup_colab.ipynb   GPU check, clone or pull the repo, install, smoke test
-  01_pilot_eval.ipynb    BM25 + base model on the pilot set
-data/
-  raw/              one .md file per source page (not committed)
-  corpus.jsonl      passages
-  records.jsonl     synthetic patient records
-  test.jsonl        test items
-results/            metric tables (small CSVs are committed)
-```
+A patient asks a question. The right evidence sometimes depends on a fact in her record from
+another body system (she has PCOS and asks about snoring), and sometimes does not. The
+project tests whether a retriever reads the record, instead of assuming every question is
+about PCOS or assuming the generic passage is always right.
 
-The files in `data/` that ship with this skeleton are PLACEHOLDERS that only prove the
-pipeline runs. They are not medical guidance. Replace them with the real corpus, records
-and questions.
+Test items sit on a two-by-two grid:
 
-## Run locally (no GPU needed)
+|                        | Topic has a guideline link        | Topic has no link     |
+|------------------------|-----------------------------------|-----------------------|
+| Linking fact present   | B: guideline passage is correct   | A: generic is correct |
+| Linking fact absent    | C: generic is correct (twin)      | A: generic is correct |
+
+## Pipeline
 
 ```bash
-pip install rank_bm25 pandas numpy
-python -m src.chunk_corpus --raw data/raw --out data/corpus.jsonl
+python -m src.fetch_corpus     # download sources -> data/raw/        (needs open network)
+python -m src.chunk_corpus     # data/raw/ -> data/corpus.jsonl
+python -m src.links            # data/links_source.json -> data/links.jsonl + review sheet
+python -m src.make_records     # links + fact bank -> records, training records, record plan
+python -m src.make_test        # links + plan + questions -> data/test.jsonl + review sheet
 python -m src.evaluate --retriever bm25 --out results/pilot_bm25.csv
-```
-
-## Run on Colab (GPU)
-
-Open `notebooks/00_setup_colab.ipynb`, pick the Colab kernel, run all cells, then:
-
-```bash
 python -m src.evaluate --retriever dense --model Qwen/Qwen3-Embedding-0.6B --out results/pilot_dense.csv
 ```
 
-## Data formats
+Everything after `fetch_corpus` is deterministic (fixed seed 13).
 
-`data/raw/*.md`: first lines are `source: ...` and `url: ...`, then the page text with
-`#` / `##` headings.
+## Files
 
-`corpus.jsonl`: `passage_id, source, url, heading, text`
+```
+src/
+  fetch_corpus.py   PCOS guideline (Europe PMC) + Office on Women's Health pages -> data/raw/
+  chunk_corpus.py   raw pages -> passages
+  links.py          builds and checks the link inventory (the answer key)
+  records.py        record schema (FHIR-style), validator, the query renderings
+  make_records.py   synthetic records: base records and minimal-pair twins
+  make_test.py      assembles the test set
+  retrievers.py     BM25 and dense (sentence-transformers) retrievers
+  evaluate.py       metrics by condition, type, grid cell and link split
+data/
+  links_source.json      HAND-WRITTEN: cross-system links with guideline recommendation numbers
+  questions_source.json  HAND-WRITTEN: test questions and vetted generic passages
+  fact_bank.json         HAND-WRITTEN: filler facts and near-miss facts
+  corpus.jsonl, links.jsonl, records*.jsonl, record_plan.jsonl, test.jsonl   generated
+  links_review.md, test_review.md                                           review sheets
+notebooks/
+  00_setup_colab.ipynb   GPU check, clone or pull, install, smoke test
+  01_pilot_eval.ipynb    BM25 and the base model on the test set
+```
 
-`records.jsonl`: `patient_id, age, reproductive_stage, summary, facts[]` where each fact is
-`fact_id, system, type, text, date`
+## Sources and licences
 
-`test.jsonl`: `item_id, type (A|B|C), topic, patient_id, question, gold_passage_id,
-relevant_fact_id (type B), lure_passage_id (type C)`
+- Hub: Teede et al. (2023), Recommendations from the 2023 International Evidence-based
+  Guideline for the Assessment and Management of PCOS, Human Reproduction 38(9). CC BY-NC 4.0.
+- Neighbours: Office on Women's Health (womenshealth.gov), US federal public domain.
+- Patient records are synthetic. No real patient data is used.
 
-## Conditions
+## Query conditions
 
 | Name | Query given to the retriever |
 |---|---|
 | `q` | question only |
 | `raw` | question + every record fact in date order |
-| `summary` | question + the record's `summary` field |
+| `summary` | question + a template summary of the record |
 | `selected` | question + top-3 facts chosen by similarity to the question |
-| `oracle` | question + the fact marked relevant (upper bound; type B only adds a fact) |
+| `oracle` | question + the linking facts (upper bound) |

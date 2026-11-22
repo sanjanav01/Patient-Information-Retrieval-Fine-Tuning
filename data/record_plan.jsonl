@@ -1,404 +1,395 @@
 {"patient_id": "te001", "primary_link": "L01", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te001_f06"], "split": "test", "link_split": "heldout"}
 {"patient_id": "te001t", "primary_link": "L01", "has_hub": false, "twin_of": "te001", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "test", "link_split": "heldout"}
-{"patient_id": "te002", "primary_link": "L02", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te002_f01"], "split": "test", "link_split": "train"}
-{"patient_id": "te002t", "primary_link": "L02", "has_hub": false, "twin_of": "te002", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "test", "link_split": "train"}
-{"patient_id": "te003", "primary_link": "L03", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te003_f04"], "split": "test", "link_split": "train"}
-{"patient_id": "te003t", "primary_link": "L03", "has_hub": false, "twin_of": "te003", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "test", "link_split": "train"}
-{"patient_id": "te004", "primary_link": "L04", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te004_f03"], "split": "test", "link_split": "train"}
-{"patient_id": "te004t", "primary_link": "L04", "has_hub": false, "twin_of": "te004", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "test", "link_split": "train"}
-{"patient_id": "te005", "primary_link": "L05", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te005_f01"], "split": "test", "link_split": "train"}
-{"patient_id": "te005t", "primary_link": "L05", "has_hub": false, "twin_of": "te005", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "test", "link_split": "train"}
-{"patient_id": "te006", "primary_link": "L06", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te006_f03", "te006_f08"], "split": "test", "link_split": "train"}
-{"patient_id": "te006t", "primary_link": "L06", "has_hub": false, "twin_of": "te006", "near_miss_kind": "relative", "linking_fact_ids": ["te006t_f08"], "split": "test", "link_split": "train"}
-{"patient_id": "te007", "primary_link": "L07", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te007_f06"], "split": "test", "link_split": "train"}
-{"patient_id": "te007t", "primary_link": "L07", "has_hub": false, "twin_of": "te007", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "test", "link_split": "train"}
-{"patient_id": "te008", "primary_link": "L08", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te008_f01"], "split": "test", "link_split": "train"}
-{"patient_id": "te008t", "primary_link": "L08", "has_hub": false, "twin_of": "te008", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "test", "link_split": "train"}
-{"patient_id": "te009", "primary_link": "L09", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te009_f03"], "split": "test", "link_split": "train"}
-{"patient_id": "te009t", "primary_link": "L09", "has_hub": false, "twin_of": "te009", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "test", "link_split": "train"}
-{"patient_id": "te010", "primary_link": "L10", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te010_f02", "te010_f11"], "split": "test", "link_split": "heldout"}
-{"patient_id": "te010t", "primary_link": "L10", "has_hub": false, "twin_of": "te010", "near_miss_kind": "relative", "linking_fact_ids": ["te010t_f11"], "split": "test", "link_split": "heldout"}
-{"patient_id": "te011", "primary_link": "L11", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te011_f01", "te011_f08"], "split": "test", "link_split": "heldout"}
-{"patient_id": "te011t", "primary_link": "L11", "has_hub": false, "twin_of": "te011", "near_miss_kind": "negated", "linking_fact_ids": ["te011t_f08"], "split": "test", "link_split": "heldout"}
-{"patient_id": "te012", "primary_link": "L12", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te012_f01"], "split": "test", "link_split": "train"}
-{"patient_id": "te012t", "primary_link": "L12", "has_hub": false, "twin_of": "te012", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "test", "link_split": "train"}
-{"patient_id": "te013", "primary_link": "L13", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te013_f01"], "split": "test", "link_split": "train"}
-{"patient_id": "te013t", "primary_link": "L13", "has_hub": false, "twin_of": "te013", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "test", "link_split": "train"}
-{"patient_id": "te014", "primary_link": "L14", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te014_f04", "te014_f11"], "split": "test", "link_split": "train"}
-{"patient_id": "te014t", "primary_link": "L14", "has_hub": false, "twin_of": "te014", "near_miss_kind": "relative", "linking_fact_ids": ["te014t_f11"], "split": "test", "link_split": "train"}
-{"patient_id": "te015", "primary_link": "L15", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te015_f05"], "split": "test", "link_split": "train"}
-{"patient_id": "te015t", "primary_link": "L15", "has_hub": false, "twin_of": "te015", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "test", "link_split": "train"}
-{"patient_id": "te016", "primary_link": "L16", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te016_f05"], "split": "test", "link_split": "heldout"}
-{"patient_id": "te016t", "primary_link": "L16", "has_hub": false, "twin_of": "te016", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "test", "link_split": "heldout"}
-{"patient_id": "te017", "primary_link": "L18", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te017_f03"], "split": "test", "link_split": "train"}
-{"patient_id": "te017t", "primary_link": "L18", "has_hub": false, "twin_of": "te017", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "test", "link_split": "train"}
-{"patient_id": "te018", "primary_link": "L19", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te018_f02", "te018_f08"], "split": "test", "link_split": "train"}
-{"patient_id": "te019", "primary_link": "L20", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te019_f01", "te019_f09"], "split": "test", "link_split": "train"}
-{"patient_id": "te020", "primary_link": "L21", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te020_f02", "te020_f08"], "split": "test", "link_split": "heldout"}
-{"patient_id": "te021", "primary_link": "L22", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te021_f06", "te021_f11"], "split": "test", "link_split": "heldout"}
-{"patient_id": "te022", "primary_link": "L23", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te022_f03", "te022_f07"], "split": "test", "link_split": "train"}
-{"patient_id": "te023", "primary_link": "L24", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te023_f03"], "split": "test", "link_split": "train"}
-{"patient_id": "te023t", "primary_link": "L24", "has_hub": false, "twin_of": "te023", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "test", "link_split": "train"}
-{"patient_id": "te024", "primary_link": "L25", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te024_f02", "te024_f08"], "split": "test", "link_split": "train"}
-{"patient_id": "te025", "primary_link": "L26", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te025_f03", "te025_f11"], "split": "test", "link_split": "heldout"}
-{"patient_id": "te026", "primary_link": "L27", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te026_f05", "te026_f10"], "split": "test", "link_split": "train"}
-{"patient_id": "te026t", "primary_link": "L27", "has_hub": false, "twin_of": "te026", "near_miss_kind": "negated", "linking_fact_ids": ["te026t_f10"], "split": "test", "link_split": "train"}
-{"patient_id": "te027", "primary_link": "L28", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te027_f01", "te027_f09"], "split": "test", "link_split": "train"}
-{"patient_id": "te027t", "primary_link": "L28", "has_hub": false, "twin_of": "te027", "near_miss_kind": "relative", "linking_fact_ids": ["te027t_f09"], "split": "test", "link_split": "train"}
-{"patient_id": "te028", "primary_link": "L29", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te028_f01", "te028_f09"], "split": "test", "link_split": "heldout"}
-{"patient_id": "te029", "primary_link": "L31", "has_hub": false, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te029_f08"], "split": "test", "link_split": "train"}
-{"patient_id": "tr0001", "primary_link": "L02", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0001_f05"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0001t", "primary_link": "L02", "has_hub": false, "twin_of": "tr0001", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0002", "primary_link": "L03", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0002_f04"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0002t", "primary_link": "L03", "has_hub": false, "twin_of": "tr0002", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "te002", "primary_link": "L01", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te002_f01"], "split": "test", "link_split": "heldout"}
+{"patient_id": "te002t", "primary_link": "L01", "has_hub": false, "twin_of": "te002", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "test", "link_split": "heldout"}
+{"patient_id": "te003", "primary_link": "L02", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te003_f04"], "split": "test", "link_split": "train"}
+{"patient_id": "te003t", "primary_link": "L02", "has_hub": false, "twin_of": "te003", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "test", "link_split": "train"}
+{"patient_id": "te004", "primary_link": "L02", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te004_f03"], "split": "test", "link_split": "train"}
+{"patient_id": "te004t", "primary_link": "L02", "has_hub": false, "twin_of": "te004", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "test", "link_split": "train"}
+{"patient_id": "te005", "primary_link": "L03", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te005_f01"], "split": "test", "link_split": "train"}
+{"patient_id": "te005t", "primary_link": "L03", "has_hub": false, "twin_of": "te005", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "test", "link_split": "train"}
+{"patient_id": "te006", "primary_link": "L03", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te006_f03"], "split": "test", "link_split": "train"}
+{"patient_id": "te006t", "primary_link": "L03", "has_hub": false, "twin_of": "te006", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "test", "link_split": "train"}
+{"patient_id": "te007", "primary_link": "L04", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te007_f06"], "split": "test", "link_split": "train"}
+{"patient_id": "te007t", "primary_link": "L04", "has_hub": false, "twin_of": "te007", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "test", "link_split": "train"}
+{"patient_id": "te008", "primary_link": "L04", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te008_f01"], "split": "test", "link_split": "train"}
+{"patient_id": "te008t", "primary_link": "L04", "has_hub": false, "twin_of": "te008", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "test", "link_split": "train"}
+{"patient_id": "te009", "primary_link": "L05", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te009_f03"], "split": "test", "link_split": "train"}
+{"patient_id": "te010", "primary_link": "L05", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te010_f04"], "split": "test", "link_split": "train"}
+{"patient_id": "te011", "primary_link": "L06", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te011_f05", "te011_f11"], "split": "test", "link_split": "train"}
+{"patient_id": "te012", "primary_link": "L06", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te012_f02", "te012_f09"], "split": "test", "link_split": "train"}
+{"patient_id": "te013", "primary_link": "L07", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te013_f04"], "split": "test", "link_split": "train"}
+{"patient_id": "te013t", "primary_link": "L07", "has_hub": false, "twin_of": "te013", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "test", "link_split": "train"}
+{"patient_id": "te014", "primary_link": "L07", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te014_f05"], "split": "test", "link_split": "train"}
+{"patient_id": "te014t", "primary_link": "L07", "has_hub": false, "twin_of": "te014", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "test", "link_split": "train"}
+{"patient_id": "te015", "primary_link": "L08", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te015_f01"], "split": "test", "link_split": "train"}
+{"patient_id": "te015t", "primary_link": "L08", "has_hub": false, "twin_of": "te015", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "test", "link_split": "train"}
+{"patient_id": "te016", "primary_link": "L08", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te016_f02"], "split": "test", "link_split": "train"}
+{"patient_id": "te016t", "primary_link": "L08", "has_hub": false, "twin_of": "te016", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "test", "link_split": "train"}
+{"patient_id": "te017", "primary_link": "L09", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te017_f01"], "split": "test", "link_split": "train"}
+{"patient_id": "te017t", "primary_link": "L09", "has_hub": false, "twin_of": "te017", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "test", "link_split": "train"}
+{"patient_id": "te018", "primary_link": "L09", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te018_f06"], "split": "test", "link_split": "train"}
+{"patient_id": "te018t", "primary_link": "L09", "has_hub": false, "twin_of": "te018", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "test", "link_split": "train"}
+{"patient_id": "te019", "primary_link": "L10", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te019_f02", "te019_f11"], "split": "test", "link_split": "heldout"}
+{"patient_id": "te019t", "primary_link": "L10", "has_hub": false, "twin_of": "te019", "near_miss_kind": "relative", "linking_fact_ids": ["te019t_f11"], "split": "test", "link_split": "heldout"}
+{"patient_id": "te020", "primary_link": "L10", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te020_f05", "te020_f09"], "split": "test", "link_split": "heldout"}
+{"patient_id": "te020t", "primary_link": "L10", "has_hub": false, "twin_of": "te020", "near_miss_kind": "adjacent", "linking_fact_ids": ["te020t_f09"], "split": "test", "link_split": "heldout"}
+{"patient_id": "te021", "primary_link": "L11", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te021_f01", "te021_f10"], "split": "test", "link_split": "heldout"}
+{"patient_id": "te021t", "primary_link": "L11", "has_hub": false, "twin_of": "te021", "near_miss_kind": "adjacent", "linking_fact_ids": ["te021t_f10"], "split": "test", "link_split": "heldout"}
+{"patient_id": "te022", "primary_link": "L11", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te022_f02", "te022_f10"], "split": "test", "link_split": "heldout"}
+{"patient_id": "te022t", "primary_link": "L11", "has_hub": false, "twin_of": "te022", "near_miss_kind": "negated", "linking_fact_ids": ["te022t_f10"], "split": "test", "link_split": "heldout"}
+{"patient_id": "te023", "primary_link": "L12", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te023_f01"], "split": "test", "link_split": "train"}
+{"patient_id": "te023t", "primary_link": "L12", "has_hub": false, "twin_of": "te023", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "test", "link_split": "train"}
+{"patient_id": "te024", "primary_link": "L12", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te024_f05"], "split": "test", "link_split": "train"}
+{"patient_id": "te024t", "primary_link": "L12", "has_hub": false, "twin_of": "te024", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "test", "link_split": "train"}
+{"patient_id": "te025", "primary_link": "L13", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te025_f03"], "split": "test", "link_split": "train"}
+{"patient_id": "te026", "primary_link": "L13", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te026_f04"], "split": "test", "link_split": "train"}
+{"patient_id": "te027", "primary_link": "L14", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te027_f06", "te027_f09"], "split": "test", "link_split": "train"}
+{"patient_id": "te027t", "primary_link": "L14", "has_hub": false, "twin_of": "te027", "near_miss_kind": "relative", "linking_fact_ids": ["te027t_f09"], "split": "test", "link_split": "train"}
+{"patient_id": "te028", "primary_link": "L14", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te028_f05", "te028_f09"], "split": "test", "link_split": "train"}
+{"patient_id": "te028t", "primary_link": "L14", "has_hub": false, "twin_of": "te028", "near_miss_kind": "negated", "linking_fact_ids": ["te028t_f09"], "split": "test", "link_split": "train"}
+{"patient_id": "te029", "primary_link": "L15", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te029_f01"], "split": "test", "link_split": "train"}
+{"patient_id": "te029t", "primary_link": "L15", "has_hub": false, "twin_of": "te029", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "test", "link_split": "train"}
+{"patient_id": "te030", "primary_link": "L15", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te030_f02"], "split": "test", "link_split": "train"}
+{"patient_id": "te030t", "primary_link": "L15", "has_hub": false, "twin_of": "te030", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "test", "link_split": "train"}
+{"patient_id": "te031", "primary_link": "L16", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te031_f04"], "split": "test", "link_split": "heldout"}
+{"patient_id": "te031t", "primary_link": "L16", "has_hub": false, "twin_of": "te031", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "test", "link_split": "heldout"}
+{"patient_id": "te032", "primary_link": "L16", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te032_f04"], "split": "test", "link_split": "heldout"}
+{"patient_id": "te032t", "primary_link": "L16", "has_hub": false, "twin_of": "te032", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "test", "link_split": "heldout"}
+{"patient_id": "te033", "primary_link": "L18", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te033_f02"], "split": "test", "link_split": "train"}
+{"patient_id": "te033t", "primary_link": "L18", "has_hub": false, "twin_of": "te033", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "test", "link_split": "train"}
+{"patient_id": "te034", "primary_link": "L18", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te034_f01"], "split": "test", "link_split": "train"}
+{"patient_id": "te034t", "primary_link": "L18", "has_hub": false, "twin_of": "te034", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "test", "link_split": "train"}
+{"patient_id": "te035", "primary_link": "L19", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te035_f03", "te035_f08"], "split": "test", "link_split": "train"}
+{"patient_id": "te036", "primary_link": "L19", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te036_f01", "te036_f10"], "split": "test", "link_split": "train"}
+{"patient_id": "te037", "primary_link": "L20", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te037_f01", "te037_f11"], "split": "test", "link_split": "train"}
+{"patient_id": "te038", "primary_link": "L20", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te038_f03", "te038_f10"], "split": "test", "link_split": "train"}
+{"patient_id": "te039", "primary_link": "L21", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te039_f05", "te039_f08"], "split": "test", "link_split": "heldout"}
+{"patient_id": "te040", "primary_link": "L21", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te040_f03", "te040_f11"], "split": "test", "link_split": "heldout"}
+{"patient_id": "te041", "primary_link": "L22", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te041_f02", "te041_f10"], "split": "test", "link_split": "heldout"}
+{"patient_id": "te042", "primary_link": "L22", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te042_f03", "te042_f09"], "split": "test", "link_split": "heldout"}
+{"patient_id": "te043", "primary_link": "L23", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te043_f01", "te043_f09"], "split": "test", "link_split": "train"}
+{"patient_id": "te044", "primary_link": "L23", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te044_f01", "te044_f11"], "split": "test", "link_split": "train"}
+{"patient_id": "te045", "primary_link": "L24", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te045_f02"], "split": "test", "link_split": "train"}
+{"patient_id": "te046", "primary_link": "L24", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te046_f01"], "split": "test", "link_split": "train"}
+{"patient_id": "te047", "primary_link": "L25", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te047_f01", "te047_f10"], "split": "test", "link_split": "train"}
+{"patient_id": "te048", "primary_link": "L25", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te048_f01", "te048_f08"], "split": "test", "link_split": "train"}
+{"patient_id": "te049", "primary_link": "L26", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te049_f02", "te049_f08"], "split": "test", "link_split": "heldout"}
+{"patient_id": "te050", "primary_link": "L26", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te050_f07", "te050_f11"], "split": "test", "link_split": "heldout"}
+{"patient_id": "te051", "primary_link": "L27", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te051_f02", "te051_f09"], "split": "test", "link_split": "train"}
+{"patient_id": "te052", "primary_link": "L27", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te052_f01", "te052_f08"], "split": "test", "link_split": "train"}
+{"patient_id": "te053", "primary_link": "L28", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te053_f01", "te053_f08"], "split": "test", "link_split": "train"}
+{"patient_id": "te053t", "primary_link": "L28", "has_hub": false, "twin_of": "te053", "near_miss_kind": "relative", "linking_fact_ids": ["te053t_f08"], "split": "test", "link_split": "train"}
+{"patient_id": "te054", "primary_link": "L28", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te054_f02", "te054_f10"], "split": "test", "link_split": "train"}
+{"patient_id": "te054t", "primary_link": "L28", "has_hub": false, "twin_of": "te054", "near_miss_kind": "negated", "linking_fact_ids": ["te054t_f10"], "split": "test", "link_split": "train"}
+{"patient_id": "te055", "primary_link": "L29", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te055_f01", "te055_f11"], "split": "test", "link_split": "heldout"}
+{"patient_id": "te056", "primary_link": "L29", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te056_f02", "te056_f10"], "split": "test", "link_split": "heldout"}
+{"patient_id": "te057", "primary_link": "L31", "has_hub": false, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te057_f08"], "split": "test", "link_split": "train"}
+{"patient_id": "te058", "primary_link": "L31", "has_hub": false, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["te058_f08"], "split": "test", "link_split": "train"}
+{"patient_id": "tr0001", "primary_link": "L02", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0001_f02"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0001t", "primary_link": "L02", "has_hub": false, "twin_of": "tr0001", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0002", "primary_link": "L03", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0002_f01"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0002t", "primary_link": "L03", "has_hub": false, "twin_of": "tr0002", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
 {"patient_id": "tr0003", "primary_link": "L04", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0003_f04"], "split": "train", "link_split": "train"}
 {"patient_id": "tr0003t", "primary_link": "L04", "has_hub": false, "twin_of": "tr0003", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0004", "primary_link": "L05", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0004_f03"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0004t", "primary_link": "L05", "has_hub": false, "twin_of": "tr0004", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0005", "primary_link": "L06", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0005_f05", "tr0005_f11"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0005t", "primary_link": "L06", "has_hub": false, "twin_of": "tr0005", "near_miss_kind": "negated", "linking_fact_ids": ["tr0005t_f11"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0006", "primary_link": "L07", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0006_f01"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0006t", "primary_link": "L07", "has_hub": false, "twin_of": "tr0006", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0007", "primary_link": "L08", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0007_f05"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0004", "primary_link": "L05", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0004_f04"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0005", "primary_link": "L06", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0005_f05", "tr0005_f09"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0006", "primary_link": "L07", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0006_f07"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0006t", "primary_link": "L07", "has_hub": false, "twin_of": "tr0006", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0007", "primary_link": "L08", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0007_f01"], "split": "train", "link_split": "train"}
 {"patient_id": "tr0007t", "primary_link": "L08", "has_hub": false, "twin_of": "tr0007", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0008", "primary_link": "L09", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0008_f02"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0008t", "primary_link": "L09", "has_hub": false, "twin_of": "tr0008", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0008", "primary_link": "L09", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0008_f01"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0008t", "primary_link": "L09", "has_hub": false, "twin_of": "tr0008", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
 {"patient_id": "tr0009", "primary_link": "L12", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0009_f01"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0009t", "primary_link": "L12", "has_hub": false, "twin_of": "tr0009", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0010", "primary_link": "L13", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0010_f03"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0010t", "primary_link": "L13", "has_hub": false, "twin_of": "tr0010", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0011", "primary_link": "L14", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0011_f01", "tr0011_f08"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0011t", "primary_link": "L14", "has_hub": false, "twin_of": "tr0011", "near_miss_kind": "adjacent", "linking_fact_ids": ["tr0011t_f08"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0012", "primary_link": "L15", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0012_f02"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0009t", "primary_link": "L12", "has_hub": false, "twin_of": "tr0009", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0010", "primary_link": "L13", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0010_f02"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0011", "primary_link": "L14", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0011_f06", "tr0011_f11"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0011t", "primary_link": "L14", "has_hub": false, "twin_of": "tr0011", "near_miss_kind": "relative", "linking_fact_ids": ["tr0011t_f11"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0012", "primary_link": "L15", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0012_f06"], "split": "train", "link_split": "train"}
 {"patient_id": "tr0012t", "primary_link": "L15", "has_hub": false, "twin_of": "tr0012", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0013", "primary_link": "L18", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0013_f01"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0013t", "primary_link": "L18", "has_hub": false, "twin_of": "tr0013", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0014", "primary_link": "L19", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0014_f02", "tr0014_f10"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0015", "primary_link": "L20", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0015_f01", "tr0015_f11"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0016", "primary_link": "L23", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0016_f04", "tr0016_f10"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0017", "primary_link": "L24", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0017_f05"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0017t", "primary_link": "L24", "has_hub": false, "twin_of": "tr0017", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0018", "primary_link": "L25", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0018_f05", "tr0018_f09"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0019", "primary_link": "L27", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0019_f01", "tr0019_f10"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0019t", "primary_link": "L27", "has_hub": false, "twin_of": "tr0019", "near_miss_kind": "adjacent", "linking_fact_ids": ["tr0019t_f10"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0020", "primary_link": "L28", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0020_f01", "tr0020_f08"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0020t", "primary_link": "L28", "has_hub": false, "twin_of": "tr0020", "near_miss_kind": "negated", "linking_fact_ids": ["tr0020t_f08"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0021", "primary_link": "L31", "has_hub": false, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0021_f09"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0022", "primary_link": "L02", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0022_f01"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0022t", "primary_link": "L02", "has_hub": false, "twin_of": "tr0022", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0023", "primary_link": "L03", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0023_f07"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0023t", "primary_link": "L03", "has_hub": false, "twin_of": "tr0023", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0024", "primary_link": "L04", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0024_f05"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0024t", "primary_link": "L04", "has_hub": false, "twin_of": "tr0024", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0025", "primary_link": "L05", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0025_f05"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0025t", "primary_link": "L05", "has_hub": false, "twin_of": "tr0025", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0026", "primary_link": "L06", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0026_f06", "tr0026_f09"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0026t", "primary_link": "L06", "has_hub": false, "twin_of": "tr0026", "near_miss_kind": "negated", "linking_fact_ids": ["tr0026t_f09"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0027", "primary_link": "L07", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0027_f01"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0027t", "primary_link": "L07", "has_hub": false, "twin_of": "tr0027", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0028", "primary_link": "L08", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0028_f02"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0028t", "primary_link": "L08", "has_hub": false, "twin_of": "tr0028", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0029", "primary_link": "L09", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0029_f01"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0029t", "primary_link": "L09", "has_hub": false, "twin_of": "tr0029", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0030", "primary_link": "L12", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0030_f04"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0030t", "primary_link": "L12", "has_hub": false, "twin_of": "tr0030", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0013", "primary_link": "L18", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0013_f05"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0013t", "primary_link": "L18", "has_hub": false, "twin_of": "tr0013", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0014", "primary_link": "L19", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0014_f02", "tr0014_f08"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0015", "primary_link": "L20", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0015_f02", "tr0015_f08"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0016", "primary_link": "L23", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0016_f01", "tr0016_f10"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0017", "primary_link": "L24", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0017_f01"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0018", "primary_link": "L25", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0018_f01", "tr0018_f10"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0019", "primary_link": "L27", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0019_f01", "tr0019_f08"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0020", "primary_link": "L28", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0020_f01", "tr0020_f11"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0020t", "primary_link": "L28", "has_hub": false, "twin_of": "tr0020", "near_miss_kind": "negated", "linking_fact_ids": ["tr0020t_f11"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0021", "primary_link": "L31", "has_hub": false, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0021_f08"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0022", "primary_link": "L02", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0022_f06"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0022t", "primary_link": "L02", "has_hub": false, "twin_of": "tr0022", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0023", "primary_link": "L03", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0023_f01"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0023t", "primary_link": "L03", "has_hub": false, "twin_of": "tr0023", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0024", "primary_link": "L04", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0024_f03"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0024t", "primary_link": "L04", "has_hub": false, "twin_of": "tr0024", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0025", "primary_link": "L05", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0025_f03"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0026", "primary_link": "L06", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0026_f08", "tr0026_f09"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0027", "primary_link": "L07", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0027_f07"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0027t", "primary_link": "L07", "has_hub": false, "twin_of": "tr0027", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0028", "primary_link": "L08", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0028_f04"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0028t", "primary_link": "L08", "has_hub": false, "twin_of": "tr0028", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0029", "primary_link": "L09", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0029_f05"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0029t", "primary_link": "L09", "has_hub": false, "twin_of": "tr0029", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0030", "primary_link": "L12", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0030_f01"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0030t", "primary_link": "L12", "has_hub": false, "twin_of": "tr0030", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
 {"patient_id": "tr0031", "primary_link": "L13", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0031_f01"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0031t", "primary_link": "L13", "has_hub": false, "twin_of": "tr0031", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0032", "primary_link": "L14", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0032_f04", "tr0032_f08"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0032t", "primary_link": "L14", "has_hub": false, "twin_of": "tr0032", "near_miss_kind": "relative", "linking_fact_ids": ["tr0032t_f08"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0033", "primary_link": "L15", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0033_f02"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0032", "primary_link": "L14", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0032_f01", "tr0032_f10"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0032t", "primary_link": "L14", "has_hub": false, "twin_of": "tr0032", "near_miss_kind": "negated", "linking_fact_ids": ["tr0032t_f10"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0033", "primary_link": "L15", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0033_f05"], "split": "train", "link_split": "train"}
 {"patient_id": "tr0033t", "primary_link": "L15", "has_hub": false, "twin_of": "tr0033", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0034", "primary_link": "L18", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0034_f07"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0034t", "primary_link": "L18", "has_hub": false, "twin_of": "tr0034", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0035", "primary_link": "L19", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0035_f03", "tr0035_f08"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0036", "primary_link": "L20", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0036_f05", "tr0036_f08"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0037", "primary_link": "L23", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0037_f02", "tr0037_f10"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0038", "primary_link": "L24", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0038_f07"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0038t", "primary_link": "L24", "has_hub": false, "twin_of": "tr0038", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0039", "primary_link": "L25", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0039_f04", "tr0039_f11"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0040", "primary_link": "L27", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0040_f01", "tr0040_f09"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0040t", "primary_link": "L27", "has_hub": false, "twin_of": "tr0040", "near_miss_kind": "negated", "linking_fact_ids": ["tr0040t_f09"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0041", "primary_link": "L28", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0041_f03", "tr0041_f09"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0041t", "primary_link": "L28", "has_hub": false, "twin_of": "tr0041", "near_miss_kind": "adjacent", "linking_fact_ids": ["tr0041t_f09"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0042", "primary_link": "L31", "has_hub": false, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0042_f10"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0034", "primary_link": "L18", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0034_f01"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0034t", "primary_link": "L18", "has_hub": false, "twin_of": "tr0034", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0035", "primary_link": "L19", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0035_f04", "tr0035_f09"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0036", "primary_link": "L20", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0036_f04", "tr0036_f09"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0037", "primary_link": "L23", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0037_f01", "tr0037_f09"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0038", "primary_link": "L24", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0038_f02"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0039", "primary_link": "L25", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0039_f05", "tr0039_f11"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0040", "primary_link": "L27", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0040_f05", "tr0040_f08"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0041", "primary_link": "L28", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0041_f02", "tr0041_f08"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0041t", "primary_link": "L28", "has_hub": false, "twin_of": "tr0041", "near_miss_kind": "negated", "linking_fact_ids": ["tr0041t_f08"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0042", "primary_link": "L31", "has_hub": false, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0042_f09"], "split": "train", "link_split": "train"}
 {"patient_id": "tr0043", "primary_link": "L02", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0043_f01"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0043t", "primary_link": "L02", "has_hub": false, "twin_of": "tr0043", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0044", "primary_link": "L03", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0044_f02"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0044t", "primary_link": "L03", "has_hub": false, "twin_of": "tr0044", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0045", "primary_link": "L04", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0045_f05"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0045t", "primary_link": "L04", "has_hub": false, "twin_of": "tr0045", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0043t", "primary_link": "L02", "has_hub": false, "twin_of": "tr0043", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0044", "primary_link": "L03", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0044_f09"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0044t", "primary_link": "L03", "has_hub": false, "twin_of": "tr0044", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0045", "primary_link": "L04", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0045_f04"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0045t", "primary_link": "L04", "has_hub": false, "twin_of": "tr0045", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
 {"patient_id": "tr0046", "primary_link": "L05", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0046_f01"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0046t", "primary_link": "L05", "has_hub": false, "twin_of": "tr0046", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0047", "primary_link": "L06", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0047_f03", "tr0047_f08"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0047t", "primary_link": "L06", "has_hub": false, "twin_of": "tr0047", "near_miss_kind": "negated", "linking_fact_ids": ["tr0047t_f08"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0048", "primary_link": "L07", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0048_f02"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0048t", "primary_link": "L07", "has_hub": false, "twin_of": "tr0048", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0049", "primary_link": "L08", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0049_f02"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0049t", "primary_link": "L08", "has_hub": false, "twin_of": "tr0049", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0050", "primary_link": "L09", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0050_f05"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0050t", "primary_link": "L09", "has_hub": false, "twin_of": "tr0050", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0051", "primary_link": "L12", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0051_f01"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0051t", "primary_link": "L12", "has_hub": false, "twin_of": "tr0051", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0052", "primary_link": "L13", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0052_f05"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0052t", "primary_link": "L13", "has_hub": false, "twin_of": "tr0052", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0053", "primary_link": "L14", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0053_f01", "tr0053_f08"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0053t", "primary_link": "L14", "has_hub": false, "twin_of": "tr0053", "near_miss_kind": "adjacent", "linking_fact_ids": ["tr0053t_f08"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0054", "primary_link": "L15", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0054_f05"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0054t", "primary_link": "L15", "has_hub": false, "twin_of": "tr0054", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0055", "primary_link": "L18", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0055_f04"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0055t", "primary_link": "L18", "has_hub": false, "twin_of": "tr0055", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0056", "primary_link": "L19", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0056_f04", "tr0056_f11"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0057", "primary_link": "L20", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0057_f02", "tr0057_f10"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0058", "primary_link": "L23", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0058_f06", "tr0058_f10"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0047", "primary_link": "L06", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0047_f02", "tr0047_f08"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0048", "primary_link": "L07", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0048_f01"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0048t", "primary_link": "L07", "has_hub": false, "twin_of": "tr0048", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0049", "primary_link": "L08", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0049_f03"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0049t", "primary_link": "L08", "has_hub": false, "twin_of": "tr0049", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0050", "primary_link": "L09", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0050_f01"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0050t", "primary_link": "L09", "has_hub": false, "twin_of": "tr0050", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0051", "primary_link": "L12", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0051_f07"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0051t", "primary_link": "L12", "has_hub": false, "twin_of": "tr0051", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0052", "primary_link": "L13", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0052_f01"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0053", "primary_link": "L14", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0053_f06", "tr0053_f09"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0053t", "primary_link": "L14", "has_hub": false, "twin_of": "tr0053", "near_miss_kind": "adjacent", "linking_fact_ids": ["tr0053t_f09"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0054", "primary_link": "L15", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0054_f03"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0054t", "primary_link": "L15", "has_hub": false, "twin_of": "tr0054", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0055", "primary_link": "L18", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0055_f01"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0055t", "primary_link": "L18", "has_hub": false, "twin_of": "tr0055", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0056", "primary_link": "L19", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0056_f01", "tr0056_f09"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0057", "primary_link": "L20", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0057_f06", "tr0057_f11"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0058", "primary_link": "L23", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0058_f01", "tr0058_f09"], "split": "train", "link_split": "train"}
 {"patient_id": "tr0059", "primary_link": "L24", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0059_f01"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0059t", "primary_link": "L24", "has_hub": false, "twin_of": "tr0059", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0060", "primary_link": "L25", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0060_f08", "tr0060_f11"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0061", "primary_link": "L27", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0061_f02", "tr0061_f09"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0061t", "primary_link": "L27", "has_hub": false, "twin_of": "tr0061", "near_miss_kind": "negated", "linking_fact_ids": ["tr0061t_f09"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0062", "primary_link": "L28", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0062_f01", "tr0062_f07"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0062t", "primary_link": "L28", "has_hub": false, "twin_of": "tr0062", "near_miss_kind": "adjacent", "linking_fact_ids": ["tr0062t_f07"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0063", "primary_link": "L31", "has_hub": false, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0063_f10"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0064", "primary_link": "L02", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0064_f05"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0060", "primary_link": "L25", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0060_f01", "tr0060_f08"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0061", "primary_link": "L27", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0061_f01", "tr0061_f07"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0062", "primary_link": "L28", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0062_f04", "tr0062_f09"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0062t", "primary_link": "L28", "has_hub": false, "twin_of": "tr0062", "near_miss_kind": "negated", "linking_fact_ids": ["tr0062t_f09"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0063", "primary_link": "L31", "has_hub": false, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0063_f09"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0064", "primary_link": "L02", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0064_f01"], "split": "train", "link_split": "train"}
 {"patient_id": "tr0064t", "primary_link": "L02", "has_hub": false, "twin_of": "tr0064", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0065", "primary_link": "L03", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0065_f04"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0065t", "primary_link": "L03", "has_hub": false, "twin_of": "tr0065", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0066", "primary_link": "L04", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0066_f04"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0065", "primary_link": "L03", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0065_f01"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0065t", "primary_link": "L03", "has_hub": false, "twin_of": "tr0065", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0066", "primary_link": "L04", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0066_f05"], "split": "train", "link_split": "train"}
 {"patient_id": "tr0066t", "primary_link": "L04", "has_hub": false, "twin_of": "tr0066", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0067", "primary_link": "L05", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0067_f01"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0067t", "primary_link": "L05", "has_hub": false, "twin_of": "tr0067", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0068", "primary_link": "L06", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0068_f01", "tr0068_f08"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0068t", "primary_link": "L06", "has_hub": false, "twin_of": "tr0068", "near_miss_kind": "relative", "linking_fact_ids": ["tr0068t_f08"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0069", "primary_link": "L07", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0069_f02"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0069t", "primary_link": "L07", "has_hub": false, "twin_of": "tr0069", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0070", "primary_link": "L08", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0070_f04"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0070t", "primary_link": "L08", "has_hub": false, "twin_of": "tr0070", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0067", "primary_link": "L05", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0067_f02"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0068", "primary_link": "L06", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0068_f04", "tr0068_f10"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0069", "primary_link": "L07", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0069_f08"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0069t", "primary_link": "L07", "has_hub": false, "twin_of": "tr0069", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0070", "primary_link": "L08", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0070_f03"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0070t", "primary_link": "L08", "has_hub": false, "twin_of": "tr0070", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
 {"patient_id": "tr0071", "primary_link": "L09", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0071_f01"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0071t", "primary_link": "L09", "has_hub": false, "twin_of": "tr0071", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0072", "primary_link": "L12", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0072_f02"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0072t", "primary_link": "L12", "has_hub": false, "twin_of": "tr0072", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0073", "primary_link": "L13", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0073_f05"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0073t", "primary_link": "L13", "has_hub": false, "twin_of": "tr0073", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0074", "primary_link": "L14", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0074_f03", "tr0074_f08"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0074t", "primary_link": "L14", "has_hub": false, "twin_of": "tr0074", "near_miss_kind": "negated", "linking_fact_ids": ["tr0074t_f08"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0075", "primary_link": "L15", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0075_f03"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0075t", "primary_link": "L15", "has_hub": false, "twin_of": "tr0075", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0076", "primary_link": "L18", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0076_f02"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0071t", "primary_link": "L09", "has_hub": false, "twin_of": "tr0071", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0072", "primary_link": "L12", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0072_f07"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0072t", "primary_link": "L12", "has_hub": false, "twin_of": "tr0072", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0073", "primary_link": "L13", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0073_f01"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0074", "primary_link": "L14", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0074_f01", "tr0074_f08"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0074t", "primary_link": "L14", "has_hub": false, "twin_of": "tr0074", "near_miss_kind": "adjacent", "linking_fact_ids": ["tr0074t_f08"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0075", "primary_link": "L15", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0075_f05"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0075t", "primary_link": "L15", "has_hub": false, "twin_of": "tr0075", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0076", "primary_link": "L18", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0076_f04"], "split": "train", "link_split": "train"}
 {"patient_id": "tr0076t", "primary_link": "L18", "has_hub": false, "twin_of": "tr0076", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0077", "primary_link": "L19", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0077_f08", "tr0077_f09"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0078", "primary_link": "L20", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0078_f05", "tr0078_f08"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0079", "primary_link": "L23", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0079_f01", "tr0079_f11"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0080", "primary_link": "L24", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0080_f02"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0080t", "primary_link": "L24", "has_hub": false, "twin_of": "tr0080", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0081", "primary_link": "L25", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0081_f01", "tr0081_f11"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0082", "primary_link": "L27", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0082_f01", "tr0082_f10"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0082t", "primary_link": "L27", "has_hub": false, "twin_of": "tr0082", "near_miss_kind": "relative", "linking_fact_ids": ["tr0082t_f10"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0083", "primary_link": "L28", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0083_f04", "tr0083_f10"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0083t", "primary_link": "L28", "has_hub": false, "twin_of": "tr0083", "near_miss_kind": "relative", "linking_fact_ids": ["tr0083t_f10"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0084", "primary_link": "L31", "has_hub": false, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0084_f08"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0077", "primary_link": "L19", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0077_f01", "tr0077_f11"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0078", "primary_link": "L20", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0078_f08", "tr0078_f11"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0079", "primary_link": "L23", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0079_f01", "tr0079_f07"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0080", "primary_link": "L24", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0080_f04"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0081", "primary_link": "L25", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0081_f06", "tr0081_f09"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0082", "primary_link": "L27", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0082_f01", "tr0082_f08"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0083", "primary_link": "L28", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0083_f04", "tr0083_f11"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0083t", "primary_link": "L28", "has_hub": false, "twin_of": "tr0083", "near_miss_kind": "negated", "linking_fact_ids": ["tr0083t_f11"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0084", "primary_link": "L31", "has_hub": false, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0084_f09"], "split": "train", "link_split": "train"}
 {"patient_id": "tr0085", "primary_link": "L02", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0085_f01"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0085t", "primary_link": "L02", "has_hub": false, "twin_of": "tr0085", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0086", "primary_link": "L03", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0086_f02"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0086t", "primary_link": "L03", "has_hub": false, "twin_of": "tr0086", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0087", "primary_link": "L04", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0087_f01"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0087t", "primary_link": "L04", "has_hub": false, "twin_of": "tr0087", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0088", "primary_link": "L05", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0088_f02"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0088t", "primary_link": "L05", "has_hub": false, "twin_of": "tr0088", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0089", "primary_link": "L06", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0089_f05", "tr0089_f11"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0089t", "primary_link": "L06", "has_hub": false, "twin_of": "tr0089", "near_miss_kind": "negated", "linking_fact_ids": ["tr0089t_f11"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0090", "primary_link": "L07", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0090_f05"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0090t", "primary_link": "L07", "has_hub": false, "twin_of": "tr0090", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0091", "primary_link": "L08", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0091_f01"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0091t", "primary_link": "L08", "has_hub": false, "twin_of": "tr0091", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0092", "primary_link": "L09", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0092_f02"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0092t", "primary_link": "L09", "has_hub": false, "twin_of": "tr0092", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0093", "primary_link": "L12", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0093_f01"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0093t", "primary_link": "L12", "has_hub": false, "twin_of": "tr0093", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0094", "primary_link": "L13", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0094_f04"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0094t", "primary_link": "L13", "has_hub": false, "twin_of": "tr0094", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0095", "primary_link": "L14", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0095_f02", "tr0095_f10"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0095t", "primary_link": "L14", "has_hub": false, "twin_of": "tr0095", "near_miss_kind": "relative", "linking_fact_ids": ["tr0095t_f10"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0096", "primary_link": "L15", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0096_f01"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0096t", "primary_link": "L15", "has_hub": false, "twin_of": "tr0096", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0097", "primary_link": "L18", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0097_f01"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0085t", "primary_link": "L02", "has_hub": false, "twin_of": "tr0085", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0086", "primary_link": "L03", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0086_f03"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0086t", "primary_link": "L03", "has_hub": false, "twin_of": "tr0086", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0087", "primary_link": "L04", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0087_f03"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0087t", "primary_link": "L04", "has_hub": false, "twin_of": "tr0087", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0088", "primary_link": "L05", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0088_f04"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0089", "primary_link": "L06", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0089_f05", "tr0089_f10"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0090", "primary_link": "L07", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0090_f01"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0090t", "primary_link": "L07", "has_hub": false, "twin_of": "tr0090", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0091", "primary_link": "L08", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0091_f03"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0091t", "primary_link": "L08", "has_hub": false, "twin_of": "tr0091", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0092", "primary_link": "L09", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0092_f05"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0092t", "primary_link": "L09", "has_hub": false, "twin_of": "tr0092", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0093", "primary_link": "L12", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0093_f03"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0093t", "primary_link": "L12", "has_hub": false, "twin_of": "tr0093", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0094", "primary_link": "L13", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0094_f03"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0095", "primary_link": "L14", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0095_f05", "tr0095_f09"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0095t", "primary_link": "L14", "has_hub": false, "twin_of": "tr0095", "near_miss_kind": "relative", "linking_fact_ids": ["tr0095t_f09"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0096", "primary_link": "L15", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0096_f02"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0096t", "primary_link": "L15", "has_hub": false, "twin_of": "tr0096", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0097", "primary_link": "L18", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0097_f04"], "split": "train", "link_split": "train"}
 {"patient_id": "tr0097t", "primary_link": "L18", "has_hub": false, "twin_of": "tr0097", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0098", "primary_link": "L19", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0098_f05", "tr0098_f11"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0099", "primary_link": "L20", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0099_f03", "tr0099_f08"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0100", "primary_link": "L23", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0100_f04", "tr0100_f10"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0101", "primary_link": "L24", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0101_f08"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0101t", "primary_link": "L24", "has_hub": false, "twin_of": "tr0101", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0102", "primary_link": "L25", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0102_f03", "tr0102_f08"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0103", "primary_link": "L27", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0103_f05", "tr0103_f10"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0103t", "primary_link": "L27", "has_hub": false, "twin_of": "tr0103", "near_miss_kind": "negated", "linking_fact_ids": ["tr0103t_f10"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0104", "primary_link": "L28", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0104_f06", "tr0104_f09"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0104t", "primary_link": "L28", "has_hub": false, "twin_of": "tr0104", "near_miss_kind": "negated", "linking_fact_ids": ["tr0104t_f09"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0105", "primary_link": "L31", "has_hub": false, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0105_f07"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0106", "primary_link": "L02", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0106_f01"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0106t", "primary_link": "L02", "has_hub": false, "twin_of": "tr0106", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0107", "primary_link": "L03", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0107_f05"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0107t", "primary_link": "L03", "has_hub": false, "twin_of": "tr0107", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0108", "primary_link": "L04", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0108_f04"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0098", "primary_link": "L19", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0098_f04", "tr0098_f11"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0099", "primary_link": "L20", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0099_f07", "tr0099_f09"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0100", "primary_link": "L23", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0100_f02", "tr0100_f10"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0101", "primary_link": "L24", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0101_f05"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0102", "primary_link": "L25", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0102_f01", "tr0102_f10"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0103", "primary_link": "L27", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0103_f01", "tr0103_f11"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0104", "primary_link": "L28", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0104_f01", "tr0104_f09"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0104t", "primary_link": "L28", "has_hub": false, "twin_of": "tr0104", "near_miss_kind": "relative", "linking_fact_ids": ["tr0104t_f09"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0105", "primary_link": "L31", "has_hub": false, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0105_f08"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0106", "primary_link": "L02", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0106_f06"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0106t", "primary_link": "L02", "has_hub": false, "twin_of": "tr0106", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0107", "primary_link": "L03", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0107_f02"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0107t", "primary_link": "L03", "has_hub": false, "twin_of": "tr0107", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0108", "primary_link": "L04", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0108_f03"], "split": "train", "link_split": "train"}
 {"patient_id": "tr0108t", "primary_link": "L04", "has_hub": false, "twin_of": "tr0108", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0109", "primary_link": "L05", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0109_f01"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0109t", "primary_link": "L05", "has_hub": false, "twin_of": "tr0109", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0110", "primary_link": "L06", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0110_f06", "tr0110_f10"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0110t", "primary_link": "L06", "has_hub": false, "twin_of": "tr0110", "near_miss_kind": "adjacent", "linking_fact_ids": ["tr0110t_f10"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0111", "primary_link": "L07", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0111_f05"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0111t", "primary_link": "L07", "has_hub": false, "twin_of": "tr0111", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0112", "primary_link": "L08", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0112_f01"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0109", "primary_link": "L05", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0109_f03"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0110", "primary_link": "L06", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0110_f04", "tr0110_f10"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0111", "primary_link": "L07", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0111_f04"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0111t", "primary_link": "L07", "has_hub": false, "twin_of": "tr0111", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0112", "primary_link": "L08", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0112_f04"], "split": "train", "link_split": "train"}
 {"patient_id": "tr0112t", "primary_link": "L08", "has_hub": false, "twin_of": "tr0112", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0113", "primary_link": "L09", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0113_f02"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0113", "primary_link": "L09", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0113_f08"], "split": "train", "link_split": "train"}
 {"patient_id": "tr0113t", "primary_link": "L09", "has_hub": false, "twin_of": "tr0113", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
 {"patient_id": "tr0114", "primary_link": "L12", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0114_f04"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0114t", "primary_link": "L12", "has_hub": false, "twin_of": "tr0114", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0115", "primary_link": "L13", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0115_f04"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0115t", "primary_link": "L13", "has_hub": false, "twin_of": "tr0115", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0116", "primary_link": "L14", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0116_f03", "tr0116_f10"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0116t", "primary_link": "L14", "has_hub": false, "twin_of": "tr0116", "near_miss_kind": "adjacent", "linking_fact_ids": ["tr0116t_f10"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0117", "primary_link": "L15", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0117_f03"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0117t", "primary_link": "L15", "has_hub": false, "twin_of": "tr0117", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0114t", "primary_link": "L12", "has_hub": false, "twin_of": "tr0114", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0115", "primary_link": "L13", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0115_f01"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0116", "primary_link": "L14", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0116_f04", "tr0116_f09"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0116t", "primary_link": "L14", "has_hub": false, "twin_of": "tr0116", "near_miss_kind": "adjacent", "linking_fact_ids": ["tr0116t_f09"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0117", "primary_link": "L15", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0117_f01"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0117t", "primary_link": "L15", "has_hub": false, "twin_of": "tr0117", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
 {"patient_id": "tr0118", "primary_link": "L18", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0118_f03"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0118t", "primary_link": "L18", "has_hub": false, "twin_of": "tr0118", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0119", "primary_link": "L19", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0119_f04", "tr0119_f11"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0120", "primary_link": "L20", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0120_f01", "tr0120_f09"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0121", "primary_link": "L23", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0121_f05", "tr0121_f10"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0122", "primary_link": "L24", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0122_f01"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0122t", "primary_link": "L24", "has_hub": false, "twin_of": "tr0122", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0123", "primary_link": "L25", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0123_f03", "tr0123_f09"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0124", "primary_link": "L27", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0124_f05", "tr0124_f08"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0124t", "primary_link": "L27", "has_hub": false, "twin_of": "tr0124", "near_miss_kind": "negated", "linking_fact_ids": ["tr0124t_f08"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0125", "primary_link": "L28", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0125_f02", "tr0125_f08"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0125t", "primary_link": "L28", "has_hub": false, "twin_of": "tr0125", "near_miss_kind": "negated", "linking_fact_ids": ["tr0125t_f08"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0126", "primary_link": "L31", "has_hub": false, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0126_f09"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0118t", "primary_link": "L18", "has_hub": false, "twin_of": "tr0118", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0119", "primary_link": "L19", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0119_f04", "tr0119_f09"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0120", "primary_link": "L20", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0120_f01", "tr0120_f08"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0121", "primary_link": "L23", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0121_f05", "tr0121_f11"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0122", "primary_link": "L24", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0122_f02"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0123", "primary_link": "L25", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0123_f06", "tr0123_f09"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0124", "primary_link": "L27", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0124_f01", "tr0124_f09"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0125", "primary_link": "L28", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0125_f03", "tr0125_f09"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0125t", "primary_link": "L28", "has_hub": false, "twin_of": "tr0125", "near_miss_kind": "adjacent", "linking_fact_ids": ["tr0125t_f09"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0126", "primary_link": "L31", "has_hub": false, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0126_f08"], "split": "train", "link_split": "train"}
 {"patient_id": "tr0127", "primary_link": "L02", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0127_f01"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0127t", "primary_link": "L02", "has_hub": false, "twin_of": "tr0127", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0128", "primary_link": "L03", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0128_f02"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0127t", "primary_link": "L02", "has_hub": false, "twin_of": "tr0127", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0128", "primary_link": "L03", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0128_f06"], "split": "train", "link_split": "train"}
 {"patient_id": "tr0128t", "primary_link": "L03", "has_hub": false, "twin_of": "tr0128", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
 {"patient_id": "tr0129", "primary_link": "L04", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0129_f04"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0129t", "primary_link": "L04", "has_hub": false, "twin_of": "tr0129", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0129t", "primary_link": "L04", "has_hub": false, "twin_of": "tr0129", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
 {"patient_id": "tr0130", "primary_link": "L05", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0130_f04"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0130t", "primary_link": "L05", "has_hub": false, "twin_of": "tr0130", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0131", "primary_link": "L06", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0131_f07", "tr0131_f09"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0131t", "primary_link": "L06", "has_hub": false, "twin_of": "tr0131", "near_miss_kind": "relative", "linking_fact_ids": ["tr0131t_f09"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0131", "primary_link": "L06", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0131_f01", "tr0131_f08"], "split": "train", "link_split": "train"}
 {"patient_id": "tr0132", "primary_link": "L07", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0132_f01"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0132t", "primary_link": "L07", "has_hub": false, "twin_of": "tr0132", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0132t", "primary_link": "L07", "has_hub": false, "twin_of": "tr0132", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
 {"patient_id": "tr0133", "primary_link": "L08", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0133_f01"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0133t", "primary_link": "L08", "has_hub": false, "twin_of": "tr0133", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0134", "primary_link": "L09", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0134_f01"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0133t", "primary_link": "L08", "has_hub": false, "twin_of": "tr0133", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0134", "primary_link": "L09", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0134_f05"], "split": "train", "link_split": "train"}
 {"patient_id": "tr0134t", "primary_link": "L09", "has_hub": false, "twin_of": "tr0134", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
 {"patient_id": "tr0135", "primary_link": "L12", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0135_f01"], "split": "train", "link_split": "train"}
 {"patient_id": "tr0135t", "primary_link": "L12", "has_hub": false, "twin_of": "tr0135", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0136", "primary_link": "L13", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0136_f01"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0136t", "primary_link": "L13", "has_hub": false, "twin_of": "tr0136", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0137", "primary_link": "L14", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0137_f04", "tr0137_f07"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0137t", "primary_link": "L14", "has_hub": false, "twin_of": "tr0137", "near_miss_kind": "relative", "linking_fact_ids": ["tr0137t_f07"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0138", "primary_link": "L15", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0138_f01"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0138t", "primary_link": "L15", "has_hub": false, "twin_of": "tr0138", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0139", "primary_link": "L18", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0139_f06"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0136", "primary_link": "L13", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0136_f03"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0137", "primary_link": "L14", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0137_f01", "tr0137_f10"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0137t", "primary_link": "L14", "has_hub": false, "twin_of": "tr0137", "near_miss_kind": "adjacent", "linking_fact_ids": ["tr0137t_f10"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0138", "primary_link": "L15", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0138_f02"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0138t", "primary_link": "L15", "has_hub": false, "twin_of": "tr0138", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0139", "primary_link": "L18", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0139_f03"], "split": "train", "link_split": "train"}
 {"patient_id": "tr0139t", "primary_link": "L18", "has_hub": false, "twin_of": "tr0139", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0140", "primary_link": "L19", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0140_f02", "tr0140_f07"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0141", "primary_link": "L20", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0141_f04", "tr0141_f08"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0142", "primary_link": "L23", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0142_f01", "tr0142_f10"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0140", "primary_link": "L19", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0140_f05", "tr0140_f10"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0141", "primary_link": "L20", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0141_f06", "tr0141_f10"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0142", "primary_link": "L23", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0142_f01", "tr0142_f08"], "split": "train", "link_split": "train"}
 {"patient_id": "tr0143", "primary_link": "L24", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0143_f01"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0143t", "primary_link": "L24", "has_hub": false, "twin_of": "tr0143", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0144", "primary_link": "L25", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0144_f02", "tr0144_f09"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0145", "primary_link": "L27", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0145_f08", "tr0145_f11"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0145t", "primary_link": "L27", "has_hub": false, "twin_of": "tr0145", "near_miss_kind": "relative", "linking_fact_ids": ["tr0145t_f11"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0146", "primary_link": "L28", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0146_f04", "tr0146_f10"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0146t", "primary_link": "L28", "has_hub": false, "twin_of": "tr0146", "near_miss_kind": "adjacent", "linking_fact_ids": ["tr0146t_f10"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0147", "primary_link": "L31", "has_hub": false, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0147_f10"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0148", "primary_link": "L02", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0148_f04"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0144", "primary_link": "L25", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0144_f03", "tr0144_f10"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0145", "primary_link": "L27", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0145_f07", "tr0145_f08"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0146", "primary_link": "L28", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0146_f01", "tr0146_f08"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0146t", "primary_link": "L28", "has_hub": false, "twin_of": "tr0146", "near_miss_kind": "negated", "linking_fact_ids": ["tr0146t_f08"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0147", "primary_link": "L31", "has_hub": false, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0147_f08"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0148", "primary_link": "L02", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0148_f02"], "split": "train", "link_split": "train"}
 {"patient_id": "tr0148t", "primary_link": "L02", "has_hub": false, "twin_of": "tr0148", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0149", "primary_link": "L03", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0149_f01"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0149t", "primary_link": "L03", "has_hub": false, "twin_of": "tr0149", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0150", "primary_link": "L04", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0150_f03"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0150t", "primary_link": "L04", "has_hub": false, "twin_of": "tr0150", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0151", "primary_link": "L05", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0151_f04"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0151t", "primary_link": "L05", "has_hub": false, "twin_of": "tr0151", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0152", "primary_link": "L06", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0152_f01", "tr0152_f07"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0152t", "primary_link": "L06", "has_hub": false, "twin_of": "tr0152", "near_miss_kind": "negated", "linking_fact_ids": ["tr0152t_f07"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0153", "primary_link": "L07", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0153_f08"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0153t", "primary_link": "L07", "has_hub": false, "twin_of": "tr0153", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0149", "primary_link": "L03", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0149_f06"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0149t", "primary_link": "L03", "has_hub": false, "twin_of": "tr0149", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0150", "primary_link": "L04", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0150_f05"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0150t", "primary_link": "L04", "has_hub": false, "twin_of": "tr0150", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0151", "primary_link": "L05", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0151_f01"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0152", "primary_link": "L06", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0152_f02", "tr0152_f09"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0153", "primary_link": "L07", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0153_f03"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0153t", "primary_link": "L07", "has_hub": false, "twin_of": "tr0153", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
 {"patient_id": "tr0154", "primary_link": "L08", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0154_f02"], "split": "train", "link_split": "train"}
 {"patient_id": "tr0154t", "primary_link": "L08", "has_hub": false, "twin_of": "tr0154", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0155", "primary_link": "L09", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0155_f03"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0155t", "primary_link": "L09", "has_hub": false, "twin_of": "tr0155", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0155", "primary_link": "L09", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0155_f01"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0155t", "primary_link": "L09", "has_hub": false, "twin_of": "tr0155", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
 {"patient_id": "tr0156", "primary_link": "L12", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0156_f01"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0156t", "primary_link": "L12", "has_hub": false, "twin_of": "tr0156", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0157", "primary_link": "L13", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0157_f05"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0157t", "primary_link": "L13", "has_hub": false, "twin_of": "tr0157", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0158", "primary_link": "L14", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0158_f04", "tr0158_f07"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0158t", "primary_link": "L14", "has_hub": false, "twin_of": "tr0158", "near_miss_kind": "relative", "linking_fact_ids": ["tr0158t_f07"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0159", "primary_link": "L15", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0159_f01"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0156t", "primary_link": "L12", "has_hub": false, "twin_of": "tr0156", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0157", "primary_link": "L13", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0157_f06"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0158", "primary_link": "L14", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0158_f05", "tr0158_f10"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0158t", "primary_link": "L14", "has_hub": false, "twin_of": "tr0158", "near_miss_kind": "relative", "linking_fact_ids": ["tr0158t_f10"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0159", "primary_link": "L15", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0159_f02"], "split": "train", "link_split": "train"}
 {"patient_id": "tr0159t", "primary_link": "L15", "has_hub": false, "twin_of": "tr0159", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0160", "primary_link": "L18", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0160_f03"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0160t", "primary_link": "L18", "has_hub": false, "twin_of": "tr0160", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0161", "primary_link": "L19", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0161_f05", "tr0161_f09"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0162", "primary_link": "L20", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0162_f06", "tr0162_f10"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0163", "primary_link": "L23", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0163_f02", "tr0163_f09"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0164", "primary_link": "L24", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0164_f02"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0164t", "primary_link": "L24", "has_hub": false, "twin_of": "tr0164", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0165", "primary_link": "L25", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0165_f05", "tr0165_f10"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0166", "primary_link": "L27", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0166_f02", "tr0166_f11"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0166t", "primary_link": "L27", "has_hub": false, "twin_of": "tr0166", "near_miss_kind": "relative", "linking_fact_ids": ["tr0166t_f11"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0167", "primary_link": "L28", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0167_f02", "tr0167_f09"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0167t", "primary_link": "L28", "has_hub": false, "twin_of": "tr0167", "near_miss_kind": "adjacent", "linking_fact_ids": ["tr0167t_f09"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0160", "primary_link": "L18", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0160_f04"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0160t", "primary_link": "L18", "has_hub": false, "twin_of": "tr0160", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0161", "primary_link": "L19", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0161_f06", "tr0161_f08"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0162", "primary_link": "L20", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0162_f04", "tr0162_f10"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0163", "primary_link": "L23", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0163_f03", "tr0163_f11"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0164", "primary_link": "L24", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0164_f01"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0165", "primary_link": "L25", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0165_f04", "tr0165_f08"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0166", "primary_link": "L27", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0166_f06", "tr0166_f10"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0167", "primary_link": "L28", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0167_f01", "tr0167_f09"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0167t", "primary_link": "L28", "has_hub": false, "twin_of": "tr0167", "near_miss_kind": "relative", "linking_fact_ids": ["tr0167t_f09"], "split": "train", "link_split": "train"}
 {"patient_id": "tr0168", "primary_link": "L31", "has_hub": false, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0168_f10"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0169", "primary_link": "L02", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0169_f05"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0169t", "primary_link": "L02", "has_hub": false, "twin_of": "tr0169", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0170", "primary_link": "L03", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0170_f03"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0169", "primary_link": "L02", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0169_f02"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0169t", "primary_link": "L02", "has_hub": false, "twin_of": "tr0169", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0170", "primary_link": "L03", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0170_f01"], "split": "train", "link_split": "train"}
 {"patient_id": "tr0170t", "primary_link": "L03", "has_hub": false, "twin_of": "tr0170", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0171", "primary_link": "L04", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0171_f07"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0171t", "primary_link": "L04", "has_hub": false, "twin_of": "tr0171", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0172", "primary_link": "L05", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0172_f01"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0172t", "primary_link": "L05", "has_hub": false, "twin_of": "tr0172", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0173", "primary_link": "L06", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0173_f02", "tr0173_f08"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0173t", "primary_link": "L06", "has_hub": false, "twin_of": "tr0173", "near_miss_kind": "relative", "linking_fact_ids": ["tr0173t_f08"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0174", "primary_link": "L07", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0174_f06"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0174t", "primary_link": "L07", "has_hub": false, "twin_of": "tr0174", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0171", "primary_link": "L04", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0171_f05"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0171t", "primary_link": "L04", "has_hub": false, "twin_of": "tr0171", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0172", "primary_link": "L05", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0172_f05"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0173", "primary_link": "L06", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0173_f01", "tr0173_f11"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0174", "primary_link": "L07", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0174_f01"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0174t", "primary_link": "L07", "has_hub": false, "twin_of": "tr0174", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
 {"patient_id": "tr0175", "primary_link": "L08", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0175_f02"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0175t", "primary_link": "L08", "has_hub": false, "twin_of": "tr0175", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0176", "primary_link": "L09", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0176_f05"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0176t", "primary_link": "L09", "has_hub": false, "twin_of": "tr0176", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0175t", "primary_link": "L08", "has_hub": false, "twin_of": "tr0175", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0176", "primary_link": "L09", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0176_f01"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0176t", "primary_link": "L09", "has_hub": false, "twin_of": "tr0176", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
 {"patient_id": "tr0177", "primary_link": "L12", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0177_f03"], "split": "train", "link_split": "train"}
 {"patient_id": "tr0177t", "primary_link": "L12", "has_hub": false, "twin_of": "tr0177", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0178", "primary_link": "L13", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0178_f08"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0178t", "primary_link": "L13", "has_hub": false, "twin_of": "tr0178", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0179", "primary_link": "L14", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0179_f01", "tr0179_f08"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0179t", "primary_link": "L14", "has_hub": false, "twin_of": "tr0179", "near_miss_kind": "adjacent", "linking_fact_ids": ["tr0179t_f08"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0180", "primary_link": "L15", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0180_f01"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0180t", "primary_link": "L15", "has_hub": false, "twin_of": "tr0180", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0181", "primary_link": "L18", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0181_f01"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0181t", "primary_link": "L18", "has_hub": false, "twin_of": "tr0181", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0182", "primary_link": "L19", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0182_f02", "tr0182_f08"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0183", "primary_link": "L20", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0183_f02", "tr0183_f09"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0184", "primary_link": "L23", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0184_f05", "tr0184_f09"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0185", "primary_link": "L24", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0185_f07"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0185t", "primary_link": "L24", "has_hub": false, "twin_of": "tr0185", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0178", "primary_link": "L13", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0178_f01"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0179", "primary_link": "L14", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0179_f06", "tr0179_f10"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0179t", "primary_link": "L14", "has_hub": false, "twin_of": "tr0179", "near_miss_kind": "relative", "linking_fact_ids": ["tr0179t_f10"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0180", "primary_link": "L15", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0180_f02"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0180t", "primary_link": "L15", "has_hub": false, "twin_of": "tr0180", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0181", "primary_link": "L18", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0181_f04"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0181t", "primary_link": "L18", "has_hub": false, "twin_of": "tr0181", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0182", "primary_link": "L19", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0182_f04", "tr0182_f08"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0183", "primary_link": "L20", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0183_f06", "tr0183_f10"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0184", "primary_link": "L23", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0184_f02", "tr0184_f09"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0185", "primary_link": "L24", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0185_f02"], "split": "train", "link_split": "train"}
 {"patient_id": "tr0186", "primary_link": "L25", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0186_f01", "tr0186_f11"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0187", "primary_link": "L27", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0187_f02", "tr0187_f10"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0187t", "primary_link": "L27", "has_hub": false, "twin_of": "tr0187", "near_miss_kind": "adjacent", "linking_fact_ids": ["tr0187t_f10"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0188", "primary_link": "L28", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0188_f04", "tr0188_f09"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0188t", "primary_link": "L28", "has_hub": false, "twin_of": "tr0188", "near_miss_kind": "relative", "linking_fact_ids": ["tr0188t_f09"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0189", "primary_link": "L31", "has_hub": false, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0189_f07"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0190", "primary_link": "L02", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0190_f02"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0187", "primary_link": "L27", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0187_f01", "tr0187_f10"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0188", "primary_link": "L28", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0188_f04", "tr0188_f08"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0188t", "primary_link": "L28", "has_hub": false, "twin_of": "tr0188", "near_miss_kind": "adjacent", "linking_fact_ids": ["tr0188t_f08"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0189", "primary_link": "L31", "has_hub": false, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0189_f10"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0190", "primary_link": "L02", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0190_f05"], "split": "train", "link_split": "train"}
 {"patient_id": "tr0190t", "primary_link": "L02", "has_hub": false, "twin_of": "tr0190", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0191", "primary_link": "L03", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0191_f05"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0191t", "primary_link": "L03", "has_hub": false, "twin_of": "tr0191", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0192", "primary_link": "L04", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0192_f03"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0192t", "primary_link": "L04", "has_hub": false, "twin_of": "tr0192", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0193", "primary_link": "L05", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0193_f01"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0193t", "primary_link": "L05", "has_hub": false, "twin_of": "tr0193", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0194", "primary_link": "L06", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0194_f03", "tr0194_f11"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0194t", "primary_link": "L06", "has_hub": false, "twin_of": "tr0194", "near_miss_kind": "adjacent", "linking_fact_ids": ["tr0194t_f11"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0195", "primary_link": "L07", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0195_f04"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0191", "primary_link": "L03", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0191_f02"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0191t", "primary_link": "L03", "has_hub": false, "twin_of": "tr0191", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0192", "primary_link": "L04", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0192_f01"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0192t", "primary_link": "L04", "has_hub": false, "twin_of": "tr0192", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0193", "primary_link": "L05", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0193_f06"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0194", "primary_link": "L06", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0194_f05", "tr0194_f11"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0195", "primary_link": "L07", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0195_f01"], "split": "train", "link_split": "train"}
 {"patient_id": "tr0195t", "primary_link": "L07", "has_hub": false, "twin_of": "tr0195", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0196", "primary_link": "L08", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0196_f01"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0196t", "primary_link": "L08", "has_hub": false, "twin_of": "tr0196", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0196", "primary_link": "L08", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0196_f05"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0196t", "primary_link": "L08", "has_hub": false, "twin_of": "tr0196", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
 {"patient_id": "tr0197", "primary_link": "L09", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0197_f06"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0197t", "primary_link": "L09", "has_hub": false, "twin_of": "tr0197", "near_miss_kind": "negated", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0198", "primary_link": "L12", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0198_f01"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0198t", "primary_link": "L12", "has_hub": false, "twin_of": "tr0198", "near_miss_kind": "adjacent", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0199", "primary_link": "L13", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0199_f06"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0199t", "primary_link": "L13", "has_hub": false, "twin_of": "tr0199", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
-{"patient_id": "tr0200", "primary_link": "L14", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0200_f05", "tr0200_f09"], "split": "train", "link_split": "train"}
-{"patient_id": "tr0200t", "primary_link": "L14", "has_hub": false, "twin_of": "tr0200", "near_miss_kind": "negated", "linking_fact_ids": ["tr0200t_f09"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0197t", "primary_link": "L09", "has_hub": false, "twin_of": "tr0197", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0198", "primary_link": "L12", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0198_f05"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0198t", "primary_link": "L12", "has_hub": false, "twin_of": "tr0198", "near_miss_kind": "relative", "linking_fact_ids": [], "split": "train", "link_split": "train"}
+{"patient_id": "tr0199", "primary_link": "L13", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0199_f02"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0200", "primary_link": "L14", "has_hub": true, "twin_of": null, "near_miss_kind": null, "linking_fact_ids": ["tr0200_f04", "tr0200_f08"], "split": "train", "link_split": "train"}
+{"patient_id": "tr0200t", "primary_link": "L14", "has_hub": false, "twin_of": "tr0200", "near_miss_kind": "negated", "linking_fact_ids": ["tr0200t_f08"], "split": "train", "link_split": "train"}
