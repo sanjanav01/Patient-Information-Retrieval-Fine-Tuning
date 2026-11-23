@@ -40,6 +40,9 @@ class DenseRetriever:
     def __init__(self, corpus, model_name, batch_size=16, device=None):
         from sentence_transformers import SentenceTransformer
         self.model = SentenceTransformer(model_name, device=device)
+        # Always full precision. Some checkpoints load in half precision by default, and the
+        # base and fine-tuned models must be scored under the same numerics.
+        self.model.float()
         self.batch_size = batch_size
         self.ids = [p["passage_id"] for p in corpus]
         self.doc_emb = self.model.encode(

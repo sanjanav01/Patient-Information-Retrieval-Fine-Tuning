@@ -157,7 +157,7 @@ def main():
         select_model = retriever.model  # the same model picks facts for 'selected'
         if args.select_model and args.select_model != args.model:
             from sentence_transformers import SentenceTransformer
-            select_model = SentenceTransformer(args.select_model)
+            select_model = SentenceTransformer(args.select_model).float()
 
     per_item, summary = run_eval(corpus, records, test, retriever, args.conditions,
                                  select_model=select_model)

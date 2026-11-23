@@ -62,7 +62,7 @@ def main():
     ap.add_argument("--epochs", type=float, default=3)
     ap.add_argument("--lr", type=float, default=2e-5)
     ap.add_argument("--batch-size", type=int, default=32)
-    ap.add_argument("--mini-batch-size", type=int, default=8,
+    ap.add_argument("--mini-batch-size", type=int, default=4,
                     help="chunk size for the gradient cache; lower it if the GPU runs out of memory")
     ap.add_argument("--max-seq-length", type=int, default=512)
     ap.add_argument("--seed", type=int, default=13)
@@ -85,6 +85,14 @@ def main():
     corpus = load_jsonl(args.corpus)
 
     model = SentenceTransformer(args.base_model)
+    # Full-precision master weights. The checkpoint loads in bfloat16 by default, which (a) breaks
+    # mixed-precision training and (b) is too coarse for small learning-rate updates to register.
+    model.float()
+    if torch.cuda.is_available():
+        print(f"GPU {torch.cuda.get_device_name(0)}, "
+              f"{torch.cuda.get_device_properties(0).total_memory / 1e9:.1f} GB; "
+              f"weights {next(model.parameters()).dtype}; mini-batch {args.mini_batch_size}; "
+              f"mixed precision {'off' if args.no_fp16 else 'fp16'}", flush=True)
     # 'selected' needs a model to pick the facts. The untouched base model does it, before any
     # weight changes, so fact selection is identical for the base and the fine-tuned retriever.
     selector = model if args.condition == "selected" else None
