@@ -113,7 +113,19 @@ def main():
         report_to="none",
         seed=args.seed,
     )
-    trainer = SentenceTransformerTrainer(model=model, args=targs, train_dataset=dataset, loss=loss)
+    from transformers import TrainerCallback
+
+    class StopOnBadLoss(TrainerCallback):
+        """Stop at the first logged loss that is not a number, instead of at the end."""
+        def on_log(self, args_, state, control, logs=None, **kw):
+            loss_value = (logs or {}).get("loss")
+            if loss_value is not None:
+                print(f"step {state.global_step}/{state.max_steps}  loss {loss_value:.4f}", flush=True)
+                if not math.isfinite(loss_value):
+                    raise SystemExit("training loss is not a number; rerun with --no-fp16")
+
+    trainer = SentenceTransformerTrainer(model=model, args=targs, train_dataset=dataset, loss=loss,
+                                         callbacks=[StopOnBadLoss()])
     result = trainer.train()
     if not math.isfinite(result.training_loss):
         raise SystemExit("training loss is not a number; rerun with --no-fp16")
