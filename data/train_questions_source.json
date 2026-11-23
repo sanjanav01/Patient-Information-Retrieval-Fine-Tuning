@@ -1,0 +1,131 @@
+{
+ "_about": "Hand-written TRAINING questions, four wordings per training link. None repeats a test wording (src/make_train.py checks this). Held-out links have no entry here on purpose. Same question rule as the test set: a specific situation with a reason behind it, wording a patient would really type, no facts that belong in the record, nothing that points at the answer. DRAFT: needs human review.",
+ "linked": {
+  "L02": [
+   "I have stopped looking forward to things and I cry over nothing. Should I tell my doctor?",
+   "For the past few weeks I have felt empty and I am cancelling plans with friends. Is it time to get help?",
+   "My mood has been really low since the summer and it is not lifting. What should I do?",
+   "I feel hopeless most mornings and work is getting harder. Is this something a doctor can help with?"
+  ],
+  "L03": [
+   "I lie awake going over everything that could go wrong. Is that worth seeing a doctor about?",
+   "I feel tense and jumpy most of the day for no clear reason. Should I get it looked at?",
+   "My stomach is in knots from nerves before almost everything now. Is there help for this?",
+   "I had what felt like a panic attack at the shops last week and now I dread going back. What should I do?"
+  ],
+  "L04": [
+   "Nobody has ever mentioned testing me for diabetes. Should I be asking about it?",
+   "How often should I be getting my blood sugar tested?",
+   "My mum was just told she has type 2 diabetes. Should I be getting checked too?",
+   "My blood sugar was normal last year. Do I need to have it checked again this year?"
+  ],
+  "L05": [
+   "My doctor wants to check me for diabetes. Is one fasting blood test good enough?",
+   "I was offered the test where you drink a sugary drink and wait two hours. Is it really necessary or can I do the quick one?",
+   "The clinic only does the HbA1c test for diabetes. Is that accurate enough for me?",
+   "There seem to be a few different tests for blood sugar. Which one gives the most reliable answer?"
+  ],
+  "L06": [
+   "We are going to start trying for a baby soon. Do I need a diabetes test first?",
+   "I have a pre-pregnancy check-up booked. Which tests should I make sure are included?",
+   "I just found out I am pregnant. Should my blood sugar be tested early on or only later?",
+   "My friend was not tested for diabetes until late in her pregnancy. Should I be tested sooner than that?"
+  ],
+  "L07": [
+   "My doctor has never ordered a cholesterol test for me. Should I bring it up?",
+   "I eat fairly well and I am not overweight. Do I still need my cholesterol checked?",
+   "My brother was just told his cholesterol is high. Should I get mine tested?",
+   "My annual bloods are coming up. Should cholesterol be on the list?"
+  ],
+  "L08": [
+   "My blood pressure was fine when it was taken two years ago. Is it time to have it checked again?",
+   "The gym has a blood pressure machine. Should I be using it regularly?",
+   "Is a blood pressure check once a year enough for someone like me?",
+   "Nobody took my blood pressure at my last appointment. Should I have asked for it?"
+  ],
+  "L09": [
+   "Heart disease runs on my mum's side of the family. Should I be doing anything about it now?",
+   "I got an invitation for a heart health check. Is it worth going at my age?",
+   "Am I too young to be worrying about my heart?",
+   "My friend had a stroke at 45 and it scared me. Is there something I should be getting checked?"
+  ],
+  "L12": [
+   "I spend hours worrying about how I look before I leave the house. Is that something I can get help with?",
+   "I turned down a beach holiday because I cannot stand how my body looks. What can I do about feeling this way?",
+   "I feel so self-conscious about my appearance that I dread meeting new people. Who can I talk to?",
+   "I keep comparing my body to everyone else's and it leaves me miserable. Is this worth mentioning to a doctor?"
+  ],
+  "L13": [
+   "I hardly ever feel like having sex any more and I miss it. Is there a reason this happens?",
+   "My sex drive has disappeared over the past year and it is upsetting me. Should I talk to someone?",
+   "I feel too self-conscious to enjoy sex lately. Is this something a doctor can help with?",
+   "Sex has stopped feeling good and I do not know why. What could be causing it?"
+  ],
+  "L14": [
+   "I have to choose between counselling and tablets for my depression. How do I decide?",
+   "I am nervous about starting antidepressants because I have heard they cause weight gain. Is that true?",
+   "My doctor gave me a prescription for my depression but I have not started it yet. What should I ask first?",
+   "Is therapy enough for my depression or will I need medication as well?"
+  ],
+  "L15": [
+   "I started going to the gym three times a week but my weight is exactly the same. Am I wasting my time?",
+   "Does exercise still count for anything if I am not getting any slimmer?",
+   "I have been swimming twice a week since spring and I have not lost a pound. Should I keep going?",
+   "My jeans fit the same after months of running. Is the running doing me any good?"
+  ],
+  "L18": [
+   "I never know when my period is going to turn up. Would going on the pill fix that?",
+   "My cycle is so unpredictable that I cannot plan around it. Could birth control pills help?",
+   "I am tired of my period arriving at random. Is the pill a sensible option for that?",
+   "I want my periods to come on a schedule. Would the contraceptive pill do that for me?"
+  ],
+  "L19": [
+   "My doctor suggested metformin but I do not have diabetes. Why would I need it?",
+   "I have a prescription for metformin that I have not filled yet. What would it actually do for me?",
+   "A friend takes metformin and says it helped her. Could it be worth asking about for me?",
+   "I was told metformin is an option for me. What are the benefits and the downsides?"
+  ],
+  "L20": [
+   "I have been running to the toilet with diarrhoea since the start of the month. Why is this happening?",
+   "My stomach cramps and feels unsettled after meals lately. Could it be something I am taking?",
+   "I have felt bloated with loose stools for a few weeks. Will it pass or do I need to do something?",
+   "My digestion has been a mess recently and I cannot work out why. What should I do?"
+  ],
+  "L23": [
+   "We are thinking of trying for a baby. Do I need to change anything about my medication first?",
+   "Is it safe to get pregnant while I am taking my current medication?",
+   "I would like to stop taking my contraceptive. Is there any reason I should not?",
+   "I missed a few of my contraceptive pills this month. Is that a problem with the other medication I take?"
+  ],
+  "L24": [
+   "I can see my scalp through my hair at the front and it is knocking my confidence. What can be done?",
+   "My hair is getting noticeably thinner on top. Is there any treatment that works?",
+   "I am losing so much hair that I have started wearing hats to hide it. What are my options?",
+   "The hair at my temples keeps getting thinner. Should I ask my doctor about medication for it?"
+  ],
+  "L25": [
+   "I am still plucking hairs from my chin and neck most mornings. Is there another treatment I can ask about?",
+   "The hair on my face has not improved at all. Is there something else I could be taking?",
+   "I was hoping my facial hair would have reduced by now. What is the next step?",
+   "Shaving my face every other day is wearing me down. Is there a medication that would help more?"
+  ],
+  "L27": [
+   "Am I at higher risk of anything in this pregnancy that I should know about?",
+   "My midwife appointment is next week. What should I make sure they know about me?",
+   "What warning signs should I look out for over the next few months of this pregnancy?",
+   "Will I need closer monitoring than usual while I am pregnant?"
+  ],
+  "L28": [
+   "We want to try for a baby in the next year. What should I sort out with my health first?",
+   "Is there anything I should start doing now to improve my chances of a healthy pregnancy?",
+   "I want to be in the best shape I can before I get pregnant. Where should I start?",
+   "Should I be changing my diet or weight before we try to conceive?"
+  ],
+  "L31": [
+   "I have started getting dark hairs on my chin that I have to pluck every week. Why is this happening?",
+   "There is a line of coarse hair growing down from my belly button now. Should I get it checked?",
+   "I am growing hair on my chest and jawline that I never had before. What could be causing it?",
+   "The hair on my face and stomach has got thicker and darker lately. Is that something to see a doctor about?"
+  ]
+ }
+}

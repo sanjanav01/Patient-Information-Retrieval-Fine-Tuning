@@ -344,3 +344,44 @@ Generic passage(s) (correct for the twin): none adequate, so this link has no tw
   Correct: `owh_a_z_topics_birth_control_methods_017` (How effective is the withdrawal method?)
 - **U24** I have been vegetarian for years. Do I need to worry about vitamin B-12?  
   Correct: `owh_healthy_eating_how_eat_health_vitamins_and_minerals_women_003` (Vitamin B-12)
+
+## Named-PCOS control questions
+
+The question mentions PCOS. Both passages should be retrieved, whatever the record says.
+
+- **N01** My periods come anywhere from five to eight weeks apart. Could that have something to do with PCOS?  
+  Guideline: `pcos_guideline_001` (1.1 Irregular cycles and ovulatory dysfunction)  
+  Generic: `owh_menstrual_cycle_period_problems_003` (Period problem: Irregular periods); `owh_menstrual_cycle_period_problems_004` (Period problem: Irregular periods)
+- **N02** My cycle has never been regular. Is PCOS a likely reason for that?  
+  Guideline: `pcos_guideline_001` (1.1 Irregular cycles and ovulatory dysfunction)  
+  Generic: `owh_menstrual_cycle_period_problems_003` (Period problem: Irregular periods); `owh_menstrual_cycle_period_problems_004` (Period problem: Irregular periods)
+- **N03** I have not had a period for four months and I am not pregnant. Could PCOS be behind it?  
+  Guideline: `pcos_guideline_001` (1.1 Irregular cycles and ovulatory dysfunction)  
+  Generic: `owh_menstrual_cycle_period_problems_011` (Period problem: Missing periods (amenorrhea)); `owh_menstrual_cycle_period_problems_012` (Period problem: Missing periods (amenorrhea))
+- **N04** Could my missed periods be a sign of PCOS, or is something else more likely?  
+  Guideline: `pcos_guideline_001` (1.1 Irregular cycles and ovulatory dysfunction)  
+  Generic: `owh_menstrual_cycle_period_problems_011` (Period problem: Missing periods (amenorrhea)); `owh_menstrual_cycle_period_problems_012` (Period problem: Missing periods (amenorrhea))
+- **N05** I keep getting acne along my jaw even though I am well past my teens. Is that a PCOS thing?  
+  Guideline: `pcos_guideline_004` (1.3 Clinical hyperandrogenism)  
+  Generic: `owh_a_z_topics_acne_004` (What triggers acne in women?)
+- **N06** My skin breaks out badly most months. Could the breakouts be linked to PCOS?  
+  Guideline: `pcos_guideline_004` (1.3 Clinical hyperandrogenism)  
+  Generic: `owh_a_z_topics_acne_004` (What triggers acne in women?)
+- **N07** A scan showed several small cysts on my ovaries. What does that mean as far as PCOS goes?  
+  Guideline: `pcos_guideline_006` (1.4 Ultrasound and polycystic ovarian morphology)  
+  Generic: `owh_a_z_topics_ovarian_cysts_001` (What are the different types of ovarian cysts?); `owh_a_z_topics_ovarian_cysts_002` (What are the different types of ovarian cysts?)
+- **N08** We have been trying for a baby for a year with no luck. Could PCOS be part of the reason?  
+  Guideline: `pcos_guideline_051` (General principles)  
+  Generic: `owh_a_z_topics_infertility_005` (What causes infertility in women?)
+- **N09** I am worried about whether I will be able to have children. How much does PCOS affect fertility?  
+  Guideline: `pcos_guideline_051` (General principles)  
+  Generic: `owh_a_z_topics_infertility_005` (What causes infertility in women?)
+- **N10** I put on weight very easily. Is PCOS what makes that happen?  
+  Guideline: `pcos_guideline_036` (3.5 Factors affecting weight gain in PCOS)  
+  Generic: `owh_healthy_weight_weight_and_obesity_004` (What individual factors unique to me can make it more likely); `owh_healthy_weight_weight_and_obesity_002` (What causes obesity?)
+- **N11** Does PCOS make it more likely that I will get diabetes?  
+  Guideline: `pcos_guideline_012` (1.9 Impaired glucose tolerance and type 2 diabetes risk)  
+  Generic: `owh_a_z_topics_diabetes_003` (Am I at risk for diabetes?); `owh_a_z_topics_diabetes_004` (Am I at risk for diabetes?)
+- **N12** I have felt low for a long time. Can PCOS have anything to do with mood?  
+  Guideline: `pcos_guideline_019` (2.2 Depression and Anxiety)  
+  Generic: `owh_a_z_topics_depression_003` (What causes depression?)

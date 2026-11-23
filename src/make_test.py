@@ -4,6 +4,8 @@ Each linked question is asked of a base record (type B: the guideline passage is
 and, where the link has a twin, of the twin record (type C: the generic passage is correct
 and the guideline passage is the lure). Unlinked questions (type A) are asked of a record
 with PCOS and of its near-miss twin; the same generic passage is correct for both.
+Named questions (type N) mention PCOS in the question itself and are asked of the same kind
+of pair; for both patients the guideline passage AND the generic passage are relevant.
 
 Reads   data/links.jsonl, data/record_plan.jsonl, data/questions_source.json, data/corpus.jsonl
 Writes  data/test.jsonl, data/test_review.md
@@ -87,6 +89,22 @@ def main():
                           "gold_passage_ids": u["gold_ids"], "contrast_passage_ids": [],
                           "relevant_fact_ids": [], "near_miss_kind": rec["near_miss_kind"]})
 
+    # Named-PCOS control questions: the question itself mentions PCOS, so the record should not
+    # change what is retrieved. Both the guideline passage and the generic passage are wanted.
+    for j, u in enumerate(qs.get("named", [])):
+        for pid in u["guideline_ids"] + u["generic_ids"]:
+            if pid not in by_id:
+                raise SystemExit(f"{u['qid']}: passage {pid} not in corpus")
+        base = pool[(3 * j + 1) % len(pool)]
+        twin = twin_of[base["patient_id"]]
+        for rec, cell, tag in ((base, "named_pcos", "p"), (twin, "named_nearmiss", "n")):
+            items.append({"item_id": f"N-{u['qid']}-{tag}", "type": "N", "cell": cell,
+                          "link_id": None, "link_split": "none", "wording": 1,
+                          "question": u["question"], "patient_id": rec["patient_id"],
+                          "gold_passage_ids": u["guideline_ids"], "also_gold_ids": u["generic_ids"],
+                          "contrast_passage_ids": [], "relevant_fact_ids": [],
+                          "near_miss_kind": rec["near_miss_kind"]})
+
     Path(args.out).write_text("".join(json.dumps(i, ensure_ascii=False) + "\n" for i in items), encoding="utf-8")
 
     def short(pid):
@@ -105,6 +123,12 @@ def main():
     md += ["## Unlinked questions", ""]
     for u in qs["unlinked"]:
         md += [f"- **{u['qid']}** {u['question']}  ", "  Correct: " + "; ".join(short(g) for g in u["gold_ids"])]
+    md += ["", "## Named-PCOS control questions", "",
+           "The question mentions PCOS. Both passages should be retrieved, whatever the record says.", ""]
+    for u in qs.get("named", []):
+        md += [f"- **{u['qid']}** {u['question']}  ",
+               "  Guideline: " + "; ".join(short(g) for g in u["guideline_ids"]) + "  ",
+               "  Generic: " + "; ".join(short(g) for g in u["generic_ids"])]
     Path(args.review).write_text("\n".join(md) + "\n", encoding="utf-8")
 
     cells = Counter((i["cell"], i["link_split"]) for i in items)

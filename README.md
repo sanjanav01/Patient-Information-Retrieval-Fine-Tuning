@@ -27,6 +27,10 @@ python -m src.make_records     # links + fact bank -> records, training records,
 python -m src.make_test        # links + plan + questions -> data/test.jsonl + review sheet
 python -m src.evaluate --retriever bm25 --out results/pilot_bm25.csv
 python -m src.evaluate --retriever dense --model Qwen/Qwen3-Embedding-0.6B --out results/pilot_dense.csv
+python -m src.make_train       # training links + training records + training questions -> data/train.jsonl
+python -m src.train --condition raw --out models/ft_raw     # fine-tune for one record format (GPU)
+python -m src.evaluate --retriever dense --model models/ft_raw --select-model Qwen/Qwen3-Embedding-0.6B --out results/ft_raw.csv
+python -m src.make_figures     # results -> figures/
 ```
 
 Everything after `fetch_corpus` is deterministic (fixed seed 13).
@@ -43,6 +47,9 @@ src/
   make_test.py      assembles the test set
   retrievers.py     BM25 and dense (sentence-transformers) retrievers
   evaluate.py       metrics by condition, type, grid cell and link split
+  make_train.py     assembles the fine-tuning set (no held-out links, no test passages)
+  train.py          fine-tunes the embedding model for one record format
+  make_figures.py   paper figures from results/
 data/
   links_source.json      HAND-WRITTEN: cross-system links with guideline recommendation numbers
   questions_source.json  HAND-WRITTEN: test questions and vetted generic passages

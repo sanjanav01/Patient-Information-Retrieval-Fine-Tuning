@@ -13,6 +13,9 @@ Metrics, per condition:
                                         direct measure of "did the model read the record".
   overlink                              C only: the guideline passage outranks the generic one
                                         for a patient who lacks the linking fact.
+  generic@5, both@5                     N only (questions that name PCOS): a generic passage is in
+                                        the top 5; a guideline AND a generic passage are both in
+                                        the top 5. For N items recall@5 refers to the guideline.
 
 Usage:
     python -m src.evaluate --retriever bm25 --out results/pilot_bm25.csv
@@ -29,7 +32,8 @@ import pandas as pd
 from .records import CONDITIONS, build_query, load_jsonl, load_records
 from .retrievers import BM25Retriever, DenseRetriever
 
-METRICS = ["recall@1", "recall@5", "mrr@10", "ndcg@10", "prefers_correct", "overlink"]
+METRICS = ["recall@1", "recall@5", "mrr@10", "ndcg@10", "prefers_correct", "overlink",
+           "generic@5", "both@5"]
 
 
 def best_rank(ids, ranked_pos):
@@ -47,8 +51,14 @@ def item_metrics(item, ranked):
         "recall@5": float(r is not None and r <= 5),
         "mrr@10": 1.0 / r if r is not None and r <= 10 else 0.0,
         "ndcg@10": 1.0 / math.log2(r + 1) if r is not None and r <= 10 else 0.0,
-        "prefers_correct": None, "overlink": None,
+        "prefers_correct": None, "overlink": None, "generic@5": None, "both@5": None,
     }
+    also = item.get("also_gold_ids") or []
+    if also:
+        g = best_rank(also, pos)
+        row["generic_rank"] = g
+        row["generic@5"] = float(g is not None and g <= 5)
+        row["both@5"] = row["recall@5"] * row["generic@5"]
     contrast = item.get("contrast_passage_ids") or []
     if contrast:
         c = best_rank(contrast, pos)
@@ -63,11 +73,12 @@ def validate(test, corpus_ids, records):
     problems = []
     for it in test:
         iid = it.get("item_id", "?")
-        if it.get("type") not in {"A", "B", "C"}:
-            problems.append(f"{iid}: type must be A, B or C")
+        if it.get("type") not in {"A", "B", "C", "N"}:
+            problems.append(f"{iid}: type must be A, B, C or N")
         if not it.get("gold_passage_ids"):
             problems.append(f"{iid}: no gold_passage_ids")
-        for pid in it.get("gold_passage_ids", []) + (it.get("contrast_passage_ids") or []):
+        for pid in (it.get("gold_passage_ids", []) + (it.get("contrast_passage_ids") or [])
+                    + (it.get("also_gold_ids") or [])):
             if pid not in corpus_ids:
                 problems.append(f"{iid}: passage {pid} not in corpus")
         if set(it.get("gold_passage_ids", [])) & set(it.get("contrast_passage_ids") or []):
@@ -112,7 +123,7 @@ def run_eval(corpus, records, test, retriever, conditions, select_model=None):
                 **item_metrics(it, ranked), "top5": ranked[:5],
             })
     per_item = pd.DataFrame(rows)
-    for m in ("prefers_correct", "overlink"):
+    for m in ("prefers_correct", "overlink", "generic@5", "both@5"):
         per_item[m] = pd.to_numeric(per_item[m], errors="coerce")
     return per_item, summarise(per_item, ["condition", "type"])
 
@@ -127,6 +138,10 @@ def main():
                     help="HF id or checkpoint path (dense only)")
     ap.add_argument("--conditions", nargs="+", default=CONDITIONS, choices=CONDITIONS)
     ap.add_argument("--batch-size", type=int, default=16)
+    ap.add_argument("--select-model", default=None,
+                    help="model that picks facts for the 'selected' condition (dense only). "
+                         "Default: the retriever itself. Pass the base model when evaluating a "
+                         "fine-tuned one, so fact selection is the same in every comparison.")
     ap.add_argument("--out", default="results/eval.csv")
     args = ap.parse_args()
 
@@ -140,6 +155,9 @@ def main():
     else:
         retriever = DenseRetriever(corpus, args.model, batch_size=args.batch_size)
         select_model = retriever.model  # the same model picks facts for 'selected'
+        if args.select_model and args.select_model != args.model:
+            from sentence_transformers import SentenceTransformer
+            select_model = SentenceTransformer(args.select_model)
 
     per_item, summary = run_eval(corpus, records, test, retriever, args.conditions,
                                  select_model=select_model)

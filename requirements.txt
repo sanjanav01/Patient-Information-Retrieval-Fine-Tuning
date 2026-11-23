@@ -8,3 +8,5 @@ peft>=0.11
 requests>=2.31
 beautifulsoup4>=4.12
 lxml>=5.0
+matplotlib>=3.8
+accelerate>=0.30

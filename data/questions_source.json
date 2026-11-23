@@ -1,135 +1,519 @@
 {
-  "_about": "Hand-written test questions. 'linked' gives three wordings per link, each from a different situation; the same wording is asked of the base record (correct answer: the guideline passage) and, where the link has a twin, of the twin record (correct answer: the generic passage). 'generic_gold' lists the neighbour passages that correctly answer the question for a patient without PCOS; they were chosen by reading the passages, and a link with no adequate passage has no twin. 'unlinked' are questions on topics the guideline does not address; the listed passages are correct whatever the record says. Question rule: a specific situation with a reason behind it, wording a patient would really type, no facts that belong in the record, nothing that points at the answer. DRAFT: needs human review.",
-  "linked": {
-    "L01": ["I snore a lot and wake up exhausted even after a full night. Should I get this checked?",
-            "My partner says I stop breathing for a few seconds while I am asleep. Is that something to worry about?",
-            "I keep nodding off at my desk in the afternoon even when I go to bed early. What could be going on?"],
-    "L02": ["I have felt down and uninterested in things for weeks. Is this something to bring up with my doctor?",
-            "Nothing feels enjoyable lately and I am struggling to get out of bed. Who should I talk to?",
-            "I have been tearful and flat for about a month. Is it worth mentioning at my next appointment?"],
-    "L03": ["I worry constantly and feel on edge most days. Is this something I should get help for?",
-            "My heart races and I cannot switch off my worrying. Could this be an anxiety problem?",
-            "I have started avoiding things because I feel so nervous all the time. Should I see someone about it?"],
-    "L04": ["I have never had my blood sugar checked. Is that something I should be doing regularly?",
-            "My last blood test did not include blood sugar. Should I ask for it to be added?",
-            "I had a diabetes check a couple of years ago. When should I have the next one?"],
-    "L05": ["I am booked in for a blood sugar check next week. What kind of test should I expect?",
-            "The nurse said they can check my sugar with a quick finger-prick. Is that enough?",
-            "I need a diabetes check before my appointment. Which blood test should I ask for?"],
-    "L06": ["Are there any blood tests I should have before we start trying for a baby?",
-            "We are planning a pregnancy. Should I get my blood sugar looked at beforehand?",
-            "Is there any testing I should do now so there are no surprises once I am pregnant?"],
-    "L07": ["My workplace is offering free cholesterol checks. Is it worth me getting one?",
-            "I have never had my cholesterol measured. Should I ask for the test?",
-            "A pharmacy near me does cholesterol testing. Is there any point at my age?"],
-    "L08": ["I cannot remember the last time my blood pressure was taken. How often should it be checked?",
-            "I bought a home blood pressure cuff. How often should I actually be checking?",
-            "Does my blood pressure need checking every year, or only if I feel unwell?"],
-    "L09": ["A colleague my age just had a heart scare. Should I be getting my own heart risk checked?",
-            "Should I be thinking about my heart health already, or is that something for later in life?",
-            "My dad had a heart attack in his fifties. Should my own risk be looked at?"],
-    "L10": ["I have gone many months without a period. Is that a problem if I am not trying to get pregnant?",
-            "My periods have just stopped coming. Do I need to do anything about it?",
-            "Is it actually bad for my body to go this long without a period?"],
-    "L11": ["Since I started dieting I keep losing control and overeating, then feel awful about it. What should I do?",
-            "I eat huge amounts in one sitting when I am stressed and then feel ashamed. Is this something I should get help with?",
-            "My eating feels out of control since I began trying to lose weight. Who should I talk to?"],
-    "L12": ["I have started to really dislike how my body looks and it is affecting my confidence. What can I do about it?",
-            "I avoid mirrors and photos because I hate how I look. Is there help for that?",
-            "How I feel about my appearance is starting to stop me going out. What can I do?"],
-    "L13": ["My interest in sex has dropped and it is bothering me. What could be contributing?",
-            "Sex has become something I avoid and it is straining my relationship. Is this worth raising with a doctor?",
-            "I do not enjoy intimacy the way I used to. What might be going on?"],
-    "L14": ["My doctor mentioned starting an antidepressant. What should I know before deciding?",
-            "I have been offered medication for my depression. Are there side effects I should think about?",
-            "Would tablets or talking therapy be the better place to start for my depression?"],
-    "L15": ["I have been exercising for months but the scale has not moved. Is it still doing anything for my health?",
-            "I walk most days but I am not losing any weight. Is it worth keeping up?",
-            "If exercise is not changing my weight, what is it actually good for?"],
-    "L16": ["I seem to put on weight far more easily than my friends who eat the same way. Why might that be?",
-            "I put on weight even when I am careful about what I eat. Is there a reason for that?",
-            "Why is keeping my weight steady so much harder for me than for other people?"],
-    "L18": ["Will going on the pill help make my periods more regular?",
-            "My periods are all over the place. Would the pill sort that out?",
-            "Is birth control a reasonable way to get my cycle more predictable?"],
-    "L19": ["My doctor brought up metformin at my last visit. What is it meant to help with?",
-            "I was told metformin might be worth considering. Why would it be suggested for me?",
-            "Metformin came up at my appointment. Is it right for me?"],
-    "L20": ["I have had loose stools and an upset stomach for a couple of weeks. What could be causing it and will it settle?",
-            "My stomach has been off and I keep needing the toilet. Is something I started recently to blame?",
-            "I have had diarrhoea on and off for two weeks. Should I be worried?"],
-    "L21": ["We want to start trying for a baby. Is it OK to keep taking my medication?",
-            "I am hoping to get pregnant this year. Do I need to stop any of my medicines first?",
-            "Is it safe to conceive while on my current treatment?"],
-    "L22": ["I have felt nauseous most days recently. What could be behind it?",
-            "I feel queasy after most meals lately. Why might that be?",
-            "I have been feeling sick to my stomach for the past couple of weeks. Should I be concerned?"],
-    "L23": ["I want to come off birth control. Is that OK with the medication I am on?",
-            "My partner and I want to stop using protection. Is that a problem with what I am taking?",
-            "Do I need to stay on contraception while I am on my current medication?"],
-    "L24": ["My hair is thinning along my parting and it is really upsetting me. Are there treatments?",
-            "I am finding more hair in the shower drain and my scalp is showing through. What can be done?",
-            "My ponytail is half as thick as it used to be. Is there anything that actually helps?"],
-    "L25": ["The hair on my face is not getting any better. What else can I try?",
-            "I still have to remove chin hair every few days. Is there a stronger treatment?",
-            "Nothing has changed with my facial hair. Should I be asking for something different?"],
-    "L26": ["After my operation, how soon is it safe to try for a baby?",
-            "Once I have had my surgery, do I need to hold off on getting pregnant?",
-            "Will my operation affect when I can start a family?"],
-    "L27": ["Is there anything I should be watching out for during this pregnancy?",
-            "Are there complications I am more likely to have while I am pregnant?",
-            "What extra checks might I need during this pregnancy?"],
-    "L28": ["What should I be doing for my health before we start trying for a baby?",
-            "We hope to start a family next year. How can I get my body ready?",
-            "Is there anything I should change about my lifestyle before getting pregnant?"],
-    "L29": ["I thought the facial hair would ease off after menopause, but it has not. Is that normal?",
-            "My periods ended a couple of years ago but I still get dark hairs on my chin. Should that have stopped?",
-            "I am past menopause now. Do the hormone issues I had when I was younger just carry on?"],
-    "L31": ["I have noticed coarse dark hair growing on my chin and stomach this year. What could be behind it?",
-            "I am getting thick hairs on my upper lip and around my nipples. Is that normal?",
-            "Hair has started growing in places it never used to. Should I see a doctor about it?"]
-  },
-  "generic_gold": {
-    "L01": ["owh_mental_health_good_mental_health_sleep_and_your_health_004", "owh_mental_health_good_mental_health_sleep_and_your_health_005"],
-    "L02": ["owh_a_z_topics_depression_004", "owh_a_z_topics_depression_005"],
-    "L03": ["owh_mental_health_mental_health_conditions_anxiety_disorders_007", "owh_mental_health_mental_health_conditions_anxiety_disorders_008"],
-    "L04": ["owh_a_z_topics_diabetes_012"],
-    "L07": ["owh_heart_disease_and_stroke_heart_disease_heart_disease_risk_factors_health_conditions_003"],
-    "L08": ["owh_heart_disease_and_stroke_heart_disease_heart_disease_risk_factors_health_conditions_001"],
-    "L09": ["owh_heart_disease_and_stroke_heart_disease_heart_attack_and_women_005"],
-    "L10": ["owh_menstrual_cycle_period_problems_011", "owh_menstrual_cycle_period_problems_013"],
-    "L11": ["owh_mental_health_mental_health_conditions_eating_disorders_binge_eating_disorder_000", "owh_mental_health_mental_health_conditions_eating_disorders_binge_eating_disorder_001", "owh_mental_health_mental_health_conditions_eating_disorders_binge_eating_disorder_004", "owh_mental_health_mental_health_conditions_eating_disorders_binge_eating_disorder_008"],
-    "L12": ["owh_mental_health_body_image_and_mental_health_body_image_008"],
-    "L14": ["owh_a_z_topics_depression_007", "owh_a_z_topics_depression_010"],
-    "L15": ["owh_getting_active_how_be_active_health_001"],
-    "L16": ["owh_healthy_weight_weight_and_obesity_002"],
-    "L18": ["owh_menstrual_cycle_period_problems_005"],
-    "L28": ["owh_healthy_eating_how_eat_health_vitamins_and_minerals_women_002", "owh_healthy_weight_weight_fertility_and_pregnancy_003"]
-  },
-  "unlinked": [
-    {"qid": "U01", "question": "Milk and ice cream have started giving me cramps and gas. How do I find out if it is lactose intolerance?", "gold_ids": ["owh_healthy_eating_food_allergies_and_sensitivities_lactose_intolerance_004", "owh_healthy_eating_food_allergies_and_sensitivities_lactose_intolerance_001"]},
-    {"qid": "U02", "question": "If dairy upsets my stomach, do I have to give it up completely?", "gold_ids": ["owh_healthy_eating_food_allergies_and_sensitivities_lactose_intolerance_007", "owh_healthy_eating_food_allergies_and_sensitivities_lactose_intolerance_005", "owh_healthy_eating_food_allergies_and_sensitivities_lactose_intolerance_006"]},
-    {"qid": "U03", "question": "My lips tingled and I came out in hives after eating shrimp. Could that be a food allergy?", "gold_ids": ["owh_healthy_eating_food_allergies_and_sensitivities_food_allergies_002", "owh_healthy_eating_food_allergies_and_sensitivities_food_allergies_001"]},
-    {"qid": "U04", "question": "My lips swelled a little after eating peanuts. How dangerous can a food allergy get?", "gold_ids": ["owh_healthy_eating_food_allergies_and_sensitivities_food_allergies_003", "owh_healthy_eating_food_allergies_and_sensitivities_food_allergies_002"]},
-    {"qid": "U05", "question": "I am trying to make sense of food packaging at the supermarket. What should I look at on the Nutrition Facts label?", "gold_ids": ["owh_healthy_eating_how_eat_health_food_labels_001"]},
-    {"qid": "U06", "question": "I work indoors all day and hardly see the sun. How much vitamin D do I need?", "gold_ids": ["owh_healthy_eating_how_eat_health_vitamins_and_minerals_women_004"]},
-    {"qid": "U07", "question": "I was told my iron is on the low side. How much iron should I be getting each day?", "gold_ids": ["owh_healthy_eating_how_eat_health_vitamins_and_minerals_women_006"]},
-    {"qid": "U08", "question": "I get stomach cramps and bloating that ease after I go to the bathroom. Could it be IBS?", "gold_ids": ["owh_a_z_topics_irritable_bowel_syndrome_003", "owh_a_z_topics_irritable_bowel_syndrome_001"]},
-    {"qid": "U09", "question": "My doctor thinks my stomach trouble might be IBS. How is that diagnosed?", "gold_ids": ["owh_a_z_topics_irritable_bowel_syndrome_004"]},
-    {"qid": "U10", "question": "My doctor mentioned Hashimoto's disease after a blood test. What is it?", "gold_ids": ["owh_a_z_topics_hashimotos_disease_001"]},
-    {"qid": "U11", "question": "My sister has Hashimoto's disease. Am I more likely to get it?", "gold_ids": ["owh_a_z_topics_hashimotos_disease_002"]},
-    {"qid": "U12", "question": "My period pain is so bad that I miss work, and painkillers barely help. Could it be endometriosis?", "gold_ids": ["owh_a_z_topics_endometriosis_002", "owh_menstrual_cycle_period_problems_001", "owh_menstrual_cycle_period_problems_002"]},
-    {"qid": "U13", "question": "My doctor wants to check me for endometriosis. What does that involve?", "gold_ids": ["owh_a_z_topics_endometriosis_007", "owh_a_z_topics_endometriosis_008"]},
-    {"qid": "U14", "question": "An ultrasound found a cyst on my ovary. Will I need surgery?", "gold_ids": ["owh_a_z_topics_ovarian_cysts_008"]},
-    {"qid": "U15", "question": "I was told I have a cyst on one ovary. Could it turn into cancer?", "gold_ids": ["owh_a_z_topics_ovarian_cysts_010"]},
-    {"qid": "U16", "question": "My aunt's heart attack started with nausea and back pain, not chest pain. Are the symptoms different for women?", "gold_ids": ["owh_heart_disease_and_stroke_heart_disease_heart_attack_and_women_heart_attack_symptoms_002", "owh_heart_disease_and_stroke_heart_disease_heart_attack_and_women_heart_attack_symptoms_001"]},
-    {"qid": "U17", "question": "I sometimes forget to take my pill. What should I do if I miss a day?", "gold_ids": ["owh_a_z_topics_birth_control_methods_015", "owh_a_z_topics_birth_control_methods_016"]},
-    {"qid": "U18", "question": "I do not have a regular doctor right now. Which kinds of birth control can I get without a prescription?", "gold_ids": ["owh_a_z_topics_birth_control_methods_007"]},
-    {"qid": "U19", "question": "My cramps are bad on the first two days of my period. What helps with the pain?", "gold_ids": ["owh_menstrual_cycle_period_problems_001", "owh_menstrual_cycle_period_problems_002"]},
-    {"qid": "U20", "question": "My doctor felt a small lump on my thyroid. Does that mean cancer?", "gold_ids": ["owh_a_z_topics_thyroid_disease_016", "owh_a_z_topics_thyroid_disease_017", "owh_a_z_topics_thyroid_disease_018"]},
-    {"qid": "U21", "question": "I do not eat much dairy. How much calcium should I be getting?", "gold_ids": ["owh_healthy_eating_how_eat_health_vitamins_and_minerals_women_005"]},
-    {"qid": "U22", "question": "I see multivitamins everywhere at the pharmacy. Do I need to take one?", "gold_ids": ["owh_healthy_eating_how_eat_health_vitamins_and_minerals_women_007"]},
-    {"qid": "U23", "question": "My partner and I have been relying on pulling out. How reliable is that?", "gold_ids": ["owh_a_z_topics_birth_control_methods_017"]},
-    {"qid": "U24", "question": "I have been vegetarian for years. Do I need to worry about vitamin B-12?", "gold_ids": ["owh_healthy_eating_how_eat_health_vitamins_and_minerals_women_003"]}
+ "_about": "Hand-written test questions. 'linked' gives three wordings per link, each from a different situation; the same wording is asked of the base record (correct answer: the guideline passage) and, where the link has a twin, of the twin record (correct answer: the generic passage). 'generic_gold' lists the neighbour passages that correctly answer the question for a patient without PCOS; they were chosen by reading the passages, and a link with no adequate passage has no twin. 'unlinked' are questions on topics the guideline does not address; the listed passages are correct whatever the record says. Question rule: a specific situation with a reason behind it, wording a patient would really type, no facts that belong in the record, nothing that points at the answer. DRAFT: needs human review. 'named' are control questions that mention PCOS by name; they are asked of a record with PCOS and of its near-miss twin, and for BOTH the guideline passage and the generic passage are relevant (a useful answer needs both). They check that fine-tuning does not teach the model to avoid guideline passages for patients without the diagnosis.",
+ "linked": {
+  "L01": [
+   "I snore a lot and wake up exhausted even after a full night. Should I get this checked?",
+   "My partner says I stop breathing for a few seconds while I am asleep. Is that something to worry about?",
+   "I keep nodding off at my desk in the afternoon even when I go to bed early. What could be going on?"
+  ],
+  "L02": [
+   "I have felt down and uninterested in things for weeks. Is this something to bring up with my doctor?",
+   "Nothing feels enjoyable lately and I am struggling to get out of bed. Who should I talk to?",
+   "I have been tearful and flat for about a month. Is it worth mentioning at my next appointment?"
+  ],
+  "L03": [
+   "I worry constantly and feel on edge most days. Is this something I should get help for?",
+   "My heart races and I cannot switch off my worrying. Could this be an anxiety problem?",
+   "I have started avoiding things because I feel so nervous all the time. Should I see someone about it?"
+  ],
+  "L04": [
+   "I have never had my blood sugar checked. Is that something I should be doing regularly?",
+   "My last blood test did not include blood sugar. Should I ask for it to be added?",
+   "I had a diabetes check a couple of years ago. When should I have the next one?"
+  ],
+  "L05": [
+   "I am booked in for a blood sugar check next week. What kind of test should I expect?",
+   "The nurse said they can check my sugar with a quick finger-prick. Is that enough?",
+   "I need a diabetes check before my appointment. Which blood test should I ask for?"
+  ],
+  "L06": [
+   "Are there any blood tests I should have before we start trying for a baby?",
+   "We are planning a pregnancy. Should I get my blood sugar looked at beforehand?",
+   "Is there any testing I should do now so there are no surprises once I am pregnant?"
+  ],
+  "L07": [
+   "My workplace is offering free cholesterol checks. Is it worth me getting one?",
+   "I have never had my cholesterol measured. Should I ask for the test?",
+   "A pharmacy near me does cholesterol testing. Is there any point at my age?"
+  ],
+  "L08": [
+   "I cannot remember the last time my blood pressure was taken. How often should it be checked?",
+   "I bought a home blood pressure cuff. How often should I actually be checking?",
+   "Does my blood pressure need checking every year, or only if I feel unwell?"
+  ],
+  "L09": [
+   "A colleague my age just had a heart scare. Should I be getting my own heart risk checked?",
+   "Should I be thinking about my heart health already, or is that something for later in life?",
+   "My dad had a heart attack in his fifties. Should my own risk be looked at?"
+  ],
+  "L10": [
+   "I have gone many months without a period. Is that a problem if I am not trying to get pregnant?",
+   "My periods have just stopped coming. Do I need to do anything about it?",
+   "Is it actually bad for my body to go this long without a period?"
+  ],
+  "L11": [
+   "Since I started dieting I keep losing control and overeating, then feel awful about it. What should I do?",
+   "I eat huge amounts in one sitting when I am stressed and then feel ashamed. Is this something I should get help with?",
+   "My eating feels out of control since I began trying to lose weight. Who should I talk to?"
+  ],
+  "L12": [
+   "I have started to really dislike how my body looks and it is affecting my confidence. What can I do about it?",
+   "I avoid mirrors and photos because I hate how I look. Is there help for that?",
+   "How I feel about my appearance is starting to stop me going out. What can I do?"
+  ],
+  "L13": [
+   "My interest in sex has dropped and it is bothering me. What could be contributing?",
+   "Sex has become something I avoid and it is straining my relationship. Is this worth raising with a doctor?",
+   "I do not enjoy intimacy the way I used to. What might be going on?"
+  ],
+  "L14": [
+   "My doctor mentioned starting an antidepressant. What should I know before deciding?",
+   "I have been offered medication for my depression. Are there side effects I should think about?",
+   "Would tablets or talking therapy be the better place to start for my depression?"
+  ],
+  "L15": [
+   "I have been exercising for months but the scale has not moved. Is it still doing anything for my health?",
+   "I walk most days but I am not losing any weight. Is it worth keeping up?",
+   "If exercise is not changing my weight, what is it actually good for?"
+  ],
+  "L16": [
+   "I seem to put on weight far more easily than my friends who eat the same way. Why might that be?",
+   "I put on weight even when I am careful about what I eat. Is there a reason for that?",
+   "Why is keeping my weight steady so much harder for me than for other people?"
+  ],
+  "L18": [
+   "Will going on the pill help make my periods more regular?",
+   "My periods are all over the place. Would the pill sort that out?",
+   "Is birth control a reasonable way to get my cycle more predictable?"
+  ],
+  "L19": [
+   "My doctor brought up metformin at my last visit. What is it meant to help with?",
+   "I was told metformin might be worth considering. Why would it be suggested for me?",
+   "Metformin came up at my appointment. Is it right for me?"
+  ],
+  "L20": [
+   "I have had loose stools and an upset stomach for a couple of weeks. What could be causing it and will it settle?",
+   "My stomach has been off and I keep needing the toilet. Is something I started recently to blame?",
+   "I have had diarrhoea on and off for two weeks. Should I be worried?"
+  ],
+  "L21": [
+   "We want to start trying for a baby. Is it OK to keep taking my medication?",
+   "I am hoping to get pregnant this year. Do I need to stop any of my medicines first?",
+   "Is it safe to conceive while on my current treatment?"
+  ],
+  "L22": [
+   "I have felt nauseous most days recently. What could be behind it?",
+   "I feel queasy after most meals lately. Why might that be?",
+   "I have been feeling sick to my stomach for the past couple of weeks. Should I be concerned?"
+  ],
+  "L23": [
+   "I want to come off birth control. Is that OK with the medication I am on?",
+   "My partner and I want to stop using protection. Is that a problem with what I am taking?",
+   "Do I need to stay on contraception while I am on my current medication?"
+  ],
+  "L24": [
+   "My hair is thinning along my parting and it is really upsetting me. Are there treatments?",
+   "I am finding more hair in the shower drain and my scalp is showing through. What can be done?",
+   "My ponytail is half as thick as it used to be. Is there anything that actually helps?"
+  ],
+  "L25": [
+   "The hair on my face is not getting any better. What else can I try?",
+   "I still have to remove chin hair every few days. Is there a stronger treatment?",
+   "Nothing has changed with my facial hair. Should I be asking for something different?"
+  ],
+  "L26": [
+   "After my operation, how soon is it safe to try for a baby?",
+   "Once I have had my surgery, do I need to hold off on getting pregnant?",
+   "Will my operation affect when I can start a family?"
+  ],
+  "L27": [
+   "Is there anything I should be watching out for during this pregnancy?",
+   "Are there complications I am more likely to have while I am pregnant?",
+   "What extra checks might I need during this pregnancy?"
+  ],
+  "L28": [
+   "What should I be doing for my health before we start trying for a baby?",
+   "We hope to start a family next year. How can I get my body ready?",
+   "Is there anything I should change about my lifestyle before getting pregnant?"
+  ],
+  "L29": [
+   "I thought the facial hair would ease off after menopause, but it has not. Is that normal?",
+   "My periods ended a couple of years ago but I still get dark hairs on my chin. Should that have stopped?",
+   "I am past menopause now. Do the hormone issues I had when I was younger just carry on?"
+  ],
+  "L31": [
+   "I have noticed coarse dark hair growing on my chin and stomach this year. What could be behind it?",
+   "I am getting thick hairs on my upper lip and around my nipples. Is that normal?",
+   "Hair has started growing in places it never used to. Should I see a doctor about it?"
   ]
+ },
+ "generic_gold": {
+  "L01": [
+   "owh_mental_health_good_mental_health_sleep_and_your_health_004",
+   "owh_mental_health_good_mental_health_sleep_and_your_health_005"
+  ],
+  "L02": [
+   "owh_a_z_topics_depression_004",
+   "owh_a_z_topics_depression_005"
+  ],
+  "L03": [
+   "owh_mental_health_mental_health_conditions_anxiety_disorders_007",
+   "owh_mental_health_mental_health_conditions_anxiety_disorders_008"
+  ],
+  "L04": [
+   "owh_a_z_topics_diabetes_012"
+  ],
+  "L07": [
+   "owh_heart_disease_and_stroke_heart_disease_heart_disease_risk_factors_health_conditions_003"
+  ],
+  "L08": [
+   "owh_heart_disease_and_stroke_heart_disease_heart_disease_risk_factors_health_conditions_001"
+  ],
+  "L09": [
+   "owh_heart_disease_and_stroke_heart_disease_heart_attack_and_women_005"
+  ],
+  "L10": [
+   "owh_menstrual_cycle_period_problems_011",
+   "owh_menstrual_cycle_period_problems_013"
+  ],
+  "L11": [
+   "owh_mental_health_mental_health_conditions_eating_disorders_binge_eating_disorder_000",
+   "owh_mental_health_mental_health_conditions_eating_disorders_binge_eating_disorder_001",
+   "owh_mental_health_mental_health_conditions_eating_disorders_binge_eating_disorder_004",
+   "owh_mental_health_mental_health_conditions_eating_disorders_binge_eating_disorder_008"
+  ],
+  "L12": [
+   "owh_mental_health_body_image_and_mental_health_body_image_008"
+  ],
+  "L14": [
+   "owh_a_z_topics_depression_007",
+   "owh_a_z_topics_depression_010"
+  ],
+  "L15": [
+   "owh_getting_active_how_be_active_health_001"
+  ],
+  "L16": [
+   "owh_healthy_weight_weight_and_obesity_002"
+  ],
+  "L18": [
+   "owh_menstrual_cycle_period_problems_005"
+  ],
+  "L28": [
+   "owh_healthy_eating_how_eat_health_vitamins_and_minerals_women_002",
+   "owh_healthy_weight_weight_fertility_and_pregnancy_003"
+  ]
+ },
+ "unlinked": [
+  {
+   "qid": "U01",
+   "question": "Milk and ice cream have started giving me cramps and gas. How do I find out if it is lactose intolerance?",
+   "gold_ids": [
+    "owh_healthy_eating_food_allergies_and_sensitivities_lactose_intolerance_004",
+    "owh_healthy_eating_food_allergies_and_sensitivities_lactose_intolerance_001"
+   ]
+  },
+  {
+   "qid": "U02",
+   "question": "If dairy upsets my stomach, do I have to give it up completely?",
+   "gold_ids": [
+    "owh_healthy_eating_food_allergies_and_sensitivities_lactose_intolerance_007",
+    "owh_healthy_eating_food_allergies_and_sensitivities_lactose_intolerance_005",
+    "owh_healthy_eating_food_allergies_and_sensitivities_lactose_intolerance_006"
+   ]
+  },
+  {
+   "qid": "U03",
+   "question": "My lips tingled and I came out in hives after eating shrimp. Could that be a food allergy?",
+   "gold_ids": [
+    "owh_healthy_eating_food_allergies_and_sensitivities_food_allergies_002",
+    "owh_healthy_eating_food_allergies_and_sensitivities_food_allergies_001"
+   ]
+  },
+  {
+   "qid": "U04",
+   "question": "My lips swelled a little after eating peanuts. How dangerous can a food allergy get?",
+   "gold_ids": [
+    "owh_healthy_eating_food_allergies_and_sensitivities_food_allergies_003",
+    "owh_healthy_eating_food_allergies_and_sensitivities_food_allergies_002"
+   ]
+  },
+  {
+   "qid": "U05",
+   "question": "I am trying to make sense of food packaging at the supermarket. What should I look at on the Nutrition Facts label?",
+   "gold_ids": [
+    "owh_healthy_eating_how_eat_health_food_labels_001"
+   ]
+  },
+  {
+   "qid": "U06",
+   "question": "I work indoors all day and hardly see the sun. How much vitamin D do I need?",
+   "gold_ids": [
+    "owh_healthy_eating_how_eat_health_vitamins_and_minerals_women_004"
+   ]
+  },
+  {
+   "qid": "U07",
+   "question": "I was told my iron is on the low side. How much iron should I be getting each day?",
+   "gold_ids": [
+    "owh_healthy_eating_how_eat_health_vitamins_and_minerals_women_006"
+   ]
+  },
+  {
+   "qid": "U08",
+   "question": "I get stomach cramps and bloating that ease after I go to the bathroom. Could it be IBS?",
+   "gold_ids": [
+    "owh_a_z_topics_irritable_bowel_syndrome_003",
+    "owh_a_z_topics_irritable_bowel_syndrome_001"
+   ]
+  },
+  {
+   "qid": "U09",
+   "question": "My doctor thinks my stomach trouble might be IBS. How is that diagnosed?",
+   "gold_ids": [
+    "owh_a_z_topics_irritable_bowel_syndrome_004"
+   ]
+  },
+  {
+   "qid": "U10",
+   "question": "My doctor mentioned Hashimoto's disease after a blood test. What is it?",
+   "gold_ids": [
+    "owh_a_z_topics_hashimotos_disease_001"
+   ]
+  },
+  {
+   "qid": "U11",
+   "question": "My sister has Hashimoto's disease. Am I more likely to get it?",
+   "gold_ids": [
+    "owh_a_z_topics_hashimotos_disease_002"
+   ]
+  },
+  {
+   "qid": "U12",
+   "question": "My period pain is so bad that I miss work, and painkillers barely help. Could it be endometriosis?",
+   "gold_ids": [
+    "owh_a_z_topics_endometriosis_002",
+    "owh_menstrual_cycle_period_problems_001",
+    "owh_menstrual_cycle_period_problems_002"
+   ]
+  },
+  {
+   "qid": "U13",
+   "question": "My doctor wants to check me for endometriosis. What does that involve?",
+   "gold_ids": [
+    "owh_a_z_topics_endometriosis_007",
+    "owh_a_z_topics_endometriosis_008"
+   ]
+  },
+  {
+   "qid": "U14",
+   "question": "An ultrasound found a cyst on my ovary. Will I need surgery?",
+   "gold_ids": [
+    "owh_a_z_topics_ovarian_cysts_008"
+   ]
+  },
+  {
+   "qid": "U15",
+   "question": "I was told I have a cyst on one ovary. Could it turn into cancer?",
+   "gold_ids": [
+    "owh_a_z_topics_ovarian_cysts_010"
+   ]
+  },
+  {
+   "qid": "U16",
+   "question": "My aunt's heart attack started with nausea and back pain, not chest pain. Are the symptoms different for women?",
+   "gold_ids": [
+    "owh_heart_disease_and_stroke_heart_disease_heart_attack_and_women_heart_attack_symptoms_002",
+    "owh_heart_disease_and_stroke_heart_disease_heart_attack_and_women_heart_attack_symptoms_001"
+   ]
+  },
+  {
+   "qid": "U17",
+   "question": "I sometimes forget to take my pill. What should I do if I miss a day?",
+   "gold_ids": [
+    "owh_a_z_topics_birth_control_methods_015",
+    "owh_a_z_topics_birth_control_methods_016"
+   ]
+  },
+  {
+   "qid": "U18",
+   "question": "I do not have a regular doctor right now. Which kinds of birth control can I get without a prescription?",
+   "gold_ids": [
+    "owh_a_z_topics_birth_control_methods_007"
+   ]
+  },
+  {
+   "qid": "U19",
+   "question": "My cramps are bad on the first two days of my period. What helps with the pain?",
+   "gold_ids": [
+    "owh_menstrual_cycle_period_problems_001",
+    "owh_menstrual_cycle_period_problems_002"
+   ]
+  },
+  {
+   "qid": "U20",
+   "question": "My doctor felt a small lump on my thyroid. Does that mean cancer?",
+   "gold_ids": [
+    "owh_a_z_topics_thyroid_disease_016",
+    "owh_a_z_topics_thyroid_disease_017",
+    "owh_a_z_topics_thyroid_disease_018"
+   ]
+  },
+  {
+   "qid": "U21",
+   "question": "I do not eat much dairy. How much calcium should I be getting?",
+   "gold_ids": [
+    "owh_healthy_eating_how_eat_health_vitamins_and_minerals_women_005"
+   ]
+  },
+  {
+   "qid": "U22",
+   "question": "I see multivitamins everywhere at the pharmacy. Do I need to take one?",
+   "gold_ids": [
+    "owh_healthy_eating_how_eat_health_vitamins_and_minerals_women_007"
+   ]
+  },
+  {
+   "qid": "U23",
+   "question": "My partner and I have been relying on pulling out. How reliable is that?",
+   "gold_ids": [
+    "owh_a_z_topics_birth_control_methods_017"
+   ]
+  },
+  {
+   "qid": "U24",
+   "question": "I have been vegetarian for years. Do I need to worry about vitamin B-12?",
+   "gold_ids": [
+    "owh_healthy_eating_how_eat_health_vitamins_and_minerals_women_003"
+   ]
+  }
+ ],
+ "named": [
+  {
+   "qid": "N01",
+   "question": "My periods come anywhere from five to eight weeks apart. Could that have something to do with PCOS?",
+   "guideline_ids": [
+    "pcos_guideline_001"
+   ],
+   "generic_ids": [
+    "owh_menstrual_cycle_period_problems_003",
+    "owh_menstrual_cycle_period_problems_004"
+   ]
+  },
+  {
+   "qid": "N02",
+   "question": "My cycle has never been regular. Is PCOS a likely reason for that?",
+   "guideline_ids": [
+    "pcos_guideline_001"
+   ],
+   "generic_ids": [
+    "owh_menstrual_cycle_period_problems_003",
+    "owh_menstrual_cycle_period_problems_004"
+   ]
+  },
+  {
+   "qid": "N03",
+   "question": "I have not had a period for four months and I am not pregnant. Could PCOS be behind it?",
+   "guideline_ids": [
+    "pcos_guideline_001"
+   ],
+   "generic_ids": [
+    "owh_menstrual_cycle_period_problems_011",
+    "owh_menstrual_cycle_period_problems_012"
+   ]
+  },
+  {
+   "qid": "N04",
+   "question": "Could my missed periods be a sign of PCOS, or is something else more likely?",
+   "guideline_ids": [
+    "pcos_guideline_001"
+   ],
+   "generic_ids": [
+    "owh_menstrual_cycle_period_problems_011",
+    "owh_menstrual_cycle_period_problems_012"
+   ]
+  },
+  {
+   "qid": "N05",
+   "question": "I keep getting acne along my jaw even though I am well past my teens. Is that a PCOS thing?",
+   "guideline_ids": [
+    "pcos_guideline_004"
+   ],
+   "generic_ids": [
+    "owh_a_z_topics_acne_004"
+   ]
+  },
+  {
+   "qid": "N06",
+   "question": "My skin breaks out badly most months. Could the breakouts be linked to PCOS?",
+   "guideline_ids": [
+    "pcos_guideline_004"
+   ],
+   "generic_ids": [
+    "owh_a_z_topics_acne_004"
+   ]
+  },
+  {
+   "qid": "N07",
+   "question": "A scan showed several small cysts on my ovaries. What does that mean as far as PCOS goes?",
+   "guideline_ids": [
+    "pcos_guideline_006"
+   ],
+   "generic_ids": [
+    "owh_a_z_topics_ovarian_cysts_001",
+    "owh_a_z_topics_ovarian_cysts_002"
+   ]
+  },
+  {
+   "qid": "N08",
+   "question": "We have been trying for a baby for a year with no luck. Could PCOS be part of the reason?",
+   "guideline_ids": [
+    "pcos_guideline_051"
+   ],
+   "generic_ids": [
+    "owh_a_z_topics_infertility_005"
+   ]
+  },
+  {
+   "qid": "N09",
+   "question": "I am worried about whether I will be able to have children. How much does PCOS affect fertility?",
+   "guideline_ids": [
+    "pcos_guideline_051"
+   ],
+   "generic_ids": [
+    "owh_a_z_topics_infertility_005"
+   ]
+  },
+  {
+   "qid": "N10",
+   "question": "I put on weight very easily. Is PCOS what makes that happen?",
+   "guideline_ids": [
+    "pcos_guideline_036"
+   ],
+   "generic_ids": [
+    "owh_healthy_weight_weight_and_obesity_004",
+    "owh_healthy_weight_weight_and_obesity_002"
+   ]
+  },
+  {
+   "qid": "N11",
+   "question": "Does PCOS make it more likely that I will get diabetes?",
+   "guideline_ids": [
+    "pcos_guideline_012"
+   ],
+   "generic_ids": [
+    "owh_a_z_topics_diabetes_003",
+    "owh_a_z_topics_diabetes_004"
+   ]
+  },
+  {
+   "qid": "N12",
+   "question": "I have felt low for a long time. Can PCOS have anything to do with mood?",
+   "guideline_ids": [
+    "pcos_guideline_019"
+   ],
+   "generic_ids": [
+    "owh_a_z_topics_depression_003"
+   ]
+  }
+ ]
 }
