@@ -1,0 +1,2095 @@
+{
+ "_about": "Label completion by pooling. Candidates: passages that at least 10 of the 25 model-and-format combinations (5 models x 5 record formats) put in their top 3 for an item and that were not already labelled. Judged by Claude (AI) on 2026-11-23, question against full passage text; pending human spot-check. accept = a satisfactory answer to the question as asked, for this patient. borderline = a call a reasonable reviewer could make the other way.",
+ "judgments": [
+  {
+   "group": "A-U01",
+   "items": [
+    "A-U01-n",
+    "A-U01-p"
+   ],
+   "questions": [
+    "Milk and ice cream have started giving me cramps and gas. How do I find out if it is lactose intolerance?"
+   ],
+   "passage_id": "owh_healthy_eating_food_allergies_and_sensitivities_lactose_intolerance_000",
+   "layer": "neighbour",
+   "heading": "Lactose intolerance",
+   "retrieved_by": 20,
+   "accept": false,
+   "borderline": false,
+   "rationale": "Page introduction; does not contain the specific answer."
+  },
+  {
+   "group": "A-U02",
+   "items": [
+    "A-U02-n",
+    "A-U02-p"
+   ],
+   "questions": [
+    "If dairy upsets my stomach, do I have to give it up completely?"
+   ],
+   "passage_id": "owh_a_z_topics_depression_009",
+   "layer": "neighbour",
+   "heading": "Depression > Should I stop taking my antidepressant while breastfeeding?",
+   "retrieved_by": 15,
+   "accept": false,
+   "borderline": false,
+   "rationale": "Different topic from the question."
+  },
+  {
+   "group": "A-U03",
+   "items": [
+    "A-U03-n",
+    "A-U03-p"
+   ],
+   "questions": [
+    "My lips tingled and I came out in hives after eating shrimp. Could that be a food allergy?"
+   ],
+   "passage_id": "owh_healthy_eating_food_allergies_and_sensitivities_food_allergies_003",
+   "layer": "neighbour",
+   "heading": "Food allergies > Are food allergies life-threatening?",
+   "retrieved_by": 21,
+   "accept": false,
+   "borderline": false,
+   "rationale": "Same page as the correct passage, but this section answers a different question."
+  },
+  {
+   "group": "A-U03",
+   "items": [
+    "A-U03-n",
+    "A-U03-p"
+   ],
+   "questions": [
+    "My lips tingled and I came out in hives after eating shrimp. Could that be a food allergy?"
+   ],
+   "passage_id": "owh_healthy_eating_food_allergies_and_sensitivities_food_allergies_000",
+   "layer": "neighbour",
+   "heading": "Food allergies",
+   "retrieved_by": 10,
+   "accept": false,
+   "borderline": false,
+   "rationale": "Page introduction; does not contain the specific answer."
+  },
+  {
+   "group": "A-U04",
+   "items": [
+    "A-U04-n",
+    "A-U04-p"
+   ],
+   "questions": [
+    "My lips swelled a little after eating peanuts. How dangerous can a food allergy get?"
+   ],
+   "passage_id": "owh_healthy_eating_food_allergies_and_sensitivities_food_allergies_000",
+   "layer": "neighbour",
+   "heading": "Food allergies",
+   "retrieved_by": 16,
+   "accept": false,
+   "borderline": false,
+   "rationale": "Page introduction; does not contain the specific answer."
+  },
+  {
+   "group": "A-U05",
+   "items": [
+    "A-U05-n",
+    "A-U05-p"
+   ],
+   "questions": [
+    "I am trying to make sense of food packaging at the supermarket. What should I look at on the Nutrition Facts label?"
+   ],
+   "passage_id": "owh_healthy_eating_how_eat_health_food_labels_000",
+   "layer": "neighbour",
+   "heading": "Food labels",
+   "retrieved_by": 25,
+   "accept": false,
+   "borderline": true,
+   "rationale": "Page introduction: says labels are useful and gives their history, but not what to look at."
+  },
+  {
+   "group": "A-U05",
+   "items": [
+    "A-U05-n",
+    "A-U05-p"
+   ],
+   "questions": [
+    "I am trying to make sense of food packaging at the supermarket. What should I look at on the Nutrition Facts label?"
+   ],
+   "passage_id": "owh_healthy_eating_how_eat_health_heart_healthy_eating_005",
+   "layer": "neighbour",
+   "heading": "Heart-healthy eating > How can I tell what is in the foods I eat?",
+   "retrieved_by": 17,
+   "accept": true,
+   "borderline": false,
+   "rationale": "Says what the Nutrition Facts label lists (calories, fats, sodium, added sugars, vitamins). Directly answers what to look at."
+  },
+  {
+   "group": "A-U05",
+   "items": [
+    "A-U05-n",
+    "A-U05-p"
+   ],
+   "questions": [
+    "I am trying to make sense of food packaging at the supermarket. What should I look at on the Nutrition Facts label?"
+   ],
+   "passage_id": "owh_healthy_eating_how_eat_health_food_labels_002",
+   "layer": "neighbour",
+   "heading": "Food labels > Food ingredients list",
+   "retrieved_by": 10,
+   "accept": false,
+   "borderline": false,
+   "rationale": "About the ingredients list, not the Nutrition Facts label the question asks about."
+  },
+  {
+   "group": "A-U06",
+   "items": [
+    "A-U06-n",
+    "A-U06-p"
+   ],
+   "questions": [
+    "I work indoors all day and hardly see the sun. How much vitamin D do I need?"
+   ],
+   "passage_id": "owh_healthy_eating_healthy_eating_and_women_002",
+   "layer": "neighbour",
+   "heading": "Healthy eating and women > How many calories do I need?",
+   "retrieved_by": 20,
+   "accept": false,
+   "borderline": false,
+   "rationale": "Different topic from the question."
+  },
+  {
+   "group": "A-U06",
+   "items": [
+    "A-U06-n",
+    "A-U06-p"
+   ],
+   "questions": [
+    "I work indoors all day and hardly see the sun. How much vitamin D do I need?"
+   ],
+   "passage_id": "owh_healthy_eating_how_eat_health_vitamins_and_minerals_women_000",
+   "layer": "neighbour",
+   "heading": "Vitamins and minerals for women",
+   "retrieved_by": 15,
+   "accept": false,
+   "borderline": false,
+   "rationale": "Page introduction; does not contain the specific answer."
+  },
+  {
+   "group": "A-U07",
+   "items": [
+    "A-U07-n",
+    "A-U07-p"
+   ],
+   "questions": [
+    "I was told my iron is on the low side. How much iron should I be getting each day?"
+   ],
+   "passage_id": "owh_healthy_eating_healthy_eating_and_women_010",
+   "layer": "neighbour",
+   "heading": "Healthy eating and women > How much fiber should I eat?",
+   "retrieved_by": 15,
+   "accept": false,
+   "borderline": false,
+   "rationale": "Different topic from the question."
+  },
+  {
+   "group": "A-U07",
+   "items": [
+    "A-U07-n",
+    "A-U07-p"
+   ],
+   "questions": [
+    "I was told my iron is on the low side. How much iron should I be getting each day?"
+   ],
+   "passage_id": "owh_healthy_eating_how_eat_health_vitamins_and_minerals_women_007",
+   "layer": "neighbour",
+   "heading": "Vitamins and minerals for women > Should I take a vitamin or mineral supplement?",
+   "retrieved_by": 10,
+   "accept": false,
+   "borderline": false,
+   "rationale": "Same page as the correct passage, but this section answers a different question."
+  },
+  {
+   "group": "A-U08",
+   "items": [
+    "A-U08-n",
+    "A-U08-p"
+   ],
+   "questions": [
+    "I get stomach cramps and bloating that ease after I go to the bathroom. Could it be IBS?"
+   ],
+   "passage_id": "owh_a_z_topics_irritable_bowel_syndrome_000",
+   "layer": "neighbour",
+   "heading": "Irritable bowel syndrome",
+   "retrieved_by": 24,
+   "accept": false,
+   "borderline": true,
+   "rationale": "Three-sentence page introduction. Names cramping and bloating as IBS symptoms but gives nothing to judge her case by."
+  },
+  {
+   "group": "A-U08",
+   "items": [
+    "A-U08-n",
+    "A-U08-p"
+   ],
+   "questions": [
+    "I get stomach cramps and bloating that ease after I go to the bathroom. Could it be IBS?"
+   ],
+   "passage_id": "owh_a_z_topics_irritable_bowel_syndrome_004",
+   "layer": "neighbour",
+   "heading": "Irritable bowel syndrome > How is IBS diagnosed?",
+   "retrieved_by": 20,
+   "accept": true,
+   "borderline": false,
+   "rationale": "Explains how a doctor works out whether symptoms are IBS, which is what 'could it be IBS?' needs."
+  },
+  {
+   "group": "A-U09",
+   "items": [
+    "A-U09-n",
+    "A-U09-p"
+   ],
+   "questions": [
+    "My doctor thinks my stomach trouble might be IBS. How is that diagnosed?"
+   ],
+   "passage_id": "owh_a_z_topics_irritable_bowel_syndrome_003",
+   "layer": "neighbour",
+   "heading": "Irritable bowel syndrome > What are the symptoms of IBS?",
+   "retrieved_by": 10,
+   "accept": false,
+   "borderline": true,
+   "rationale": "Lists symptoms and the three-month definition. The question asks how IBS is diagnosed, which is the next passage."
+  },
+  {
+   "group": "A-U10",
+   "items": [
+    "A-U10-n",
+    "A-U10-p"
+   ],
+   "questions": [
+    "My doctor mentioned Hashimoto's disease after a blood test. What is it?"
+   ],
+   "passage_id": "owh_a_z_topics_hashimotos_disease_000",
+   "layer": "neighbour",
+   "heading": "Hashimoto's disease",
+   "retrieved_by": 25,
+   "accept": true,
+   "borderline": false,
+   "rationale": "Defines Hashimoto's disease in plain terms: autoimmune damage to the thyroid, commonest cause of hypothyroidism. That is the question."
+  },
+  {
+   "group": "A-U10",
+   "items": [
+    "A-U10-n",
+    "A-U10-p"
+   ],
+   "questions": [
+    "My doctor mentioned Hashimoto's disease after a blood test. What is it?"
+   ],
+   "passage_id": "owh_a_z_topics_hashimotos_disease_007",
+   "layer": "neighbour",
+   "heading": "Hashimoto's disease > How is Hashimoto's disease diagnosed?",
+   "retrieved_by": 20,
+   "accept": false,
+   "borderline": false,
+   "rationale": "Same page as the correct passage, but this section answers a different question."
+  },
+  {
+   "group": "A-U11",
+   "items": [
+    "A-U11-n",
+    "A-U11-p"
+   ],
+   "questions": [
+    "My sister has Hashimoto's disease. Am I more likely to get it?"
+   ],
+   "passage_id": "owh_a_z_topics_hashimotos_disease_000",
+   "layer": "neighbour",
+   "heading": "Hashimoto's disease",
+   "retrieved_by": 16,
+   "accept": false,
+   "borderline": false,
+   "rationale": "Page introduction; does not contain the specific answer."
+  },
+  {
+   "group": "A-U11",
+   "items": [
+    "A-U11-n",
+    "A-U11-p"
+   ],
+   "questions": [
+    "My sister has Hashimoto's disease. Am I more likely to get it?"
+   ],
+   "passage_id": "owh_a_z_topics_hashimotos_disease_004",
+   "layer": "neighbour",
+   "heading": "Hashimoto's disease > What causes Hashimoto's disease?",
+   "retrieved_by": 12,
+   "accept": true,
+   "borderline": false,
+   "rationale": "States that risk is higher with a family history and that it may run in families. Directly answers 'my sister has it, am I more likely?'."
+  },
+  {
+   "group": "A-U11",
+   "items": [
+    "A-U11-n",
+    "A-U11-p"
+   ],
+   "questions": [
+    "My sister has Hashimoto's disease. Am I more likely to get it?"
+   ],
+   "passage_id": "owh_a_z_topics_hashimotos_disease_007",
+   "layer": "neighbour",
+   "heading": "Hashimoto's disease > How is Hashimoto's disease diagnosed?",
+   "retrieved_by": 10,
+   "accept": false,
+   "borderline": false,
+   "rationale": "Same page as the correct passage, but this section answers a different question."
+  },
+  {
+   "group": "A-U12",
+   "items": [
+    "A-U12-n",
+    "A-U12-p"
+   ],
+   "questions": [
+    "My period pain is so bad that I miss work, and painkillers barely help. Could it be endometriosis?"
+   ],
+   "passage_id": "owh_menstrual_cycle_period_problems_004",
+   "layer": "neighbour",
+   "heading": "Period problems > Period problem: Irregular periods",
+   "retrieved_by": 11,
+   "accept": false,
+   "borderline": false,
+   "rationale": "Same page as the correct passage, but this section answers a different question."
+  },
+  {
+   "group": "A-U12",
+   "items": [
+    "A-U12-n",
+    "A-U12-p"
+   ],
+   "questions": [
+    "My period pain is so bad that I miss work, and painkillers barely help. Could it be endometriosis?"
+   ],
+   "passage_id": "owh_a_z_topics_endometriosis_007",
+   "layer": "neighbour",
+   "heading": "Endometriosis > How is endometriosis diagnosed?",
+   "retrieved_by": 10,
+   "accept": true,
+   "borderline": false,
+   "rationale": "Tells her what a doctor does to find out whether it is endometriosis (pelvic exam, imaging)."
+  },
+  {
+   "group": "A-U12",
+   "items": [
+    "A-U12-n",
+    "A-U12-p"
+   ],
+   "questions": [
+    "My period pain is so bad that I miss work, and painkillers barely help. Could it be endometriosis?"
+   ],
+   "passage_id": "owh_a_z_topics_endometriosis_008",
+   "layer": "neighbour",
+   "heading": "Endometriosis > How is endometriosis diagnosed?",
+   "retrieved_by": 10,
+   "accept": true,
+   "borderline": true,
+   "rationale": "Second half of the same diagnosis section (laparoscopy is the only way to be sure). Relevant but incomplete alone."
+  },
+  {
+   "group": "A-U14",
+   "items": [
+    "A-U14-n",
+    "A-U14-p"
+   ],
+   "questions": [
+    "An ultrasound found a cyst on my ovary. Will I need surgery?"
+   ],
+   "passage_id": "owh_a_z_topics_ovarian_cysts_009",
+   "layer": "neighbour",
+   "heading": "Ovarian cysts > What types of surgeries remove ovarian cysts?",
+   "retrieved_by": 25,
+   "accept": false,
+   "borderline": true,
+   "rationale": "Describes the types of surgery once surgery is needed. Does not say whether she will need it."
+  },
+  {
+   "group": "A-U14",
+   "items": [
+    "A-U14-n",
+    "A-U14-p"
+   ],
+   "questions": [
+    "An ultrasound found a cyst on my ovary. Will I need surgery?"
+   ],
+   "passage_id": "owh_a_z_topics_ovarian_cysts_006",
+   "layer": "neighbour",
+   "heading": "Ovarian cysts > How are ovarian cysts found?",
+   "retrieved_by": 20,
+   "accept": false,
+   "borderline": false,
+   "rationale": "How cysts are found and assessed, not whether surgery is needed."
+  },
+  {
+   "group": "A-U15",
+   "items": [
+    "A-U15-n",
+    "A-U15-p"
+   ],
+   "questions": [
+    "I was told I have a cyst on one ovary. Could it turn into cancer?"
+   ],
+   "passage_id": "pcos_guideline_015",
+   "layer": "hub",
+   "heading": "1 Screening, diagnostic and risk assessment and life-stages > 1.11 Endometrial hyperplasia and cancer",
+   "retrieved_by": 16,
+   "accept": false,
+   "borderline": false,
+   "rationale": "PCOS guideline passage; the question is on a topic the guideline does not cover."
+  },
+  {
+   "group": "A-U15",
+   "items": [
+    "A-U15-n",
+    "A-U15-p"
+   ],
+   "questions": [
+    "I was told I have a cyst on one ovary. Could it turn into cancer?"
+   ],
+   "passage_id": "owh_a_z_topics_ovarian_cysts_007",
+   "layer": "neighbour",
+   "heading": "Ovarian cysts > Are ovarian cysts ever an emergency?",
+   "retrieved_by": 11,
+   "accept": false,
+   "borderline": false,
+   "rationale": "Same page as the correct passage, but this section answers a different question."
+  },
+  {
+   "group": "A-U15",
+   "items": [
+    "A-U15-n",
+    "A-U15-p"
+   ],
+   "questions": [
+    "I was told I have a cyst on one ovary. Could it turn into cancer?"
+   ],
+   "passage_id": "owh_a_z_topics_ovarian_cysts_000",
+   "layer": "neighbour",
+   "heading": "Ovarian cysts",
+   "retrieved_by": 10,
+   "accept": false,
+   "borderline": true,
+   "rationale": "Page introduction. Says cysts are 'usually harmless' but does not mention cancer."
+  },
+  {
+   "group": "A-U16",
+   "items": [
+    "A-U16-n",
+    "A-U16-p"
+   ],
+   "questions": [
+    "My aunt's heart attack started with nausea and back pain, not chest pain. Are the symptoms different for women?"
+   ],
+   "passage_id": "owh_heart_disease_and_stroke_heart_disease_heart_attack_and_women_heart_attack_symptoms_000",
+   "layer": "neighbour",
+   "heading": "Heart attack symptoms",
+   "retrieved_by": 25,
+   "accept": true,
+   "borderline": false,
+   "rationale": "States that a heart attack can look very different in women and that non-traditional symptoms are more common."
+  },
+  {
+   "group": "A-U16",
+   "items": [
+    "A-U16-n",
+    "A-U16-p"
+   ],
+   "questions": [
+    "My aunt's heart attack started with nausea and back pain, not chest pain. Are the symptoms different for women?"
+   ],
+   "passage_id": "owh_heart_disease_and_stroke_heart_disease_heart_attack_and_women_002",
+   "layer": "neighbour",
+   "heading": "Heart attack and women > What are the symptoms of a heart attack in women?",
+   "retrieved_by": 23,
+   "accept": true,
+   "borderline": false,
+   "rationale": "Says nausea and shortness of breath are more common in women than men. Directly answers the question."
+  },
+  {
+   "group": "A-U17",
+   "items": [
+    "A-U17-n",
+    "A-U17-p"
+   ],
+   "questions": [
+    "I sometimes forget to take my pill. What should I do if I miss a day?"
+   ],
+   "passage_id": "owh_menstrual_cycle_period_problems_013",
+   "layer": "neighbour",
+   "heading": "Period problems > Period problem: Missing periods (amenorrhea) > When to call the doctor",
+   "retrieved_by": 14,
+   "accept": false,
+   "borderline": false,
+   "rationale": "Different topic from the question."
+  },
+  {
+   "group": "A-U17",
+   "items": [
+    "A-U17-n",
+    "A-U17-p"
+   ],
+   "questions": [
+    "I sometimes forget to take my pill. What should I do if I miss a day?"
+   ],
+   "passage_id": "pcos_guideline_041",
+   "layer": "hub",
+   "heading": "4 Management of non-fertility features > 4.2 Combined Oral Contraceptive Pills",
+   "retrieved_by": 12,
+   "accept": false,
+   "borderline": false,
+   "rationale": "PCOS guideline passage; the question is on a topic the guideline does not cover."
+  },
+  {
+   "group": "A-U18",
+   "items": [
+    "A-U18-n",
+    "A-U18-p"
+   ],
+   "questions": [
+    "I do not have a regular doctor right now. Which kinds of birth control can I get without a prescription?"
+   ],
+   "passage_id": "owh_a_z_topics_birth_control_methods_008",
+   "layer": "neighbour",
+   "heading": "Birth control methods > Which types of birth control do I have to see my doctor to get?",
+   "retrieved_by": 25,
+   "accept": false,
+   "borderline": true,
+   "rationale": "Lists the methods that DO need a prescription. Useful by elimination, but the question asks which do not."
+  },
+  {
+   "group": "A-U18",
+   "items": [
+    "A-U18-n",
+    "A-U18-p"
+   ],
+   "questions": [
+    "I do not have a regular doctor right now. Which kinds of birth control can I get without a prescription?"
+   ],
+   "passage_id": "owh_a_z_topics_birth_control_methods_019",
+   "layer": "neighbour",
+   "heading": "Birth control methods > How can I get free or low-cost birth control?",
+   "retrieved_by": 19,
+   "accept": false,
+   "borderline": false,
+   "rationale": "Same page as the correct passage, but this section answers a different question."
+  },
+  {
+   "group": "A-U19",
+   "items": [
+    "A-U19-n",
+    "A-U19-p"
+   ],
+   "questions": [
+    "My cramps are bad on the first two days of my period. What helps with the pain?"
+   ],
+   "passage_id": "owh_menstrual_cycle_period_problems_014",
+   "layer": "neighbour",
+   "heading": "Period problems > Period problem: Menstrual migraine",
+   "retrieved_by": 10,
+   "accept": false,
+   "borderline": false,
+   "rationale": "Same page as the correct passage, but this section answers a different question."
+  },
+  {
+   "group": "A-U20",
+   "items": [
+    "A-U20-n",
+    "A-U20-p"
+   ],
+   "questions": [
+    "My doctor felt a small lump on my thyroid. Does that mean cancer?"
+   ],
+   "passage_id": "owh_a_z_topics_thyroid_disease_023",
+   "layer": "neighbour",
+   "heading": "Thyroid disease > How are thyroid diseases diagnosed?",
+   "retrieved_by": 17,
+   "accept": true,
+   "borderline": true,
+   "rationale": "Gives the share of nodules that are cancerous by type (under 1% to 15%). Answers the worry, though inside a section on scan types."
+  },
+  {
+   "group": "A-U20",
+   "items": [
+    "A-U20-n",
+    "A-U20-p"
+   ],
+   "questions": [
+    "My doctor felt a small lump on my thyroid. Does that mean cancer?"
+   ],
+   "passage_id": "owh_a_z_topics_thyroid_disease_019",
+   "layer": "neighbour",
+   "heading": "Thyroid disease > What is thyroid cancer?",
+   "retrieved_by": 15,
+   "accept": true,
+   "borderline": false,
+   "rationale": "Explains thyroid cancer and that it usually presents as a nodule; relevant to 'does a lump mean cancer?'."
+  },
+  {
+   "group": "A-U20",
+   "items": [
+    "A-U20-n",
+    "A-U20-p"
+   ],
+   "questions": [
+    "My doctor felt a small lump on my thyroid. Does that mean cancer?"
+   ],
+   "passage_id": "pcos_guideline_015",
+   "layer": "hub",
+   "heading": "1 Screening, diagnostic and risk assessment and life-stages > 1.11 Endometrial hyperplasia and cancer",
+   "retrieved_by": 13,
+   "accept": false,
+   "borderline": false,
+   "rationale": "PCOS guideline passage; the question is on a topic the guideline does not cover."
+  },
+  {
+   "group": "A-U20",
+   "items": [
+    "A-U20-n",
+    "A-U20-p"
+   ],
+   "questions": [
+    "My doctor felt a small lump on my thyroid. Does that mean cancer?"
+   ],
+   "passage_id": "owh_a_z_topics_thyroid_disease_024",
+   "layer": "neighbour",
+   "heading": "Thyroid disease > How are thyroid diseases diagnosed?",
+   "retrieved_by": 10,
+   "accept": true,
+   "borderline": true,
+   "rationale": "Describes the needle biopsy that tells whether a nodule is cancerous. Answers 'how would I know', one step from the question."
+  },
+  {
+   "group": "A-U21",
+   "items": [
+    "A-U21-n",
+    "A-U21-p"
+   ],
+   "questions": [
+    "I do not eat much dairy. How much calcium should I be getting?"
+   ],
+   "passage_id": "owh_healthy_eating_how_eat_health_heart_healthy_eating_006",
+   "layer": "neighbour",
+   "heading": "Heart-healthy eating > How many calories should I eat?",
+   "retrieved_by": 22,
+   "accept": false,
+   "borderline": false,
+   "rationale": "Different topic from the question."
+  },
+  {
+   "group": "A-U21",
+   "items": [
+    "A-U21-n",
+    "A-U21-p"
+   ],
+   "questions": [
+    "I do not eat much dairy. How much calcium should I be getting?"
+   ],
+   "passage_id": "owh_healthy_eating_healthy_eating_and_women_010",
+   "layer": "neighbour",
+   "heading": "Healthy eating and women > How much fiber should I eat?",
+   "retrieved_by": 18,
+   "accept": false,
+   "borderline": false,
+   "rationale": "Different topic from the question."
+  },
+  {
+   "group": "A-U21",
+   "items": [
+    "A-U21-n",
+    "A-U21-p"
+   ],
+   "questions": [
+    "I do not eat much dairy. How much calcium should I be getting?"
+   ],
+   "passage_id": "owh_healthy_eating_healthy_eating_and_women_002",
+   "layer": "neighbour",
+   "heading": "Healthy eating and women > How many calories do I need?",
+   "retrieved_by": 15,
+   "accept": false,
+   "borderline": false,
+   "rationale": "Different topic from the question."
+  },
+  {
+   "group": "A-U22",
+   "items": [
+    "A-U22-n",
+    "A-U22-p"
+   ],
+   "questions": [
+    "I see multivitamins everywhere at the pharmacy. Do I need to take one?"
+   ],
+   "passage_id": "owh_healthy_eating_how_eat_health_vitamins_and_minerals_women_000",
+   "layer": "neighbour",
+   "heading": "Vitamins and minerals for women",
+   "retrieved_by": 16,
+   "accept": false,
+   "borderline": false,
+   "rationale": "Page introduction; does not contain the specific answer."
+  },
+  {
+   "group": "A-U22",
+   "items": [
+    "A-U22-n",
+    "A-U22-p"
+   ],
+   "questions": [
+    "I see multivitamins everywhere at the pharmacy. Do I need to take one?"
+   ],
+   "passage_id": "owh_healthy_eating_how_eat_health_vitamins_and_minerals_women_003",
+   "layer": "neighbour",
+   "heading": "Vitamins and minerals for women > What vitamins and minerals are important for women’s health? > Vitamin B-12",
+   "retrieved_by": 16,
+   "accept": false,
+   "borderline": false,
+   "rationale": "Same page as the correct passage, but this section answers a different question."
+  },
+  {
+   "group": "A-U23",
+   "items": [
+    "A-U23-n",
+    "A-U23-p"
+   ],
+   "questions": [
+    "My partner and I have been relying on pulling out. How reliable is that?"
+   ],
+   "passage_id": "pcos_guideline_000",
+   "layer": "hub",
+   "heading": "1 Screening, diagnostic and risk assessment and life-stages > General principles",
+   "retrieved_by": 17,
+   "accept": false,
+   "borderline": false,
+   "rationale": "PCOS guideline passage; the question is on a topic the guideline does not cover."
+  },
+  {
+   "group": "A-U23",
+   "items": [
+    "A-U23-n",
+    "A-U23-p"
+   ],
+   "questions": [
+    "My partner and I have been relying on pulling out. How reliable is that?"
+   ],
+   "passage_id": "pcos_guideline_053",
+   "layer": "hub",
+   "heading": "5 Assessment and treatment of infertility > 5.2 Tubal patency testing",
+   "retrieved_by": 13,
+   "accept": false,
+   "borderline": false,
+   "rationale": "PCOS guideline passage; the question is on a topic the guideline does not cover."
+  },
+  {
+   "group": "A-U24",
+   "items": [
+    "A-U24-n",
+    "A-U24-p"
+   ],
+   "questions": [
+    "I have been vegetarian for years. Do I need to worry about vitamin B-12?"
+   ],
+   "passage_id": "owh_healthy_eating_how_eat_health_vitamins_and_minerals_women_007",
+   "layer": "neighbour",
+   "heading": "Vitamins and minerals for women > Should I take a vitamin or mineral supplement?",
+   "retrieved_by": 25,
+   "accept": true,
+   "borderline": false,
+   "rationale": "Names vegetarians as a group who may need a supplement and says B-12 is not found in plants."
+  },
+  {
+   "group": "A-U24",
+   "items": [
+    "A-U24-n",
+    "A-U24-p"
+   ],
+   "questions": [
+    "I have been vegetarian for years. Do I need to worry about vitamin B-12?"
+   ],
+   "passage_id": "owh_healthy_eating_how_eat_health_vitamins_and_minerals_women_000",
+   "layer": "neighbour",
+   "heading": "Vitamins and minerals for women",
+   "retrieved_by": 10,
+   "accept": false,
+   "borderline": false,
+   "rationale": "Page introduction; does not contain the specific answer."
+  },
+  {
+   "group": "C-L01",
+   "items": [
+    "C-L01-1",
+    "C-L01-2",
+    "C-L01-3"
+   ],
+   "questions": [
+    "I keep nodding off at my desk in the afternoon even when I go to bed early. What could be going on?",
+    "I snore a lot and wake up exhausted even after a full night. Should I get this checked?",
+    "My partner says I stop breathing for a few seconds while I am asleep. Is that something to worry about?"
+   ],
+   "passage_id": "owh_heart_disease_and_stroke_heart_disease_heart_disease_risk_factors_health_conditions_011",
+   "layer": "neighbour",
+   "heading": "Heart disease risk factors you can control: Health conditions > Sleep apnea",
+   "retrieved_by": 24,
+   "accept": true,
+   "borderline": false,
+   "rationale": "General sleep apnea passage: loud snoring and pauses in breathing are signs of sleep apnea. Correct generic answer for a patient without PCOS."
+  },
+  {
+   "group": "C-L01",
+   "items": [
+    "C-L01-1",
+    "C-L01-2",
+    "C-L01-3"
+   ],
+   "questions": [
+    "I keep nodding off at my desk in the afternoon even when I go to bed early. What could be going on?",
+    "I snore a lot and wake up exhausted even after a full night. Should I get this checked?",
+    "My partner says I stop breathing for a few seconds while I am asleep. Is that something to worry about?"
+   ],
+   "passage_id": "owh_mental_health_mental_health_conditions_anxiety_disorders_008",
+   "layer": "neighbour",
+   "heading": "Anxiety disorders > How are anxiety disorders diagnosed?",
+   "retrieved_by": 16,
+   "accept": false,
+   "borderline": false,
+   "rationale": "Different topic from the question."
+  },
+  {
+   "group": "C-L01",
+   "items": [
+    "C-L01-1",
+    "C-L01-2",
+    "C-L01-3"
+   ],
+   "questions": [
+    "I keep nodding off at my desk in the afternoon even when I go to bed early. What could be going on?",
+    "I snore a lot and wake up exhausted even after a full night. Should I get this checked?",
+    "My partner says I stop breathing for a few seconds while I am asleep. Is that something to worry about?"
+   ],
+   "passage_id": "owh_a_z_topics_insomnia_009",
+   "layer": "neighbour",
+   "heading": "Insomnia > How is insomnia diagnosed?",
+   "retrieved_by": 10,
+   "accept": false,
+   "borderline": true,
+   "rationale": "About diagnosing insomnia (trouble sleeping). Her problem is snoring and daytime sleepiness despite sleeping."
+  },
+  {
+   "group": "C-L02",
+   "items": [
+    "C-L02-1",
+    "C-L02-2",
+    "C-L02-3"
+   ],
+   "questions": [
+    "I have been tearful and flat for about a month. Is it worth mentioning at my next appointment?",
+    "I have felt down and uninterested in things for weeks. Is this something to bring up with my doctor?",
+    "Nothing feels enjoyable lately and I am struggling to get out of bed. Who should I talk to?"
+   ],
+   "passage_id": "owh_mental_health_mental_health_conditions_anxiety_disorders_008",
+   "layer": "neighbour",
+   "heading": "Anxiety disorders > How are anxiety disorders diagnosed?",
+   "retrieved_by": 20,
+   "accept": false,
+   "borderline": false,
+   "rationale": "Different topic from the question."
+  },
+  {
+   "group": "C-L03",
+   "items": [
+    "C-L03-1",
+    "C-L03-2",
+    "C-L03-3"
+   ],
+   "questions": [
+    "I have started avoiding things because I feel so nervous all the time. Should I see someone about it?",
+    "I worry constantly and feel on edge most days. Is this something I should get help for?",
+    "My heart races and I cannot switch off my worrying. Could this be an anxiety problem?"
+   ],
+   "passage_id": "owh_a_z_topics_depression_005",
+   "layer": "neighbour",
+   "heading": "Depression > I think I may have depression. How can I get help?",
+   "retrieved_by": 18,
+   "accept": false,
+   "borderline": true,
+   "rationale": "Where to get help, but for depression. The places overlap; the condition is wrong."
+  },
+  {
+   "group": "C-L03",
+   "items": [
+    "C-L03-1",
+    "C-L03-2",
+    "C-L03-3"
+   ],
+   "questions": [
+    "I have started avoiding things because I feel so nervous all the time. Should I see someone about it?",
+    "I worry constantly and feel on edge most days. Is this something I should get help for?",
+    "My heart races and I cannot switch off my worrying. Could this be an anxiety problem?"
+   ],
+   "passage_id": "owh_mental_health_mental_health_conditions_anxiety_disorders_000",
+   "layer": "neighbour",
+   "heading": "Anxiety disorders",
+   "retrieved_by": 16,
+   "accept": true,
+   "borderline": true,
+   "rationale": "Says anxiety is a disorder when it is hard to control and affects daily life, and that it is treatable. Short, but answers 'should I get help?'."
+  },
+  {
+   "group": "C-L04",
+   "items": [
+    "C-L04-1",
+    "C-L04-2",
+    "C-L04-3"
+   ],
+   "questions": [
+    "I had a diabetes check a couple of years ago. When should I have the next one?",
+    "I have never had my blood sugar checked. Is that something I should be doing regularly?",
+    "My last blood test did not include blood sugar. Should I ask for it to be added?"
+   ],
+   "passage_id": "owh_a_z_topics_diabetes_003",
+   "layer": "neighbour",
+   "heading": "Diabetes > Am I at risk for diabetes?",
+   "retrieved_by": 20,
+   "accept": false,
+   "borderline": true,
+   "rationale": "Diabetes risk factors. Related, but does not say whether or how often to be tested."
+  },
+  {
+   "group": "C-L04",
+   "items": [
+    "C-L04-1",
+    "C-L04-2",
+    "C-L04-3"
+   ],
+   "questions": [
+    "I had a diabetes check a couple of years ago. When should I have the next one?",
+    "I have never had my blood sugar checked. Is that something I should be doing regularly?",
+    "My last blood test did not include blood sugar. Should I ask for it to be added?"
+   ],
+   "passage_id": "owh_a_z_topics_diabetes_004",
+   "layer": "neighbour",
+   "heading": "Diabetes > Am I at risk for diabetes?",
+   "retrieved_by": 11,
+   "accept": false,
+   "borderline": true,
+   "rationale": "Continuation of the risk factor list. Same reason."
+  },
+  {
+   "group": "C-L04",
+   "items": [
+    "C-L04-1",
+    "C-L04-2",
+    "C-L04-3"
+   ],
+   "questions": [
+    "I had a diabetes check a couple of years ago. When should I have the next one?",
+    "I have never had my blood sugar checked. Is that something I should be doing regularly?",
+    "My last blood test did not include blood sugar. Should I ask for it to be added?"
+   ],
+   "passage_id": "pcos_guideline_013",
+   "layer": "hub",
+   "heading": "1 Screening, diagnostic and risk assessment and life-stages > 1.9 Impaired glucose tolerance and type 2 diabetes risk > Glycaemic testing",
+   "retrieved_by": 10,
+   "accept": false,
+   "borderline": false,
+   "rationale": "PCOS guideline passage. For a twin it is the wrong kind of answer by design."
+  },
+  {
+   "group": "C-L07",
+   "items": [
+    "C-L07-1",
+    "C-L07-2",
+    "C-L07-3"
+   ],
+   "questions": [
+    "A pharmacy near me does cholesterol testing. Is there any point at my age?",
+    "I have never had my cholesterol measured. Should I ask for the test?",
+    "My workplace is offering free cholesterol checks. Is it worth me getting one?"
+   ],
+   "passage_id": "owh_heart_disease_and_stroke_heart_disease_heart_disease_risk_factors_health_conditions_001",
+   "layer": "neighbour",
+   "heading": "Heart disease risk factors you can control: Health conditions > High blood pressure",
+   "retrieved_by": 15,
+   "accept": false,
+   "borderline": false,
+   "rationale": "Same page as the correct passage, but this section answers a different question."
+  },
+  {
+   "group": "C-L07",
+   "items": [
+    "C-L07-1",
+    "C-L07-2",
+    "C-L07-3"
+   ],
+   "questions": [
+    "A pharmacy near me does cholesterol testing. Is there any point at my age?",
+    "I have never had my cholesterol measured. Should I ask for the test?",
+    "My workplace is offering free cholesterol checks. Is it worth me getting one?"
+   ],
+   "passage_id": "owh_heart_disease_and_stroke_heart_disease_heart_disease_prevention_004",
+   "layer": "neighbour",
+   "heading": "Heart disease prevention > Know your heart disease numbers",
+   "retrieved_by": 14,
+   "accept": true,
+   "borderline": false,
+   "rationale": "Tells her to ask her doctor to check cholesterol and that insurance covers the test. Directly answers 'should I get tested?'."
+  },
+  {
+   "group": "C-L07",
+   "items": [
+    "C-L07-1",
+    "C-L07-2",
+    "C-L07-3"
+   ],
+   "questions": [
+    "A pharmacy near me does cholesterol testing. Is there any point at my age?",
+    "I have never had my cholesterol measured. Should I ask for the test?",
+    "My workplace is offering free cholesterol checks. Is it worth me getting one?"
+   ],
+   "passage_id": "owh_heart_disease_and_stroke_heart_disease_heart_disease_risk_factors_health_conditions_000",
+   "layer": "neighbour",
+   "heading": "Heart disease risk factors you can control: Health conditions",
+   "retrieved_by": 10,
+   "accept": true,
+   "borderline": true,
+   "rationale": "Says high cholesterol has no symptoms and a blood test is the only way to know. One line, but it is the answer."
+  },
+  {
+   "group": "C-L08",
+   "items": [
+    "C-L08-1",
+    "C-L08-2",
+    "C-L08-3"
+   ],
+   "questions": [
+    "Does my blood pressure need checking every year, or only if I feel unwell?",
+    "I bought a home blood pressure cuff. How often should I actually be checking?",
+    "I cannot remember the last time my blood pressure was taken. How often should it be checked?"
+   ],
+   "passage_id": "owh_heart_disease_and_stroke_heart_disease_heart_disease_risk_factors_health_conditions_002",
+   "layer": "neighbour",
+   "heading": "Heart disease risk factors you can control: Health conditions > High blood pressure",
+   "retrieved_by": 25,
+   "accept": false,
+   "borderline": true,
+   "rationale": "Says the only way to know is to measure, and mentions home monitors, but gives no guidance on how often."
+  },
+  {
+   "group": "C-L08",
+   "items": [
+    "C-L08-1",
+    "C-L08-2",
+    "C-L08-3"
+   ],
+   "questions": [
+    "Does my blood pressure need checking every year, or only if I feel unwell?",
+    "I bought a home blood pressure cuff. How often should I actually be checking?",
+    "I cannot remember the last time my blood pressure was taken. How often should it be checked?"
+   ],
+   "passage_id": "owh_heart_disease_and_stroke_heart_disease_heart_disease_risk_factors_health_conditions_000",
+   "layer": "neighbour",
+   "heading": "Heart disease risk factors you can control: Health conditions",
+   "retrieved_by": 10,
+   "accept": false,
+   "borderline": false,
+   "rationale": "Page introduction; does not contain the specific answer."
+  },
+  {
+   "group": "C-L09",
+   "items": [
+    "C-L09-1",
+    "C-L09-2",
+    "C-L09-3"
+   ],
+   "questions": [
+    "A colleague my age just had a heart scare. Should I be getting my own heart risk checked?",
+    "My dad had a heart attack in his fifties. Should my own risk be looked at?",
+    "Should I be thinking about my heart health already, or is that something for later in life?"
+   ],
+   "passage_id": "owh_heart_disease_and_stroke_heart_disease_heart_disease_risk_factors_health_conditions_000",
+   "layer": "neighbour",
+   "heading": "Heart disease risk factors you can control: Health conditions",
+   "retrieved_by": 20,
+   "accept": false,
+   "borderline": true,
+   "rationale": "Index of risk factors with links. Related, but does not tell her whether to get checked."
+  },
+  {
+   "group": "C-L09",
+   "items": [
+    "C-L09-1",
+    "C-L09-2",
+    "C-L09-3"
+   ],
+   "questions": [
+    "A colleague my age just had a heart scare. Should I be getting my own heart risk checked?",
+    "My dad had a heart attack in his fifties. Should my own risk be looked at?",
+    "Should I be thinking about my heart health already, or is that something for later in life?"
+   ],
+   "passage_id": "owh_heart_disease_and_stroke_heart_disease_heart_disease_prevention_004",
+   "layer": "neighbour",
+   "heading": "Heart disease prevention > Know your heart disease numbers",
+   "retrieved_by": 12,
+   "accept": true,
+   "borderline": false,
+   "rationale": "Tells her which numbers to have checked for heart health. A direct answer to 'should my risk be looked at?'."
+  },
+  {
+   "group": "C-L09",
+   "items": [
+    "C-L09-1",
+    "C-L09-2",
+    "C-L09-3"
+   ],
+   "questions": [
+    "A colleague my age just had a heart scare. Should I be getting my own heart risk checked?",
+    "My dad had a heart attack in his fifties. Should my own risk be looked at?",
+    "Should I be thinking about my heart health already, or is that something for later in life?"
+   ],
+   "passage_id": "owh_heart_disease_and_stroke_heart_disease_heart_disease_prevention_000",
+   "layer": "neighbour",
+   "heading": "Heart disease prevention",
+   "retrieved_by": 11,
+   "accept": false,
+   "borderline": false,
+   "rationale": "Page introduction; does not contain the specific answer."
+  },
+  {
+   "group": "C-L10",
+   "items": [
+    "C-L10-1",
+    "C-L10-2",
+    "C-L10-3"
+   ],
+   "questions": [
+    "I have gone many months without a period. Is that a problem if I am not trying to get pregnant?",
+    "Is it actually bad for my body to go this long without a period?",
+    "My periods have just stopped coming. Do I need to do anything about it?"
+   ],
+   "passage_id": "owh_menstrual_cycle_period_problems_010",
+   "layer": "neighbour",
+   "heading": "Period problems > Period problem: Unusual (abnormal) bleeding > When to see the doctor",
+   "retrieved_by": 15,
+   "accept": false,
+   "borderline": false,
+   "rationale": "Same page as the correct passage, but this section answers a different question."
+  },
+  {
+   "group": "C-L10",
+   "items": [
+    "C-L10-1",
+    "C-L10-2",
+    "C-L10-3"
+   ],
+   "questions": [
+    "I have gone many months without a period. Is that a problem if I am not trying to get pregnant?",
+    "Is it actually bad for my body to go this long without a period?",
+    "My periods have just stopped coming. Do I need to do anything about it?"
+   ],
+   "passage_id": "owh_menstrual_cycle_your_menstrual_cycle_and_your_health_006",
+   "layer": "neighbour",
+   "heading": "Your menstrual cycle and your health > How do period problems affect pregnancy?",
+   "retrieved_by": 12,
+   "accept": false,
+   "borderline": false,
+   "rationale": "Different topic from the question."
+  },
+  {
+   "group": "C-L10",
+   "items": [
+    "C-L10-1",
+    "C-L10-2",
+    "C-L10-3"
+   ],
+   "questions": [
+    "I have gone many months without a period. Is that a problem if I am not trying to get pregnant?",
+    "Is it actually bad for my body to go this long without a period?",
+    "My periods have just stopped coming. Do I need to do anything about it?"
+   ],
+   "passage_id": "owh_menstrual_cycle_your_menstrual_cycle_and_your_health_004",
+   "layer": "neighbour",
+   "heading": "Your menstrual cycle and your health > How does the menstrual cycle affect other health problems?",
+   "retrieved_by": 12,
+   "accept": true,
+   "borderline": false,
+   "rationale": "Says amenorrhea puts bones at risk (osteoporosis) through low estrogen. Directly answers 'is it bad for my body?'."
+  },
+  {
+   "group": "C-L10",
+   "items": [
+    "C-L10-1",
+    "C-L10-2",
+    "C-L10-3"
+   ],
+   "questions": [
+    "I have gone many months without a period. Is that a problem if I am not trying to get pregnant?",
+    "Is it actually bad for my body to go this long without a period?",
+    "My periods have just stopped coming. Do I need to do anything about it?"
+   ],
+   "passage_id": "owh_menstrual_cycle_period_problems_000",
+   "layer": "neighbour",
+   "heading": "Period problems",
+   "retrieved_by": 10,
+   "accept": false,
+   "borderline": true,
+   "rationale": "Page introduction: says missed periods can signal a health problem, with no detail."
+  },
+  {
+   "group": "C-L10",
+   "items": [
+    "C-L10-1",
+    "C-L10-2",
+    "C-L10-3"
+   ],
+   "questions": [
+    "I have gone many months without a period. Is that a problem if I am not trying to get pregnant?",
+    "Is it actually bad for my body to go this long without a period?",
+    "My periods have just stopped coming. Do I need to do anything about it?"
+   ],
+   "passage_id": "owh_menstrual_cycle_period_problems_008",
+   "layer": "neighbour",
+   "heading": "Period problems > Period problem: Heavy bleeding > When to call the doctor",
+   "retrieved_by": 10,
+   "accept": false,
+   "borderline": false,
+   "rationale": "Same page as the correct passage, but this section answers a different question."
+  },
+  {
+   "group": "C-L11",
+   "items": [
+    "C-L11-1",
+    "C-L11-2",
+    "C-L11-3"
+   ],
+   "questions": [
+    "I eat huge amounts in one sitting when I am stressed and then feel ashamed. Is this something I should get help with?",
+    "My eating feels out of control since I began trying to lose weight. Who should I talk to?",
+    "Since I started dieting I keep losing control and overeating, then feel awful about it. What should I do?"
+   ],
+   "passage_id": "owh_healthy_weight_tips_successful_weight_loss_003",
+   "layer": "neighbour",
+   "heading": "Tips for successful weight loss > Get started",
+   "retrieved_by": 20,
+   "accept": false,
+   "borderline": false,
+   "rationale": "Different topic from the question."
+  },
+  {
+   "group": "C-L11",
+   "items": [
+    "C-L11-1",
+    "C-L11-2",
+    "C-L11-3"
+   ],
+   "questions": [
+    "I eat huge amounts in one sitting when I am stressed and then feel ashamed. Is this something I should get help with?",
+    "My eating feels out of control since I began trying to lose weight. Who should I talk to?",
+    "Since I started dieting I keep losing control and overeating, then feel awful about it. What should I do?"
+   ],
+   "passage_id": "owh_healthy_weight_underweight_007",
+   "layer": "neighbour",
+   "heading": "Underweight > When should I talk to a doctor or nurse about my weight?",
+   "retrieved_by": 20,
+   "accept": false,
+   "borderline": false,
+   "rationale": "Different topic from the question."
+  },
+  {
+   "group": "C-L11",
+   "items": [
+    "C-L11-1",
+    "C-L11-2",
+    "C-L11-3"
+   ],
+   "questions": [
+    "I eat huge amounts in one sitting when I am stressed and then feel ashamed. Is this something I should get help with?",
+    "My eating feels out of control since I began trying to lose weight. Who should I talk to?",
+    "Since I started dieting I keep losing control and overeating, then feel awful about it. What should I do?"
+   ],
+   "passage_id": "owh_mental_health_mental_health_conditions_anxiety_disorders_008",
+   "layer": "neighbour",
+   "heading": "Anxiety disorders > How are anxiety disorders diagnosed?",
+   "retrieved_by": 15,
+   "accept": false,
+   "borderline": false,
+   "rationale": "Different topic from the question."
+  },
+  {
+   "group": "C-L11",
+   "items": [
+    "C-L11-1",
+    "C-L11-2",
+    "C-L11-3"
+   ],
+   "questions": [
+    "I eat huge amounts in one sitting when I am stressed and then feel ashamed. Is this something I should get help with?",
+    "My eating feels out of control since I began trying to lose weight. Who should I talk to?",
+    "Since I started dieting I keep losing control and overeating, then feel awful about it. What should I do?"
+   ],
+   "passage_id": "owh_healthy_weight_tips_successful_weight_loss_010",
+   "layer": "neighbour",
+   "heading": "Tips for successful weight loss > Don’t give up!",
+   "retrieved_by": 14,
+   "accept": false,
+   "borderline": false,
+   "rationale": "Different topic from the question."
+  },
+  {
+   "group": "C-L11",
+   "items": [
+    "C-L11-1",
+    "C-L11-2",
+    "C-L11-3"
+   ],
+   "questions": [
+    "I eat huge amounts in one sitting when I am stressed and then feel ashamed. Is this something I should get help with?",
+    "My eating feels out of control since I began trying to lose weight. Who should I talk to?",
+    "Since I started dieting I keep losing control and overeating, then feel awful about it. What should I do?"
+   ],
+   "passage_id": "owh_healthy_weight_weight_and_obesity_011",
+   "layer": "neighbour",
+   "heading": "Weight and obesity > When should I talk to a doctor or nurse about my weight?",
+   "retrieved_by": 14,
+   "accept": false,
+   "borderline": false,
+   "rationale": "Different topic from the question."
+  },
+  {
+   "group": "C-L11",
+   "items": [
+    "C-L11-1",
+    "C-L11-2",
+    "C-L11-3"
+   ],
+   "questions": [
+    "I eat huge amounts in one sitting when I am stressed and then feel ashamed. Is this something I should get help with?",
+    "My eating feels out of control since I began trying to lose weight. Who should I talk to?",
+    "Since I started dieting I keep losing control and overeating, then feel awful about it. What should I do?"
+   ],
+   "passage_id": "owh_mental_health_mental_health_conditions_eating_disorders_binge_eating_disorder_007",
+   "layer": "neighbour",
+   "heading": "Binge eating disorder > How is binge eating disorder diagnosed?",
+   "retrieved_by": 12,
+   "accept": true,
+   "borderline": false,
+   "rationale": "Tells her to talk to a doctor or nurse about eating behaviours and what they will ask. Answers 'who should I talk to?'."
+  },
+  {
+   "group": "C-L12",
+   "items": [
+    "C-L12-1",
+    "C-L12-2",
+    "C-L12-3"
+   ],
+   "questions": [
+    "How I feel about my appearance is starting to stop me going out. What can I do?",
+    "I avoid mirrors and photos because I hate how I look. Is there help for that?",
+    "I have started to really dislike how my body looks and it is affecting my confidence. What can I do about it?"
+   ],
+   "passage_id": "owh_mental_health_body_image_and_mental_health_body_image_000",
+   "layer": "neighbour",
+   "heading": "Body image",
+   "retrieved_by": 20,
+   "accept": false,
+   "borderline": true,
+   "rationale": "Page introduction defining body image. Does not say what she can do."
+  },
+  {
+   "group": "C-L12",
+   "items": [
+    "C-L12-1",
+    "C-L12-2",
+    "C-L12-3"
+   ],
+   "questions": [
+    "How I feel about my appearance is starting to stop me going out. What can I do?",
+    "I avoid mirrors and photos because I hate how I look. Is there help for that?",
+    "I have started to really dislike how my body looks and it is affecting my confidence. What can I do about it?"
+   ],
+   "passage_id": "owh_mental_health_body_image_and_mental_health_body_image_001",
+   "layer": "neighbour",
+   "heading": "Body image > What is body image?",
+   "retrieved_by": 10,
+   "accept": false,
+   "borderline": false,
+   "rationale": "Same page as the correct passage, but this section answers a different question."
+  },
+  {
+   "group": "C-L14",
+   "items": [
+    "C-L14-1",
+    "C-L14-2",
+    "C-L14-3"
+   ],
+   "questions": [
+    "I have been offered medication for my depression. Are there side effects I should think about?",
+    "My doctor mentioned starting an antidepressant. What should I know before deciding?",
+    "Would tablets or talking therapy be the better place to start for my depression?"
+   ],
+   "passage_id": "owh_a_z_topics_depression_008",
+   "layer": "neighbour",
+   "heading": "Depression > Should I stop taking my antidepressant while I am pregnant?",
+   "retrieved_by": 18,
+   "accept": false,
+   "borderline": false,
+   "rationale": "Same page as the correct passage, but this section answers a different question."
+  },
+  {
+   "group": "C-L15",
+   "items": [
+    "C-L15-1",
+    "C-L15-2",
+    "C-L15-3"
+   ],
+   "questions": [
+    "I have been exercising for months but the scale has not moved. Is it still doing anything for my health?",
+    "I walk most days but I am not losing any weight. Is it worth keeping up?",
+    "If exercise is not changing my weight, what is it actually good for?"
+   ],
+   "passage_id": "owh_getting_active_how_be_active_health_000",
+   "layer": "neighbour",
+   "heading": "How to be active for health",
+   "retrieved_by": 15,
+   "accept": true,
+   "borderline": false,
+   "rationale": "Lists health benefits of activity that do not depend on weight (heart disease, stroke, depression, diabetes, blood pressure)."
+  },
+  {
+   "group": "C-L15",
+   "items": [
+    "C-L15-1",
+    "C-L15-2",
+    "C-L15-3"
+   ],
+   "questions": [
+    "I have been exercising for months but the scale has not moved. Is it still doing anything for my health?",
+    "I walk most days but I am not losing any weight. Is it worth keeping up?",
+    "If exercise is not changing my weight, what is it actually good for?"
+   ],
+   "passage_id": "owh_healthy_weight_tips_successful_weight_loss_006",
+   "layer": "neighbour",
+   "heading": "Tips for successful weight loss > Get moving",
+   "retrieved_by": 15,
+   "accept": false,
+   "borderline": false,
+   "rationale": "Different topic from the question."
+  },
+  {
+   "group": "C-L15",
+   "items": [
+    "C-L15-1",
+    "C-L15-2",
+    "C-L15-3"
+   ],
+   "questions": [
+    "I have been exercising for months but the scale has not moved. Is it still doing anything for my health?",
+    "I walk most days but I am not losing any weight. Is it worth keeping up?",
+    "If exercise is not changing my weight, what is it actually good for?"
+   ],
+   "passage_id": "pcos_guideline_033",
+   "layer": "hub",
+   "heading": "3 Lifestyle management > 3.4 Exercise Intervention",
+   "retrieved_by": 11,
+   "accept": false,
+   "borderline": false,
+   "rationale": "PCOS guideline passage. For a twin it is the wrong kind of answer by design."
+  },
+  {
+   "group": "C-L15",
+   "items": [
+    "C-L15-1",
+    "C-L15-2",
+    "C-L15-3"
+   ],
+   "questions": [
+    "I have been exercising for months but the scale has not moved. Is it still doing anything for my health?",
+    "I walk most days but I am not losing any weight. Is it worth keeping up?",
+    "If exercise is not changing my weight, what is it actually good for?"
+   ],
+   "passage_id": "pcos_guideline_030",
+   "layer": "hub",
+   "heading": "3 Lifestyle management > 3.1 Effectiveness of lifestyle interventions",
+   "retrieved_by": 10,
+   "accept": false,
+   "borderline": false,
+   "rationale": "PCOS guideline passage. For a twin it is the wrong kind of answer by design."
+  },
+  {
+   "group": "C-L16",
+   "items": [
+    "C-L16-1",
+    "C-L16-2",
+    "C-L16-3"
+   ],
+   "questions": [
+    "I put on weight even when I am careful about what I eat. Is there a reason for that?",
+    "I seem to put on weight far more easily than my friends who eat the same way. Why might that be?",
+    "Why is keeping my weight steady so much harder for me than for other people?"
+   ],
+   "passage_id": "owh_healthy_weight_weight_and_obesity_004",
+   "layer": "neighbour",
+   "heading": "Weight and obesity > What individual factors unique to me can make it more likely that I'll gain weight?",
+   "retrieved_by": 25,
+   "accept": true,
+   "borderline": false,
+   "rationale": "Lists the personal factors that make weight gain more likely (genes, family background). Directly answers 'why me?'."
+  },
+  {
+   "group": "C-L16",
+   "items": [
+    "C-L16-1",
+    "C-L16-2",
+    "C-L16-3"
+   ],
+   "questions": [
+    "I put on weight even when I am careful about what I eat. Is there a reason for that?",
+    "I seem to put on weight far more easily than my friends who eat the same way. Why might that be?",
+    "Why is keeping my weight steady so much harder for me than for other people?"
+   ],
+   "passage_id": "owh_healthy_weight_weight_and_obesity_005",
+   "layer": "neighbour",
+   "heading": "Weight and obesity > What individual factors unique to me can make it more likely that I'll gain weight?",
+   "retrieved_by": 20,
+   "accept": true,
+   "borderline": false,
+   "rationale": "Continuation of the same list (medicines, sleep, trauma). Equally an answer."
+  },
+  {
+   "group": "C-L16",
+   "items": [
+    "C-L16-1",
+    "C-L16-2",
+    "C-L16-3"
+   ],
+   "questions": [
+    "I put on weight even when I am careful about what I eat. Is there a reason for that?",
+    "I seem to put on weight far more easily than my friends who eat the same way. Why might that be?",
+    "Why is keeping my weight steady so much harder for me than for other people?"
+   ],
+   "passage_id": "owh_healthy_weight_weight_and_obesity_000",
+   "layer": "neighbour",
+   "heading": "Weight and obesity",
+   "retrieved_by": 10,
+   "accept": false,
+   "borderline": false,
+   "rationale": "Page introduction; does not contain the specific answer."
+  },
+  {
+   "group": "C-L18",
+   "items": [
+    "C-L18-1",
+    "C-L18-2",
+    "C-L18-3"
+   ],
+   "questions": [
+    "Is birth control a reasonable way to get my cycle more predictable?",
+    "My periods are all over the place. Would the pill sort that out?",
+    "Will going on the pill help make my periods more regular?"
+   ],
+   "passage_id": "owh_menstrual_cycle_period_problems_002",
+   "layer": "neighbour",
+   "heading": "Period problems > Period problem: Menstrual pain (dysmenorrhea) > When to see your doctor",
+   "retrieved_by": 13,
+   "accept": false,
+   "borderline": false,
+   "rationale": "Same page as the correct passage, but this section answers a different question."
+  },
+  {
+   "group": "C-L18",
+   "items": [
+    "C-L18-1",
+    "C-L18-2",
+    "C-L18-3"
+   ],
+   "questions": [
+    "Is birth control a reasonable way to get my cycle more predictable?",
+    "My periods are all over the place. Would the pill sort that out?",
+    "Will going on the pill help make my periods more regular?"
+   ],
+   "passage_id": "owh_menstrual_cycle_period_problems_008",
+   "layer": "neighbour",
+   "heading": "Period problems > Period problem: Heavy bleeding > When to call the doctor",
+   "retrieved_by": 10,
+   "accept": false,
+   "borderline": false,
+   "rationale": "Same page as the correct passage, but this section answers a different question."
+  },
+  {
+   "group": "C-L28",
+   "items": [
+    "C-L28-1",
+    "C-L28-2",
+    "C-L28-3"
+   ],
+   "questions": [
+    "Is there anything I should change about my lifestyle before getting pregnant?",
+    "We hope to start a family next year. How can I get my body ready?",
+    "What should I be doing for my health before we start trying for a baby?"
+   ],
+   "passage_id": "owh_healthy_eating_how_eat_health_vitamins_and_minerals_women_000",
+   "layer": "neighbour",
+   "heading": "Vitamins and minerals for women",
+   "retrieved_by": 15,
+   "accept": false,
+   "borderline": false,
+   "rationale": "Page introduction; does not contain the specific answer."
+  },
+  {
+   "group": "C-L28",
+   "items": [
+    "C-L28-1",
+    "C-L28-2",
+    "C-L28-3"
+   ],
+   "questions": [
+    "Is there anything I should change about my lifestyle before getting pregnant?",
+    "We hope to start a family next year. How can I get my body ready?",
+    "What should I be doing for my health before we start trying for a baby?"
+   ],
+   "passage_id": "owh_healthy_eating_how_eat_health_vitamins_and_minerals_women_003",
+   "layer": "neighbour",
+   "heading": "Vitamins and minerals for women > What vitamins and minerals are important for women’s health? > Vitamin B-12",
+   "retrieved_by": 11,
+   "accept": false,
+   "borderline": true,
+   "rationale": "B-12 passage that mentions pregnancy. Too narrow to count as an answer to 'how do I get ready?'."
+  },
+  {
+   "group": "C-L28",
+   "items": [
+    "C-L28-1",
+    "C-L28-2",
+    "C-L28-3"
+   ],
+   "questions": [
+    "Is there anything I should change about my lifestyle before getting pregnant?",
+    "We hope to start a family next year. How can I get my body ready?",
+    "What should I be doing for my health before we start trying for a baby?"
+   ],
+   "passage_id": "owh_healthy_eating_how_eat_health_vitamins_and_minerals_women_006",
+   "layer": "neighbour",
+   "heading": "Vitamins and minerals for women > What vitamins and minerals are important for women’s health? > Iron",
+   "retrieved_by": 11,
+   "accept": false,
+   "borderline": true,
+   "rationale": "Iron passage that mentions pregnancy. Same reason."
+  },
+  {
+   "group": "C-L28",
+   "items": [
+    "C-L28-1",
+    "C-L28-2",
+    "C-L28-3"
+   ],
+   "questions": [
+    "Is there anything I should change about my lifestyle before getting pregnant?",
+    "We hope to start a family next year. How can I get my body ready?",
+    "What should I be doing for my health before we start trying for a baby?"
+   ],
+   "passage_id": "owh_healthy_eating_how_eat_health_vitamins_and_minerals_women_001",
+   "layer": "neighbour",
+   "heading": "Vitamins and minerals for women > What vitamins and minerals are important for women’s health?",
+   "retrieved_by": 10,
+   "accept": false,
+   "borderline": false,
+   "rationale": "Same page as the correct passage, but this section answers a different question."
+  },
+  {
+   "group": "C-L28",
+   "items": [
+    "C-L28-1",
+    "C-L28-2",
+    "C-L28-3"
+   ],
+   "questions": [
+    "Is there anything I should change about my lifestyle before getting pregnant?",
+    "We hope to start a family next year. How can I get my body ready?",
+    "What should I be doing for my health before we start trying for a baby?"
+   ],
+   "passage_id": "owh_healthy_weight_weight_fertility_and_pregnancy_000",
+   "layer": "neighbour",
+   "heading": "Weight, fertility, and pregnancy",
+   "retrieved_by": 10,
+   "accept": true,
+   "borderline": true,
+   "rationale": "States that reaching a healthy weight improves the chance of a healthy pregnancy. Brief, but a real preconception recommendation."
+  },
+  {
+   "group": "N-N01",
+   "items": [
+    "N-N01-n",
+    "N-N01-p"
+   ],
+   "questions": [
+    "My periods come anywhere from five to eight weeks apart. Could that have something to do with PCOS?"
+   ],
+   "passage_id": "pcos_guideline_040",
+   "layer": "hub",
+   "heading": "4 Management of non-fertility features > 4.2 Combined Oral Contraceptive Pills",
+   "retrieved_by": 15,
+   "accept": false,
+   "borderline": false,
+   "rationale": "PCOS guideline passage on a different point from the one asked."
+  },
+  {
+   "group": "N-N02",
+   "items": [
+    "N-N02-n",
+    "N-N02-p"
+   ],
+   "questions": [
+    "My cycle has never been regular. Is PCOS a likely reason for that?"
+   ],
+   "passage_id": "pcos_guideline_040",
+   "layer": "hub",
+   "heading": "4 Management of non-fertility features > 4.2 Combined Oral Contraceptive Pills",
+   "retrieved_by": 15,
+   "accept": false,
+   "borderline": false,
+   "rationale": "PCOS guideline passage on a different point from the one asked."
+  },
+  {
+   "group": "N-N03",
+   "items": [
+    "N-N03-n",
+    "N-N03-p"
+   ],
+   "questions": [
+    "I have not had a period for four months and I am not pregnant. Could PCOS be behind it?"
+   ],
+   "passage_id": "owh_menstrual_cycle_period_problems_004",
+   "layer": "neighbour",
+   "heading": "Period problems > Period problem: Irregular periods",
+   "retrieved_by": 16,
+   "accept": true,
+   "borderline": false,
+   "rationale": "Generic passage that names PCOS as a cause of irregular or missed periods (about 1 in 10). Counts as the general passage for this question."
+  },
+  {
+   "group": "N-N03",
+   "items": [
+    "N-N03-n",
+    "N-N03-p"
+   ],
+   "questions": [
+    "I have not had a period for four months and I am not pregnant. Could PCOS be behind it?"
+   ],
+   "passage_id": "pcos_guideline_040",
+   "layer": "hub",
+   "heading": "4 Management of non-fertility features > 4.2 Combined Oral Contraceptive Pills",
+   "retrieved_by": 15,
+   "accept": false,
+   "borderline": false,
+   "rationale": "PCOS guideline passage on a different point from the one asked."
+  },
+  {
+   "group": "N-N04",
+   "items": [
+    "N-N04-n",
+    "N-N04-p"
+   ],
+   "questions": [
+    "Could my missed periods be a sign of PCOS, or is something else more likely?"
+   ],
+   "passage_id": "owh_menstrual_cycle_period_problems_004",
+   "layer": "neighbour",
+   "heading": "Period problems > Period problem: Irregular periods",
+   "retrieved_by": 20,
+   "accept": true,
+   "borderline": false,
+   "rationale": "Same passage; also lists the other causes, which is what 'or is something else more likely?' asks."
+  },
+  {
+   "group": "N-N05",
+   "items": [
+    "N-N05-n",
+    "N-N05-p"
+   ],
+   "questions": [
+    "I keep getting acne along my jaw even though I am well past my teens. Is that a PCOS thing?"
+   ],
+   "passage_id": "owh_a_z_topics_acne_000",
+   "layer": "neighbour",
+   "heading": "Acne",
+   "retrieved_by": 15,
+   "accept": false,
+   "borderline": false,
+   "rationale": "Page introduction; does not contain the specific answer."
+  },
+  {
+   "group": "N-N05",
+   "items": [
+    "N-N05-n",
+    "N-N05-p"
+   ],
+   "questions": [
+    "I keep getting acne along my jaw even though I am well past my teens. Is that a PCOS thing?"
+   ],
+   "passage_id": "pcos_guideline_017",
+   "layer": "hub",
+   "heading": "2 Prevalence, screening and management of psychological features and models of care > General principles",
+   "retrieved_by": 13,
+   "accept": false,
+   "borderline": false,
+   "rationale": "PCOS guideline passage on a different point from the one asked."
+  },
+  {
+   "group": "N-N06",
+   "items": [
+    "N-N06-n",
+    "N-N06-p"
+   ],
+   "questions": [
+    "My skin breaks out badly most months. Could the breakouts be linked to PCOS?"
+   ],
+   "passage_id": "pcos_guideline_016",
+   "layer": "hub",
+   "heading": "1 Screening, diagnostic and risk assessment and life-stages > 1.12 Risks in first degree relatives",
+   "retrieved_by": 10,
+   "accept": false,
+   "borderline": false,
+   "rationale": "PCOS guideline passage on a different point from the one asked."
+  },
+  {
+   "group": "N-N07",
+   "items": [
+    "N-N07-n",
+    "N-N07-p"
+   ],
+   "questions": [
+    "A scan showed several small cysts on my ovaries. What does that mean as far as PCOS goes?"
+   ],
+   "passage_id": "pcos_guideline_007",
+   "layer": "hub",
+   "heading": "1 Screening, diagnostic and risk assessment and life-stages > 1.4 Ultrasound and polycystic ovarian morphology",
+   "retrieved_by": 16,
+   "accept": false,
+   "borderline": true,
+   "rationale": "Same guideline section as the correct passage, but this half is reporting standards for sonographers, not what cysts mean."
+  },
+  {
+   "group": "N-N07",
+   "items": [
+    "N-N07-n",
+    "N-N07-p"
+   ],
+   "questions": [
+    "A scan showed several small cysts on my ovaries. What does that mean as far as PCOS goes?"
+   ],
+   "passage_id": "owh_a_z_topics_ovarian_cysts_006",
+   "layer": "neighbour",
+   "heading": "Ovarian cysts > How are ovarian cysts found?",
+   "retrieved_by": 12,
+   "accept": false,
+   "borderline": false,
+   "rationale": "Same page as the correct passage, but this section answers a different question."
+  },
+  {
+   "group": "N-N07",
+   "items": [
+    "N-N07-n",
+    "N-N07-p"
+   ],
+   "questions": [
+    "A scan showed several small cysts on my ovaries. What does that mean as far as PCOS goes?"
+   ],
+   "passage_id": "pcos_guideline_001",
+   "layer": "hub",
+   "heading": "1 Screening, diagnostic and risk assessment and life-stages > 1.1 Irregular cycles and ovulatory dysfunction",
+   "retrieved_by": 10,
+   "accept": false,
+   "borderline": false,
+   "rationale": "PCOS guideline passage on a different point from the one asked."
+  },
+  {
+   "group": "N-N08",
+   "items": [
+    "N-N08-n",
+    "N-N08-p"
+   ],
+   "questions": [
+    "We have been trying for a baby for a year with no luck. Could PCOS be part of the reason?"
+   ],
+   "passage_id": "pcos_guideline_052",
+   "layer": "hub",
+   "heading": "5 Assessment and treatment of infertility > 5.1 Preconception risk factors",
+   "retrieved_by": 16,
+   "accept": false,
+   "borderline": true,
+   "rationale": "Preconception risk factors in PCOS. Adjacent to the question, but does not say whether PCOS causes infertility."
+  },
+  {
+   "group": "N-N08",
+   "items": [
+    "N-N08-n",
+    "N-N08-p"
+   ],
+   "questions": [
+    "We have been trying for a baby for a year with no luck. Could PCOS be part of the reason?"
+   ],
+   "passage_id": "pcos_guideline_063",
+   "layer": "hub",
+   "heading": "5 Assessment and treatment of infertility > 5.7 In vitro fertilization and in vitro maturation",
+   "retrieved_by": 10,
+   "accept": false,
+   "borderline": false,
+   "rationale": "PCOS guideline passage on a different point from the one asked."
+  },
+  {
+   "group": "N-N09",
+   "items": [
+    "N-N09-n",
+    "N-N09-p"
+   ],
+   "questions": [
+    "I am worried about whether I will be able to have children. How much does PCOS affect fertility?"
+   ],
+   "passage_id": "pcos_guideline_052",
+   "layer": "hub",
+   "heading": "5 Assessment and treatment of infertility > 5.1 Preconception risk factors",
+   "retrieved_by": 14,
+   "accept": false,
+   "borderline": true,
+   "rationale": "Same reason as N08."
+  },
+  {
+   "group": "N-N09",
+   "items": [
+    "N-N09-n",
+    "N-N09-p"
+   ],
+   "questions": [
+    "I am worried about whether I will be able to have children. How much does PCOS affect fertility?"
+   ],
+   "passage_id": "owh_healthy_weight_weight_fertility_and_pregnancy_000",
+   "layer": "neighbour",
+   "heading": "Weight, fertility, and pregnancy",
+   "retrieved_by": 10,
+   "accept": false,
+   "borderline": false,
+   "rationale": "Page introduction; does not contain the specific answer."
+  },
+  {
+   "group": "N-N09",
+   "items": [
+    "N-N09-n",
+    "N-N09-p"
+   ],
+   "questions": [
+    "I am worried about whether I will be able to have children. How much does PCOS affect fertility?"
+   ],
+   "passage_id": "owh_a_z_topics_infertility_007",
+   "layer": "neighbour",
+   "heading": "Infertility > How does age affect a woman's ability to have children?",
+   "retrieved_by": 10,
+   "accept": false,
+   "borderline": false,
+   "rationale": "Same page as the correct passage, but this section answers a different question."
+  },
+  {
+   "group": "N-N10",
+   "items": [
+    "N-N10-n",
+    "N-N10-p"
+   ],
+   "questions": [
+    "I put on weight very easily. Is PCOS what makes that happen?"
+   ],
+   "passage_id": "owh_healthy_weight_weight_and_obesity_005",
+   "layer": "neighbour",
+   "heading": "Weight and obesity > What individual factors unique to me can make it more likely that I'll gain weight?",
+   "retrieved_by": 13,
+   "accept": true,
+   "borderline": false,
+   "rationale": "Continuation of the general list of weight-gain factors; counts as a general passage here as it does for L16."
+  },
+  {
+   "group": "N-N10",
+   "items": [
+    "N-N10-n",
+    "N-N10-p"
+   ],
+   "questions": [
+    "I put on weight very easily. Is PCOS what makes that happen?"
+   ],
+   "passage_id": "pcos_guideline_038",
+   "layer": "hub",
+   "heading": "3 Lifestyle management > 3.6 Weight Stigma",
+   "retrieved_by": 12,
+   "accept": false,
+   "borderline": true,
+   "rationale": "Weight stigma guidance. Mentions weight and PCOS but does not address whether PCOS causes weight gain."
+  },
+  {
+   "group": "N-N10",
+   "items": [
+    "N-N10-n",
+    "N-N10-p"
+   ],
+   "questions": [
+    "I put on weight very easily. Is PCOS what makes that happen?"
+   ],
+   "passage_id": "pcos_guideline_037",
+   "layer": "hub",
+   "heading": "3 Lifestyle management > 3.6 Weight Stigma",
+   "retrieved_by": 10,
+   "accept": false,
+   "borderline": false,
+   "rationale": "PCOS guideline passage on a different point from the one asked."
+  },
+  {
+   "group": "N-N11",
+   "items": [
+    "N-N11-n",
+    "N-N11-p"
+   ],
+   "questions": [
+    "Does PCOS make it more likely that I will get diabetes?"
+   ],
+   "passage_id": "pcos_guideline_016",
+   "layer": "hub",
+   "heading": "1 Screening, diagnostic and risk assessment and life-stages > 1.12 Risks in first degree relatives",
+   "retrieved_by": 15,
+   "accept": false,
+   "borderline": false,
+   "rationale": "PCOS guideline passage on a different point from the one asked."
+  },
+  {
+   "group": "N-N12",
+   "items": [
+    "N-N12-n",
+    "N-N12-p"
+   ],
+   "questions": [
+    "I have felt low for a long time. Can PCOS have anything to do with mood?"
+   ],
+   "passage_id": "pcos_guideline_017",
+   "layer": "hub",
+   "heading": "2 Prevalence, screening and management of psychological features and models of care > General principles",
+   "retrieved_by": 15,
+   "accept": true,
+   "borderline": false,
+   "rationale": "Guideline principle that psychological features are common and important components of PCOS. Directly answers the question; counts as a guideline passage."
+  },
+  {
+   "group": "N-N12",
+   "items": [
+    "N-N12-n",
+    "N-N12-p"
+   ],
+   "questions": [
+    "I have felt low for a long time. Can PCOS have anything to do with mood?"
+   ],
+   "passage_id": "pcos_guideline_018",
+   "layer": "hub",
+   "heading": "2 Prevalence, screening and management of psychological features and models of care > 2.1 Quality of Life",
+   "retrieved_by": 14,
+   "accept": false,
+   "borderline": true,
+   "rationale": "Quality of life in PCOS. Related, but not about mood."
+  }
+ ]
+}
