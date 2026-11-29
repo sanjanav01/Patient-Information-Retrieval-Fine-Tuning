@@ -1,14 +1,4 @@
-"""Draw the paper figures from the evaluation summary CSVs.
-
-Reads   results/<name>.csv files written by src.evaluate (condition, type, metrics, n)
-Writes  figures/fig1_baseline_recall.{png,pdf}
-        figures/fig2_baseline_preference.{png,pdf}
-        figures/fig3_keyword_vs_embedding.{png,pdf}
-
-Usage:
-    python -m src.make_figures
-    python -m src.make_figures --dense results/baseline_dense.csv --bm25 results/pilot_bm25.csv
-"""
+"""Draw baseline figures 1-3 from evaluation summaries"""
 import argparse
 from pathlib import Path
 
@@ -17,8 +7,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import pandas as pd
 
-# Categorical colours, fixed by item type (never by position). Hatching repeats the
-# identity so the figures survive greyscale printing.
+# colour fixed by item type, hatching for greyscale
 TYPES = {
     "B": ("Linked topic, linking fact present", "#2a78d6", ""),
     "C": ("Linked topic, twin record (no PCOS)", "#eb6834", "///"),
@@ -36,7 +25,7 @@ N_PREFERENCE = 45   # items of each type that have both a guideline and a generi
 
 
 def wilson(p, n, z=1.96):
-    """95% Wilson score interval for a proportion, as (lower error, upper error)."""
+    """95% Wilson interval as lower and upper error"""
     if n == 0:
         return 0.0, 0.0
     centre = (p + z * z / (2 * n)) / (1 + z * z / n)
@@ -94,17 +83,20 @@ def save(fig, out_dir, name):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--dense", default="results/baseline_dense.csv")
+    ap.add_argument("--dense", default="results/base_completed.csv")
+    ap.add_argument("--dense-original", default="results/baseline_dense.csv")
     ap.add_argument("--bm25", default="results/pilot_bm25.csv")
     ap.add_argument("--dense-name", default="Qwen3-Embedding-0.6B (no fine-tuning)")
     ap.add_argument("--out", default="figures")
     args = ap.parse_args()
     out_dir = Path(args.out)
     out_dir.mkdir(parents=True, exist_ok=True)
+    # figs 1-2 use completed labels, fig 3 the original labels to match the BM25 run
     dense, bm25 = pd.read_csv(args.dense), pd.read_csv(args.bm25)
+    dense_original = pd.read_csv(args.dense_original)
     conds = list(CONDITIONS)
 
-    # Figure 1: recall@5 by record format and item type
+    # fig 1: recall@5 by record format and item type
     fig, ax = plt.subplots(figsize=(7.2, 3.6))
     grouped_bars(ax, dense, "recall@5", ["B", "C", "A"], conds)
     style(ax, "Correct passage in top 5 (%)")
@@ -114,7 +106,7 @@ def main():
     fig.subplots_adjust(bottom=0.22)
     save(fig, out_dir, "fig1_baseline_recall")
 
-    # Figure 2: does the model prefer the right kind of passage?
+    # fig 2: preference for the right kind of passage
     fig, ax = plt.subplots(figsize=(7.2, 3.6))
     grouped_bars(ax, dense, "prefers_correct", ["B", "C"], conds, n_override=N_PREFERENCE)
     ax.axhline(50, color=MUTED, linewidth=0.8, linestyle=(0, (4, 3)), zorder=1)
@@ -128,9 +120,9 @@ def main():
     fig.subplots_adjust(bottom=0.22)
     save(fig, out_dir, "fig2_baseline_preference")
 
-    # Figure 3: keyword search vs embedding model, question only vs raw record
+    # fig 3: keyword search vs embedding model
     fig, axes = plt.subplots(1, 2, figsize=(7.2, 3.4), sharey=True)
-    for ax, (df, name) in zip(axes, ((bm25, "Keyword search (BM25)"), (dense, "Embedding model (Qwen3 0.6B)"))):
+    for ax, (df, name) in zip(axes, ((bm25, "Keyword search (BM25)"), (dense_original, "Embedding model (Qwen3 0.6B)"))):
         grouped_bars(ax, df, "recall@5", ["B", "C", "A"], ["q", "raw"])
         style(ax, "Correct passage in top 5 (%)" if ax is axes[0] else "")
         ax.set_title(name, fontsize=9.5, color=INK, loc="left", pad=8)

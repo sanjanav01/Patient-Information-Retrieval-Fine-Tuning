@@ -1,23 +1,4 @@
-"""Generate synthetic patient records from the link inventory.
-
-Every record is assembled from slots, so the ground truth is known by construction:
-  - a hub fact (the PCOS diagnosis) or, in a twin record, a near-miss fact in its place
-  - the extra facts of one primary link (for example 'planning a pregnancy')
-  - filler facts from systems unrelated to any link topic
-
-A twin is identical to its base record except that the PCOS diagnosis is replaced by a
-near-miss fact. Base and twin form a minimal pair: only the linking fact differs.
-
-Reads   data/links.jsonl, data/fact_bank.json
-Writes  data/records.jsonl         test records
-        data/records_train.jsonl   training records (different patients, different fillers,
-                                   and never the extra facts of a held-out link)
-        data/record_plan.jsonl     what each record was built for (used to write questions)
-
-Usage:
-    python -m src.make_records                 # seed 13, 200 training base records
-    python -m src.make_records --seed 7 --n-train 300
-"""
+"""Generate synthetic patient records and near-miss twins from the link inventory"""
 import argparse
 import json
 import random
@@ -26,7 +7,7 @@ from pathlib import Path
 
 from .records import load_jsonl, validate_record
 
-REF_DATE = date(2026, 11, 1)   # "today" for every record; no fact is dated after it
+REF_DATE = date(2026, 11, 1)   # reference date, no fact is dated after it
 
 
 def days_ago(rng, lo, hi):
@@ -43,7 +24,7 @@ def stage_and_age(link, rng):
 
 
 def pick_fillers(pool, rng, lo=6, hi=9):
-    """Random fillers covering at least four body systems."""
+    """random fillers covering at least four body systems"""
     for _ in range(50):
         chosen = rng.sample(pool, rng.randint(lo, hi))
         if len({f["system"] for f in chosen}) >= 4:
@@ -52,7 +33,7 @@ def pick_fillers(pool, rng, lo=6, hi=9):
 
 
 def summarise(record):
-    """Extractive summary: diagnoses and medicines first, then the most recent other facts."""
+    """extractive summary: diagnoses and medicines first, then recent facts"""
     facts = record["facts"]
     key = [f for f in facts if f["type"] in ("diagnosis", "medication") or f.get("role") != "filler"]
     rest = sorted((f for f in facts if f not in key), key=lambda f: f["date"], reverse=True)[:3]
@@ -61,7 +42,7 @@ def summarise(record):
 
 
 def build_pair(pid, link, fillers_pool, near_misses, rng):
-    """Return (base record, twin record or None, plan rows)."""
+    """return base record, twin record or None, plan rows"""
     stage, age = stage_and_age(link, rng)
     slots = []  # (role, fact dict without id)
     hub = next((f for f in link["record_facts"] if f["text"].startswith("Diagnosed with polycystic")), None)
@@ -102,7 +83,7 @@ def build_pair(pid, link, fillers_pool, near_misses, rng):
 
 
 def strip_roles(record):
-    """Roles are bookkeeping for the plan; the retriever must never see them."""
+    """drop role tags so the retriever never sees them"""
     out = dict(record)
     out["facts"] = [{k: v for k, v in f.items() if k != "role"} for f in record["facts"]]
     return out

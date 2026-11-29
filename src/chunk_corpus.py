@@ -1,25 +1,11 @@
-"""Turn raw source pages into passages.
-
-Each file in the raw folder is a .md or .txt file that starts with two metadata lines:
-
-    source: Office on Women's Health - Polycystic ovary syndrome
-    url: https://...
-    layer: hub | neighbour        (optional)
-
-followed by the page text. Lines starting with '#' are treated as headings. Text under a
-heading is split into passages of at most --max-words words, on paragraph boundaries.
-
-Usage:
-    python -m src.chunk_corpus --raw data/raw --out data/corpus.jsonl
-"""
+"""Split raw source pages into passages"""
 import argparse
 import json
 import re
 from pathlib import Path
 
 
-# Pages left out of the corpus. The Office on Women's Health PCOS page restates links that the
-# guideline (the hub) already covers, which would give some questions two correct passages.
+# OWH PCOS page excluded, it restates links the guideline covers
 EXCLUDE_STEMS = {"owh_a_z_topics_polycystic_ovary_syndrome"}
 
 
@@ -39,7 +25,7 @@ def read_page(path: Path):
 
 
 def split_sections(lines):
-    """Yield (heading_path, paragraphs) for each heading in the page."""
+    """yield heading path and paragraphs for each heading"""
     path, paras, buf = [], [], []
 
     def flush_para():
@@ -66,7 +52,7 @@ def split_sections(lines):
 
 
 def pack(paragraphs, max_words, min_words):
-    """Group paragraphs into chunks of at most max_words; merge a short tail."""
+    """group paragraphs into chunks of at most max_words"""
     chunks, cur, n = [], [], 0
     for p in paragraphs:
         w = len(p.split())
@@ -85,7 +71,7 @@ def pack(paragraphs, max_words, min_words):
 
 
 def merge_short(page_rows, min_words, max_words):
-    """Fold passages under min_words into the previous passage of the same page."""
+    """fold short passages into the previous passage of the same page"""
     merged = []
     for r in page_rows:
         n = len(r["text"].split())
@@ -116,14 +102,14 @@ def main():
     rows = []
     pages = [(f, *read_page(f)) for f in files]
     real = [p for p in pages if not p[1].upper().startswith("PLACEHOLDER") and any(l.strip() for l in p[4])]
-    pages = real or pages  # placeholders are used only when nothing real is present
+    pages = real or pages  # placeholders only when no real pages exist
     for f, source, url, layer, lines in pages:
         k = 0
         first_row = len(rows)
         for heading, paras in split_sections(lines):
             for text in pack(paras, args.max_words, args.min_words):
                 rows.append({
-                    # ids come from the file name, so adding a source never renumbers others
+                    # ids from file name so new sources never renumber others
                     "passage_id": f"{f.stem}_{k:03d}",
                     "layer": layer,
                     "source": source,

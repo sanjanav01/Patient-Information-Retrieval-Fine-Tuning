@@ -1,16 +1,4 @@
-"""Draw the fine-tuning figures from the rescored results (completed labels).
-
-Reads   results/rescored.csv and results/rescored_by_cell.csv (written by src.rescore)
-Writes  figures/fig4_finetune_recall.{png,pdf}        base vs fine-tuned, by item type
-        figures/fig5_seen_vs_heldout.{png,pdf}        training links vs held-out links
-        figures/fig6_named_questions.{png,pdf}        control questions that name PCOS
-
-Each fine-tuned bar is the mean of three training seeds (13, 21, 34); its whisker spans the
-lowest and highest seed. The base model has no seed, so its bar has no whisker.
-
-Usage:
-    python -m src.make_figures_ft
-"""
+"""Draw fine-tuning figures 4-6 from rescored results"""
 from pathlib import Path
 
 import matplotlib
@@ -22,7 +10,7 @@ from matplotlib.patches import Patch
 
 from .make_figures import INK, MUTED, SURFACE, save, style
 
-# Colour follows the item type, as in figures 1-3. Named questions take a fourth hue.
+# colour follows item type, named questions take a fourth hue
 HUE = {"B": "#2a78d6", "C": "#eb6834", "A": "#1baf7a", "N": "#6250d6"}
 FORMATS = {"raw": "Raw record", "summary": "Summary"}
 SEED_RUNS = lambda fmt: [f"ft_{fmt}", f"ft_{fmt}_seed21", f"ft_{fmt}_seed34"]
@@ -34,7 +22,7 @@ def tint(colour, keep=0.32):
 
 
 def pair(ax, x, base, seeds, colour, width=0.36):
-    """One before/after pair: pale bar = base model, solid bar = fine-tuned mean."""
+    """before/after pair: pale bar base model, solid bar fine-tuned mean"""
     mean = sum(seeds) / len(seeds)
     ax.bar(x - width / 2, base * 100, width * 0.92, color=tint(colour), edgecolor=colour,
            linewidth=0.9, zorder=2)
@@ -75,7 +63,7 @@ def main():
                     & (by_cell.link_split == split)]
         return float(r[metric].iloc[0])
 
-    # ---- Figure 4: base vs fine-tuned by item type ----
+    # fig 4: base vs fine-tuned by item type
     groups = [("B", "Linked topic,\nfact present\n(n = 87)"), ("C", "Linked topic,\ntwin record\n(n = 45)"),
               ("A", "Unlinked\ntopic\n(n = 48)")]
     fig, axes = plt.subplots(1, 2, figsize=(7.2, 3.3), sharey=True)
@@ -94,7 +82,7 @@ def main():
     save(fig, out, "fig4_finetune_recall")
     plt.close(fig)
 
-    # ---- Figure 5: training links vs held-out links ----
+    # fig 5: training links vs held-out links
     cells = [("linked_fact_present", "train", "B", "Linked\nseen links\n(n = 63)"),
              ("linked_fact_present", "heldout", "B", "Linked\nheld-out\n(n = 24)"),
              ("linked_fact_absent", "train", "C", "Twin\nseen links\n(n = 33)"),
@@ -121,7 +109,7 @@ def main():
     save(fig, out, "fig5_seen_vs_heldout")
     plt.close(fig)
 
-    # ---- Figure 6: questions that name PCOS ----
+    # fig 6: questions that name PCOS
     measures = [("recall@5", "Guideline passage\nin top 5"), ("generic@5", "General passage\nin top 5"),
                 ("both@5", "Both\nin top 5")]
     fig, axes = plt.subplots(1, 2, figsize=(7.2, 3.3), sharey=True)

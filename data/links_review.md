@@ -1,6 +1,6 @@
 # Link inventory - review sheet
 
-For each row check: (1) the guideline text really supports the link, (2) the example question does not name the answer, (3) the generic passage is a sensible fallback and does not itself state the link. Then set `reviewed` to true in links.jsonl or tell Claude what to change.
+For each row check: (1) the guideline text really supports the link, (2) the example question does not name the answer, (3) the generic passage is a sensible fallback and does not itself state the link. Then set `reviewed` to true in links.jsonl.
 
 ## L01 (heldout) - snoring, unrefreshing sleep, daytime sleepiness
 

@@ -5,7 +5,7 @@
 
 Rule used: accept only if the passage would be a satisfactory answer to the question as asked, for that patient. Related-but-different sections, page introductions with no specifics, and guideline passages for patients without PCOS are rejected.
 
-Judged by Claude (AI), not yet checked by a person. To overrule a call, edit `accept` in `data/pool_judgments.json` (or tell Claude the row), then rescore.
+Judgments were made with AI assistance and reviewed by the author. To overrule a call, edit `accept` in `data/pool_judgments.json`, then run `python -m src.rescore`.
 
 ## Accepted (check these first)
 

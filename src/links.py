@@ -1,17 +1,4 @@
-"""Build and check the link inventory (the answer key for cross-system questions).
-
-Reads   data/links_source.json  hand-written links (record facts, topic, guideline recs)
-        data/corpus.jsonl       the chunked corpus
-Writes  data/links.jsonl        one row per link, with the gold passage located and
-                                competing generic passages suggested
-        data/links_review.md    a table for human review
-
-The model never sees this file. It is used to generate records and questions, and to
-supply gold labels for evaluation.
-
-Usage:
-    python -m src.links
-"""
+"""Build and check the link inventory, the answer key for cross-system questions"""
 import argparse
 import json
 import re
@@ -22,14 +9,14 @@ from .retrievers import BM25Retriever
 
 
 def find_gold(hub, rec):
-    """The hub passage that contains recommendation number `rec` (e.g. '1.10.1')."""
+    """hub passage containing recommendation number rec"""
     pat = re.compile(r"(?<![\d.])" + re.escape(rec) + r" \((EBR|CR|PP)\)")
     hits = [p for p in hub if pat.search(p["text"])]
     return hits[0] if len(hits) == 1 else None
 
 
 def rec_text(passage, rec):
-    """The text of one recommendation inside a passage, for the review table."""
+    """text of one recommendation for the review table"""
     m = re.search(r"(?<![\d.])" + re.escape(rec) + r" \((?:EBR|CR|PP)\) (.*?)(?= \d+\.\d+\.\d+(?:\.\d+)? \((?:EBR|CR|PP)\)|$)",
                   passage["text"])
     return m.group(1).strip() if m else ""
@@ -83,13 +70,13 @@ def main():
             "example_question": link["example_question"],
             "gold_passage_id": gold_ids[0] if gold_ids else None,
             "support_recs": link["support_recs"],
-            "generic_passage_ids": generic,     # what a retriever falls back on without the record
+            "generic_passage_ids": generic,     # fallback passage without the record
             "mentions_pcos": [g for g in generic if re.search(r"pcos|polycystic", by_id[g]["text"], re.I)],
             "reviewed": False,
         }
         rows.append(row)
 
-    # A held-out link must not share its gold passage with a training link.
+    # held-out link must not share its gold passage with a training link
     train_gold = {r["gold_passage_id"] for r in rows if r["split"] == "train"}
     for r in rows:
         if r["split"] == "heldout" and r["gold_passage_id"] in train_gold:
@@ -100,8 +87,7 @@ def main():
     md = ["# Link inventory - review sheet", "",
           "For each row check: (1) the guideline text really supports the link, (2) the example "
           "question does not name the answer, (3) the generic passage is a sensible fallback and "
-          "does not itself state the link. Then set `reviewed` to true in links.jsonl or tell Claude "
-          "what to change.", ""]
+          "does not itself state the link. Then set `reviewed` to true in links.jsonl.", ""]
     for r in rows:
         gold = by_id.get(r["gold_passage_id"])
         md += [f"## {r['link_id']} ({r['split']}) - {r['topic']}", "",

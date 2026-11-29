@@ -1,21 +1,4 @@
-"""Fine-tune the embedding model for one record format (query condition).
-
-One model is trained per condition, so that each fine-tuned model is compared with the base
-model on the same input format it was trained on.
-
-Training example = (query, correct passage, hard negative):
-  query          question rendered with the patient record in the chosen format
-  correct        data/train.jsonl `positive_id`
-  hard negative  data/train.jsonl `negative_ids` (the passage that would be right for the twin
-                 patient); where an example has none, a random other passage
-Every other passage in the batch also acts as a negative (multiple negatives ranking loss,
-gradient-cached so a large batch fits on a small GPU).
-
-Hyperparameters are fixed in advance and were not tuned on the test set.
-
-Usage:
-    python -m src.train --condition raw --out models/ft_raw
-"""
+"""Fine-tune the embedding model for one record format"""
 import argparse
 import json
 import math
@@ -29,12 +12,11 @@ TRAINABLE = ["q", "raw", "summary", "selected"]
 
 
 def build_examples(train, records, corpus, condition, selector=None, seed=13):
-    """Return a list of {anchor, positive, negative} dicts."""
+    """list of anchor, positive, negative dicts"""
     rng = random.Random(seed)
     by_id = {p["passage_id"]: p for p in corpus}
     used = {r["positive_id"] for r in train} | {n for r in train for n in r["negative_ids"]}
-    # random negatives come only from passages the training set already uses, so nothing
-    # reserved for the test set can slip in here
+    # random negatives only from training passages, nothing reserved for test
     pool = sorted(used)
     out = []
     for r in train:
@@ -85,16 +67,14 @@ def main():
     corpus = load_jsonl(args.corpus)
 
     model = SentenceTransformer(args.base_model)
-    # Full-precision master weights. The checkpoint loads in bfloat16 by default, which (a) breaks
-    # mixed-precision training and (b) is too coarse for small learning-rate updates to register.
+    # float32 weights, bf16 default breaks AMP and hides small updates
     model.float()
     if torch.cuda.is_available():
         print(f"GPU {torch.cuda.get_device_name(0)}, "
               f"{torch.cuda.get_device_properties(0).total_memory / 1e9:.1f} GB; "
               f"weights {next(model.parameters()).dtype}; mini-batch {args.mini_batch_size}; "
               f"mixed precision {'off' if args.no_fp16 else 'fp16'}", flush=True)
-    # 'selected' needs a model to pick the facts. The untouched base model does it, before any
-    # weight changes, so fact selection is identical for the base and the fine-tuned retriever.
+    # base model selects facts so selection matches at evaluation
     selector = model if args.condition == "selected" else None
     examples = build_examples(train, records, corpus, args.condition, selector, args.seed)
     dataset = Dataset.from_list(examples)
@@ -124,7 +104,7 @@ def main():
     from transformers import TrainerCallback
 
     class StopOnBadLoss(TrainerCallback):
-        """Stop at the first logged loss that is not a number, instead of at the end."""
+        """stop at the first non-finite loss"""
         def on_log(self, args_, state, control, logs=None, **kw):
             loss_value = (logs or {}).get("loss")
             if loss_value is not None:

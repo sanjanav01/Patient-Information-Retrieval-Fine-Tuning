@@ -1,16 +1,7 @@
-"""Download the corpus sources and write them to data/raw/ in the chunker's format.
+"""Download corpus sources into data/raw
 
-Two layers:
-  hub        the PCOS guideline recommendations paper (Teede et al. 2023, CC BY-NC 4.0),
-             fetched as structured full text from Europe PMC (PMC10477934)
-  neighbour  Office on Women's Health pages (US federal public domain)
-
-Run where the network is open (Colab or your own terminal):
-    python -m src.fetch_corpus                 # everything
-    python -m src.fetch_corpus --only hub      # just the guideline
-    python -m src.fetch_corpus --only neighbour
-
-Writes one .md file per source to data/raw/ and a manifest to data/sources.json.
+hub: PCOS guideline recommendations (Europe PMC full text)
+neighbours: Office on Women's Health pages
 """
 import argparse
 import json
@@ -24,7 +15,7 @@ from bs4 import BeautifulSoup
 
 UA = {"User-Agent": "ml-mlp-final-project/0.1 (student research; contact via GitHub sanjanav01)"}
 
-# ---------------------------------------------------------------- hub: guideline paper
+# hub: guideline paper
 PMCID = "PMC10477934"
 HUB_XML = f"https://www.ebi.ac.uk/europepmc/webservices/rest/{PMCID}/fullTextXML"
 HUB_SOURCE = ("Teede et al. (2023). Recommendations from the 2023 International Evidence-based "
@@ -44,13 +35,7 @@ def clean(text):
 
 
 def parse_guideline_xml(xml_text):
-    """Return (markdown, n_recommendations) from the paper's JATS XML.
-
-    The recommendations table has: chapter rows ('1', title), section rows
-    ('1.8 Cardiovascular disease risk'), sub-heading rows ('Glycaemic testing'),
-    numbered rows [number, type, text, grade] and un-numbered practice points
-    [type, text] under 'General principles'.
-    """
+    """return markdown and recommendation count from the JATS XML"""
     soup = BeautifulSoup(xml_text, "xml")
     lines, n_recs, seen = [], 0, set()
     for table in soup.find_all("table"):
@@ -60,7 +45,7 @@ def parse_guideline_xml(xml_text):
             cells = [c for c in cells if c]
             if not cells:
                 continue
-            if not started:  # skip everything up to the NO. / TYPE / RECOMMENDATION header
+            if not started:  # skip to the table header
                 started = cells[0].upper().startswith("NO") and "RECOMMENDATION" in " ".join(cells).upper()
                 continue
             rec_idx = next((i for i, c in enumerate(cells[:2]) if REC_ID.match(c)), None)
@@ -93,7 +78,7 @@ def parse_guideline_xml(xml_text):
                 m = TOP_ID.match(joined)
                 lines += [f"# {m.group(1)} {m.group(2)}", ""]
             elif len(cells) == 1:
-                # 'General principles' opens a chapter; other single cells are sub-headings
+                # General principles opens a chapter, other single cells are sub-headings
                 level = "##" if joined.lower().startswith("general principles") else "###"
                 lines += [f"{level} {joined}", ""]
     return "\n".join(lines), n_recs
@@ -114,11 +99,11 @@ def fetch_hub(raw_dir):
             "source": HUB_SOURCE, "n_recommendations": n}
 
 
-# ---------------------------------------------------------- neighbours: womenshealth.gov
+# neighbours: womenshealth.gov
 OWH = "https://www.womenshealth.gov"
 OWH_INDEX = f"{OWH}/a-z-topics"
 
-# Pages confirmed to exist (found by search on 2026-11-17)
+# pages confirmed to exist
 SEED_URLS = [
     f"{OWH}/a-z-topics/polycystic-ovary-syndrome",
     f"{OWH}/a-z-topics/depression",
@@ -133,7 +118,7 @@ SEED_URLS = [
     f"{OWH}/heart-disease-and-stroke/heart-disease/heart-disease-risk-factors/health-conditions",
 ]
 
-# Extra topics picked up from the A-Z index by link text (case-insensitive substring match)
+# extra topics matched on A-Z index link text
 INDEX_KEYWORDS = [
     "anxiety", "diabetes", "sleep", "heart disease", "healthy weight", "overweight",
     "eating disorder", "anorexia", "bulimia", "binge", "body image", "menopause",
@@ -151,7 +136,7 @@ SKIP_HEADINGS = re.compile(
 
 
 def html_to_markdown(html):
-    """Extract headings, paragraphs and list items from the page's main content."""
+    """extract headings, paragraphs and list items from the main content"""
     soup = BeautifulSoup(html, "lxml")
     for tag in soup(["script", "style", "nav", "header", "footer", "aside", "form", "noscript"]):
         tag.decompose()
@@ -177,7 +162,7 @@ def html_to_markdown(html):
 
 
 def child_links(html, url):
-    """Links in a landing page's main content that sit underneath its own path."""
+    """links under a landing page's own path"""
     soup = BeautifulSoup(html, "lxml")
     main = soup.find("main") or soup.find(attrs={"role": "main"}) or soup.body or soup
     base = urlparse(url).path.rstrip("/") + "/"
@@ -196,7 +181,7 @@ def slug(url):
 
 
 def index_links():
-    """Topic links on the A-Z index whose text matches a keyword."""
+    """A-Z index links whose text matches a keyword"""
     r = requests.get(OWH_INDEX, headers=UA, timeout=60)
     r.raise_for_status()
     soup = BeautifulSoup(r.text, "lxml")

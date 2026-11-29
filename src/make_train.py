@@ -1,28 +1,4 @@
-"""Build the fine-tuning set: data/train.jsonl.
-
-Three kinds of example, mirroring the test grid but built only from training material:
-
-  B  linked question + record WITH the linking fact   positive = guideline passage
-                                                      hard negative = generic passage
-  C  same question + TWIN record (near-miss fact)     positive = generic passage
-                                                      hard negative = guideline passage
-  A  question on a topic no link covers + any record  positive = its own passage
-
-B and C together are the lesson: the same question has a different answer depending on what
-the record says. A is the counterweight: most questions do not depend on the record at all.
-
-Leakage rules (checked below, the script stops if one fails):
-  * only training links, training records and data/train_questions_source.json are used;
-  * no training question repeats a test question;
-  * no passage tied to a held-out link (its guideline passage or its generic passages) and no
-    correct passage of a test "unlinked" item is ever a positive or a hard negative.
-
-'A' questions are the question-style section headings of the neighbour pages ("How is bulimia
-treated?"), paired with the first passage under that heading.
-
-Usage:
-    python -m src.make_train
-"""
+"""Build the fine-tuning set, excluding held-out links and test passages"""
 import argparse
 import json
 import random
@@ -56,7 +32,7 @@ def main():
     train_q = json.loads(Path("data/train_questions_source.json").read_text(encoding="utf-8"))["linked"]
     generic_gold = test_src["generic_gold"]
 
-    # ---- passages that training must never touch ----
+    # passages training must never touch
     forbidden = set()
     for l in links.values():
         if l["split"] == "heldout":
@@ -80,7 +56,7 @@ def main():
 
     rows = []
 
-    # ---- B and C: linked questions on base and twin records ----
+    # B and C: linked questions on base and twin records
     for p in plan:
         lid = p["primary_link"]
         link = links[lid]
@@ -97,7 +73,7 @@ def main():
                          "question": q, "patient_id": p["patient_id"],
                          "positive_id": pos, "negative_ids": negs})
 
-    # ---- A: heading questions from neighbour pages no rule forbids ----
+    # A: heading questions from neighbour pages
     link_passages = set()
     for l in links.values():
         link_passages |= {l["gold_passage_id"], *l["generic_passage_ids"]}
@@ -121,7 +97,7 @@ def main():
                          "question": q, "patient_id": patient,
                          "positive_id": pid, "negative_ids": []})
 
-    # ---- checks ----
+    # leakage checks
     for r in rows:
         for pid in [r["positive_id"], *r["negative_ids"]]:
             if pid not in by_id:

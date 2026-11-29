@@ -1,18 +1,11 @@
-"""Patient records and the query renderings (the experimental conditions).
-
-A record is a dict:
-    patient_id, age, reproductive_stage, summary, facts[]
-A fact is a dict:
-    fact_id, system, type, text, date (YYYY-MM-DD)
-"""
+"""Patient record schema, validation and query renderings"""
 import json
 import re
 from pathlib import Path
 
 CONDITIONS = ["q", "raw", "summary", "selected", "oracle"]
 
-# Body-system tags. Cross-system links are defined on ICD-10 blocks (see data/links_source.json);
-# these coarser tags are what the 'selected' rendering shows the retriever.
+# body system tags shown in the selected rendering
 SYSTEMS = [
     "reproductive", "endocrine_metabolic", "skin_hair", "digestive", "mental_health",
     "sleep", "cardiovascular", "medications", "lifestyle", "respiratory", "musculoskeletal",
@@ -20,7 +13,7 @@ SYSTEMS = [
 ]
 FACT_TYPES = ["symptom", "diagnosis", "medication", "lab_result", "cycle_log", "history"]
 
-# The schema is a simplification of HL7 FHIR: each fact type corresponds to one resource.
+# simplified HL7 FHIR, one resource per fact type
 FHIR_RESOURCE = {
     "diagnosis": "Condition",
     "symptom": "Observation",
@@ -33,7 +26,7 @@ STAGES = ["reproductive", "pregnant", "perimenopausal", "postmenopausal"]
 
 
 def validate_record(r, ref_date="2026-11-01"):
-    """Return a list of problems with one record (empty if it is well formed)."""
+    """list of problems with one record"""
     out, pid = [], r.get("patient_id", "?")
     if r.get("reproductive_stage") not in STAGES:
         out.append(f"{pid}: unknown reproductive_stage {r.get('reproductive_stage')!r}")
@@ -73,7 +66,7 @@ def load_jsonl(path):
 
 
 def load_records(path):
-    """Return {patient_id: record}, checking the schema as it loads."""
+    """records by patient_id, schema checked on load"""
     records, problems = {}, []
     for r in load_jsonl(path):
         problems += validate_record(r)
@@ -96,16 +89,13 @@ def _tokens(text):
 
 
 def lexical_scores(question, facts):
-    """Word-overlap score for each fact. Stand-in when no embedding model is passed."""
+    """word overlap per fact, fallback when no model is given"""
     q = _tokens(question)
     return [len(q & _tokens(f["text"])) / (len(_tokens(f["text"])) or 1) for f in facts]
 
 
 def select_facts(question, record, k=3, model=None):
-    """Top-k facts by similarity to the question.
-
-    model: a SentenceTransformer (or anything with .encode). If None, uses word overlap.
-    """
+    """top-k facts by similarity to the question"""
     facts = record["facts"]
     if not facts:
         return []
@@ -120,7 +110,7 @@ def select_facts(question, record, k=3, model=None):
 
 
 def build_query(question, record, condition, k=3, model=None, relevant_fact_id=None):
-    """Render the text given to the retriever for one test item under one condition."""
+    """retriever input for one test item under one condition"""
     if condition == "q":
         return question
     if condition == "raw":

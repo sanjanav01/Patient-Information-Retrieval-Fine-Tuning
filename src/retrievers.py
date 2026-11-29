@@ -1,7 +1,4 @@
-"""Retrievers: BM25 (lexical baseline) and a dense bi-encoder.
-
-Both expose .search(queries, k) -> list of ranked passage_id lists.
-"""
+"""BM25 baseline and dense bi-encoder retrievers"""
 import re
 
 import numpy as np
@@ -31,17 +28,12 @@ class BM25Retriever:
 
 
 class DenseRetriever:
-    """Bi-encoder retrieval with sentence-transformers. Needs a GPU to be practical.
-
-    model_name can be a Hugging Face id (e.g. 'Qwen/Qwen3-Embedding-0.6B') or a path to a
-    fine-tuned checkpoint.
-    """
+    """sentence-transformers bi-encoder, takes a hub id or checkpoint path"""
 
     def __init__(self, corpus, model_name, batch_size=16, device=None):
         from sentence_transformers import SentenceTransformer
         self.model = SentenceTransformer(model_name, device=device)
-        # Always full precision. Some checkpoints load in half precision by default, and the
-        # base and fine-tuned models must be scored under the same numerics.
+        # full precision so base and fine-tuned models share numerics
         self.model.float()
         self.batch_size = batch_size
         self.ids = [p["passage_id"] for p in corpus]
@@ -49,7 +41,7 @@ class DenseRetriever:
             [passage_text(p) for p in corpus],
             batch_size=batch_size, normalize_embeddings=True, show_progress_bar=True,
         )
-        # Some models (Qwen3 Embedding among them) define a separate prompt for queries.
+        # some models define a separate query prompt
         prompts = getattr(self.model, "prompts", None) or {}
         self.query_prompt = "query" if "query" in prompts else None
 

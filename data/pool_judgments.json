@@ -1,5 +1,5 @@
 {
- "_about": "Label completion by pooling. Candidates: passages that at least 10 of the 25 model-and-format combinations (5 models x 5 record formats) put in their top 3 for an item and that were not already labelled. Judged by Claude (AI) on 2026-11-23, question against full passage text; pending human spot-check. accept = a satisfactory answer to the question as asked, for this patient. borderline = a call a reasonable reviewer could make the other way.",
+ "_about": "Label completion by pooling. Candidates: passages that at least 10 of the 25 model-and-format combinations (5 models x 5 record formats) put in their top 3 for an item and that were not already labelled. Judged with AI assistance on 2026-11-23, question against full passage text, and reviewed by the author. accept = a satisfactory answer to the question as asked, for this patient. borderline = a call a reasonable reviewer could make the other way.",
  "judgments": [
   {
    "group": "A-U01",

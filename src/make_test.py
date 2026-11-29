@@ -1,18 +1,4 @@
-"""Assemble the test set from the link inventory, the record plan and the written questions.
-
-Each linked question is asked of a base record (type B: the guideline passage is correct)
-and, where the link has a twin, of the twin record (type C: the generic passage is correct
-and the guideline passage is the lure). Unlinked questions (type A) are asked of a record
-with PCOS and of its near-miss twin; the same generic passage is correct for both.
-Named questions (type N) mention PCOS in the question itself and are asked of the same kind
-of pair; for both patients the guideline passage AND the generic passage are relevant.
-
-Reads   data/links.jsonl, data/record_plan.jsonl, data/questions_source.json, data/corpus.jsonl
-Writes  data/test.jsonl, data/test_review.md
-
-Usage:
-    python -m src.make_test
-"""
+"""Assemble the test set from the link inventory, record plan and questions"""
 import argparse
 import json
 from collections import Counter, defaultdict
@@ -75,8 +61,7 @@ def main():
                               "gold_passage_ids": generic, "contrast_passage_ids": [hub],
                               "relevant_fact_ids": [], "near_miss_kind": twin["near_miss_kind"]})
 
-    # Unlinked questions use records whose only linking fact is the PCOS diagnosis, so no other
-    # fact in the record (a medicine, a pregnancy) can make a guideline passage relevant.
+    # unlinked items use records whose only linking fact is the PCOS diagnosis
     pool = [b for lid in links for b in bases[lid]
             if b["has_hub"] and len(b["linking_fact_ids"]) == 1 and b["patient_id"] in twin_of]
     for j, u in enumerate(qs["unlinked"]):
@@ -89,8 +74,7 @@ def main():
                           "gold_passage_ids": u["gold_ids"], "contrast_passage_ids": [],
                           "relevant_fact_ids": [], "near_miss_kind": rec["near_miss_kind"]})
 
-    # Named-PCOS control questions: the question itself mentions PCOS, so the record should not
-    # change what is retrieved. Both the guideline passage and the generic passage are wanted.
+    # named PCOS controls: guideline and generic passage both wanted
     for j, u in enumerate(qs.get("named", [])):
         for pid in u["guideline_ids"] + u["generic_ids"]:
             if pid not in by_id:

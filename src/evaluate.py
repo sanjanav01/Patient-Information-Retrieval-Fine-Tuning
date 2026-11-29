@@ -1,27 +1,4 @@
-"""Evaluate a retriever on the test set under each query condition.
-
-Test items sit on a two-by-two grid (the `cell` field):
-
-                         topic has a guideline link     topic has no link
-  linking fact present   B  linked_fact_present         A  unlinked_pcos
-  linking fact absent    C  linked_fact_absent          A  unlinked_nearmiss
-
-Metrics, per condition:
-  recall@1, recall@5, mrr@10, ndcg@10   rank of the best correct passage
-  prefers_correct                       B and C only: is the correct passage ranked above the
-                                        contrasting one (guideline vs generic)? This is the
-                                        direct measure of "did the model read the record".
-  overlink                              C only: the guideline passage outranks the generic one
-                                        for a patient who lacks the linking fact.
-  generic@5, both@5                     N only (questions that name PCOS): a generic passage is in
-                                        the top 5; a guideline AND a generic passage are both in
-                                        the top 5. For N items recall@5 refers to the guideline.
-
-Usage:
-    python -m src.evaluate --retriever bm25 --out results/pilot_bm25.csv
-    python -m src.evaluate --retriever dense --model Qwen/Qwen3-Embedding-0.6B \
-        --out results/pilot_dense.csv
-"""
+"""Evaluate a retriever on the test set under each query condition"""
 import argparse
 import json
 import math
@@ -37,7 +14,7 @@ METRICS = ["recall@1", "recall@5", "mrr@10", "ndcg@10", "prefers_correct", "over
 
 
 def best_rank(ids, ranked_pos):
-    """1-based rank of the best-placed passage among ids (None if ids is empty)."""
+    """1-based rank of the best placed passage among ids"""
     ranks = [ranked_pos[i] for i in ids if i in ranked_pos]
     return min(ranks) if ranks else None
 
@@ -106,7 +83,7 @@ def summarise(per_item, by):
 
 
 def run_eval(corpus, records, test, retriever, conditions, select_model=None):
-    """Return (per-item DataFrame, summary by condition and type)."""
+    """return per-item frame and summary by condition and type"""
     rows = []
     for cond in conditions:
         queries = [
@@ -154,7 +131,7 @@ def main():
         retriever, select_model = BM25Retriever(corpus), None
     else:
         retriever = DenseRetriever(corpus, args.model, batch_size=args.batch_size)
-        select_model = retriever.model  # the same model picks facts for 'selected'
+        select_model = retriever.model  # base model picks facts for the selected format
         if args.select_model and args.select_model != args.model:
             from sentence_transformers import SentenceTransformer
             select_model = SentenceTransformer(args.select_model).float()

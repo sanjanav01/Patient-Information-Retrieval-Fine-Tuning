@@ -1,24 +1,4 @@
-"""Recompute scores from the saved top-5 lists, with and without the completed labels.
-
-Inputs
-  results/ranks_all.csv     one line per run x record format x item:
-                            run;condition;item_id;gold_rank;contrast_rank;top5
-                            (top5 = line numbers in data/corpus.jsonl; printed by notebook 04)
-  data/test.jsonl           the test items and their original correct passages
-  data/pool_judgments.json  label completion: extra passages judged acceptable
-
-Outputs
-  results/rescored.csv          every run x format x item type, original and completed labels
-  results/rescored_by_cell.csv  the same by grid cell and link split
-  results/rescored_items.csv    per item (completed labels), for error analysis
-
-No GPU needed. Label completion can only add correct passages, so a score can rise or stay
-the same, never fall. A passage is only ever added if it was judged; it does not have to have
-been retrieved by the run being scored.
-
-Usage:
-    python -m src.rescore
-"""
+"""Recompute scores from saved top-5 lists with original and completed labels"""
 import csv
 import json
 from collections import defaultdict
@@ -30,14 +10,14 @@ METRICS = ["recall@1", "recall@5", "prefers_correct", "generic@5", "both@5"]
 
 
 def load_pooled(path="data/pool_judgments.json"):
-    """item_id -> (extra correct passages, extra 'also' passages for named questions)."""
+    """item_id to extra correct passages from pooled judgments"""
     extra = {}
     for j in json.loads(Path(path).read_text(encoding="utf-8"))["judgments"]:
         if not j["accept"]:
             continue
         for item_id in j["items"]:
             is_named = item_id.startswith("N-")
-            # named questions keep two lists: guideline passages and general passages
+            # named questions keep guideline and general lists
             extra.setdefault(item_id, (set(), set()))[1 if (is_named and j["layer"] != "hub") else 0].add(j["passage_id"])
     return extra
 
@@ -97,6 +77,12 @@ def main():
 
     aggregate(["labels", "run", "condition", "type"], "results/rescored.csv")
     aggregate(["labels", "run", "condition", "cell", "link_split"], "results/rescored_by_cell.csv")
+    # base model under completed labels, input for figures 1-2
+    with open("results/rescored.csv") as fh, open("results/base_completed.csv", "w", newline="") as out:
+        w = csv.writer(out)
+        for i, r in enumerate(csv.reader(fh)):
+            if i == 0 or (r[0] == "completed" and r[1] == "base"):
+                w.writerow(r[2:])
     with open("results/rescored_items.csv", "w", newline="") as fh:
         cols = ["run", "condition", "item_id", "cell", "link_split", "near_miss_kind",
                 "best_rank", "recall@5", "prefers_correct", "generic@5", "both@5"]
