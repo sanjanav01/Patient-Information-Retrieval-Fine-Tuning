@@ -7,7 +7,6 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import pandas as pd
 
-# colour fixed by item type, hatching for greyscale
 TYPES = {
     "B": ("Linked topic, linking fact present", "#2a78d6", ""),
     "C": ("Linked topic, twin record (no PCOS)", "#eb6834", "///"),
@@ -21,7 +20,7 @@ CONDITIONS = {
     "oracle": "Linking facts\n(upper bound)",
 }
 INK, MUTED, GRID, SURFACE = "#0b0b0b", "#52514e", "#e4e3df", "#ffffff"
-N_PREFERENCE = 45   # items of each type that have both a guideline and a generic passage
+N_PREFERENCE = 45
 
 
 def wilson(p, n, z=1.96):
@@ -91,12 +90,10 @@ def main():
     args = ap.parse_args()
     out_dir = Path(args.out)
     out_dir.mkdir(parents=True, exist_ok=True)
-    # figs 1-2 use completed labels, fig 3 the original labels to match the BM25 run
     dense, bm25 = pd.read_csv(args.dense), pd.read_csv(args.bm25)
     dense_original = pd.read_csv(args.dense_original)
     conds = list(CONDITIONS)
 
-    # fig 1: recall@5 by record format and item type
     fig, ax = plt.subplots(figsize=(7.2, 3.6))
     grouped_bars(ax, dense, "recall@5", ["B", "C", "A"], conds)
     style(ax, "Correct passage in top 5 (%)")
@@ -106,7 +103,6 @@ def main():
     fig.subplots_adjust(bottom=0.22)
     save(fig, out_dir, "fig1_baseline_recall")
 
-    # fig 2: preference for the right kind of passage
     fig, ax = plt.subplots(figsize=(7.2, 3.6))
     grouped_bars(ax, dense, "prefers_correct", ["B", "C"], conds, n_override=N_PREFERENCE)
     ax.axhline(50, color=MUTED, linewidth=0.8, linestyle=(0, (4, 3)), zorder=1)
@@ -120,7 +116,6 @@ def main():
     fig.subplots_adjust(bottom=0.22)
     save(fig, out_dir, "fig2_baseline_preference")
 
-    # fig 3: keyword search vs embedding model
     fig, axes = plt.subplots(1, 2, figsize=(7.2, 3.4), sharey=True)
     for ax, (df, name) in zip(axes, ((bm25, "Keyword search (BM25)"), (dense_original, "Embedding model (Qwen3 0.6B)"))):
         grouped_bars(ax, df, "recall@5", ["B", "C", "A"], ["q", "raw"])

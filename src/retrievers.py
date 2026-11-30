@@ -33,7 +33,6 @@ class DenseRetriever:
     def __init__(self, corpus, model_name, batch_size=16, device=None):
         from sentence_transformers import SentenceTransformer
         self.model = SentenceTransformer(model_name, device=device)
-        # full precision so base and fine-tuned models share numerics
         self.model.float()
         self.batch_size = batch_size
         self.ids = [p["passage_id"] for p in corpus]
@@ -41,7 +40,6 @@ class DenseRetriever:
             [passage_text(p) for p in corpus],
             batch_size=batch_size, normalize_embeddings=True, show_progress_bar=True,
         )
-        # some models define a separate query prompt
         prompts = getattr(self.model, "prompts", None) or {}
         self.query_prompt = "query" if "query" in prompts else None
 

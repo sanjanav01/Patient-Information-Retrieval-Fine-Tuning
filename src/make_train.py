@@ -32,7 +32,6 @@ def main():
     train_q = json.loads(Path("data/train_questions_source.json").read_text(encoding="utf-8"))["linked"]
     generic_gold = test_src["generic_gold"]
 
-    # passages training must never touch
     forbidden = set()
     for l in links.values():
         if l["split"] == "heldout":
@@ -56,7 +55,6 @@ def main():
 
     rows = []
 
-    # B and C: linked questions on base and twin records
     for p in plan:
         lid = p["primary_link"]
         link = links[lid]
@@ -73,7 +71,6 @@ def main():
                          "question": q, "patient_id": p["patient_id"],
                          "positive_id": pos, "negative_ids": negs})
 
-    # A: heading questions from neighbour pages
     link_passages = set()
     for l in links.values():
         link_passages |= {l["gold_passage_id"], *l["generic_passage_ids"]}
@@ -97,7 +94,6 @@ def main():
                          "question": q, "patient_id": patient,
                          "positive_id": pid, "negative_ids": []})
 
-    # leakage checks
     for r in rows:
         for pid in [r["positive_id"], *r["negative_ids"]]:
             if pid not in by_id:

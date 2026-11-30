@@ -5,7 +5,6 @@ import re
 from pathlib import Path
 
 
-# OWH PCOS page excluded, it restates links the guideline covers
 EXCLUDE_STEMS = {"owh_a_z_topics_polycystic_ovary_syndrome"}
 
 
@@ -102,14 +101,13 @@ def main():
     rows = []
     pages = [(f, *read_page(f)) for f in files]
     real = [p for p in pages if not p[1].upper().startswith("PLACEHOLDER") and any(l.strip() for l in p[4])]
-    pages = real or pages  # placeholders only when no real pages exist
+    pages = real or pages
     for f, source, url, layer, lines in pages:
         k = 0
         first_row = len(rows)
         for heading, paras in split_sections(lines):
             for text in pack(paras, args.max_words, args.min_words):
                 rows.append({
-                    # ids from file name so new sources never renumber others
                     "passage_id": f"{f.stem}_{k:03d}",
                     "layer": layer,
                     "source": source,

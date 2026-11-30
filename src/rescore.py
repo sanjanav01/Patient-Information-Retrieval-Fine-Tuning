@@ -17,7 +17,6 @@ def load_pooled(path="data/pool_judgments.json"):
             continue
         for item_id in j["items"]:
             is_named = item_id.startswith("N-")
-            # named questions keep guideline and general lists
             extra.setdefault(item_id, (set(), set()))[1 if (is_named and j["layer"] != "hub") else 0].add(j["passage_id"])
     return extra
 
@@ -77,7 +76,6 @@ def main():
 
     aggregate(["labels", "run", "condition", "type"], "results/rescored.csv")
     aggregate(["labels", "run", "condition", "cell", "link_split"], "results/rescored_by_cell.csv")
-    # base model under completed labels, input for figures 1-2
     with open("results/rescored.csv") as fh, open("results/base_completed.csv", "w", newline="") as out:
         w = csv.writer(out)
         for i, r in enumerate(csv.reader(fh)):

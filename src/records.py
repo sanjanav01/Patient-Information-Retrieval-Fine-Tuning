@@ -5,7 +5,6 @@ from pathlib import Path
 
 CONDITIONS = ["q", "raw", "summary", "selected", "oracle"]
 
-# body system tags shown in the selected rendering
 SYSTEMS = [
     "reproductive", "endocrine_metabolic", "skin_hair", "digestive", "mental_health",
     "sleep", "cardiovascular", "medications", "lifestyle", "respiratory", "musculoskeletal",
@@ -13,14 +12,13 @@ SYSTEMS = [
 ]
 FACT_TYPES = ["symptom", "diagnosis", "medication", "lab_result", "cycle_log", "history"]
 
-# simplified HL7 FHIR, one resource per fact type
 FHIR_RESOURCE = {
     "diagnosis": "Condition",
     "symptom": "Observation",
     "lab_result": "Observation",
     "cycle_log": "Observation",
     "medication": "MedicationStatement",
-    "history": "Observation",          # social / past history
+    "history": "Observation",
 }
 STAGES = ["reproductive", "pregnant", "perimenopausal", "postmenopausal"]
 

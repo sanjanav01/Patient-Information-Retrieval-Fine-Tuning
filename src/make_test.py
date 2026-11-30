@@ -61,7 +61,6 @@ def main():
                               "gold_passage_ids": generic, "contrast_passage_ids": [hub],
                               "relevant_fact_ids": [], "near_miss_kind": twin["near_miss_kind"]})
 
-    # unlinked items use records whose only linking fact is the PCOS diagnosis
     pool = [b for lid in links for b in bases[lid]
             if b["has_hub"] and len(b["linking_fact_ids"]) == 1 and b["patient_id"] in twin_of]
     for j, u in enumerate(qs["unlinked"]):
@@ -74,7 +73,6 @@ def main():
                           "gold_passage_ids": u["gold_ids"], "contrast_passage_ids": [],
                           "relevant_fact_ids": [], "near_miss_kind": rec["near_miss_kind"]})
 
-    # named PCOS controls: guideline and generic passage both wanted
     for j, u in enumerate(qs.get("named", [])):
         for pid in u["guideline_ids"] + u["generic_ids"]:
             if pid not in by_id:

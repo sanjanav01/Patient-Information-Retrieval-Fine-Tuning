@@ -87,10 +87,10 @@ src/
   make_figures.py     figures 1-3 (baseline)
   make_figures_ft.py  figures 4-6 (fine-tuning)
 notebooks/
-  00_setup_colab.ipynb         GPU check, clone, install, smoke test
-  01_pilot_eval.ipynb          BM25 and the base model on the test set
-  03_finetune_resumable.ipynb  base evaluation and fine-tuning, seed 13
-  04_more_seeds.ipynb          seeds 21 and 34 for the raw and summary formats
+  setup_colab.ipynb            GPU check, clone, install, smoke test
+  pilot_eval.ipynb             BM25 and the base model on the test set
+  finetune_resumable.ipynb     base evaluation and fine-tuning, seed 13
+  more_seeds.ipynb             seeds 21 and 34 for the raw and summary formats
 data/      link inventory, records, questions, test and training sets, label judgments
 results/   evaluation summaries and per-item ranks
 figures/   paper figures (png and pdf)

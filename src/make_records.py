@@ -7,7 +7,7 @@ from pathlib import Path
 
 from .records import load_jsonl, validate_record
 
-REF_DATE = date(2026, 11, 1)   # reference date, no fact is dated after it
+REF_DATE = date(2026, 11, 1)
 
 
 def days_ago(rng, lo, hi):
@@ -44,7 +44,7 @@ def summarise(record):
 def build_pair(pid, link, fillers_pool, near_misses, rng):
     """return base record, twin record or None, plan rows"""
     stage, age = stage_and_age(link, rng)
-    slots = []  # (role, fact dict without id)
+    slots = []
     hub = next((f for f in link["record_facts"] if f["text"].startswith("Diagnosed with polycystic")), None)
     if hub:
         slots.append(("hub", {**hub, "date": days_ago(rng, 365, min(6 * 365, (age - 16) * 365))}))
@@ -109,18 +109,18 @@ def main():
     fillers = list(bank["fillers"])
     rng.shuffle(fillers)
     cut = round(len(fillers) * 0.3)
-    test_fillers, train_fillers = fillers[:cut], fillers[cut:]   # no filler appears in both
+    test_fillers, train_fillers = fillers[:cut], fillers[cut:]
 
     test, train, plan = [], [], []
     n = 0
-    for link in links:                       # test: every link, train and held-out alike
+    for link in links:
         for _ in range(args.test_per_link):
             n += 1
             base, twin, rows = build_pair(f"te{n:03d}", link, test_fillers, bank["near_miss"], rng)
             test += [base] + ([twin] if twin else [])
             plan += [{**r, "split": "test", "link_split": link["split"]} for r in rows]
 
-    train_links = [l for l in links if l["split"] == "train"]   # held-out links never train
+    train_links = [l for l in links if l["split"] == "train"]
     for i in range(args.n_train):
         link = train_links[i % len(train_links)]
         base, twin, rows = build_pair(f"tr{i + 1:04d}", link, train_fillers, bank["near_miss"], rng)

@@ -91,7 +91,7 @@ def run_eval(corpus, records, test, retriever, conditions, select_model=None):
                         relevant_fact_id=it.get("relevant_fact_ids"))
             for it in test
         ]
-        ranked_lists = retriever.search(queries, k=len(corpus))   # full ranking
+        ranked_lists = retriever.search(queries, k=len(corpus))
         for it, ranked in zip(test, ranked_lists):
             rows.append({
                 "condition": cond, "item_id": it["item_id"], "type": it["type"],
@@ -131,7 +131,7 @@ def main():
         retriever, select_model = BM25Retriever(corpus), None
     else:
         retriever = DenseRetriever(corpus, args.model, batch_size=args.batch_size)
-        select_model = retriever.model  # base model picks facts for the selected format
+        select_model = retriever.model
         if args.select_model and args.select_model != args.model:
             from sentence_transformers import SentenceTransformer
             select_model = SentenceTransformer(args.select_model).float()

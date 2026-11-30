@@ -15,7 +15,6 @@ from bs4 import BeautifulSoup
 
 UA = {"User-Agent": "ml-mlp-final-project/0.1 (student research; contact via GitHub sanjanav01)"}
 
-# hub: guideline paper
 PMCID = "PMC10477934"
 HUB_XML = f"https://www.ebi.ac.uk/europepmc/webservices/rest/{PMCID}/fullTextXML"
 HUB_SOURCE = ("Teede et al. (2023). Recommendations from the 2023 International Evidence-based "
@@ -23,10 +22,10 @@ HUB_SOURCE = ("Teede et al. (2023). Recommendations from the 2023 International 
               "Human Reproduction 38(9). CC BY-NC 4.0")
 HUB_URL = "https://doi.org/10.1093/humrep/dead156"
 
-REC_ID = re.compile(r"^\d+(\.\d+){2,3}\.?$")        # 1.8.1, 2.6.1.1, 4.4.4.
-SEC_ID = re.compile(r"^(\d+\.\d+)\s+(\S.*)$")         # 1.8 Cardiovascular disease risk
-SUB_ID = re.compile(r"^(\d+\.\d+\.\d+)\s+(\S.*)$")   # 2.6.1 Information resources
-TOP_ID = re.compile(r"^(\d+)\s+(\S.*)$")              # 1 Screening, diagnostic ...
+REC_ID = re.compile(r"^\d+(\.\d+){2,3}\.?$")
+SEC_ID = re.compile(r"^(\d+\.\d+)\s+(\S.*)$")
+SUB_ID = re.compile(r"^(\d+\.\d+\.\d+)\s+(\S.*)$")
+TOP_ID = re.compile(r"^(\d+)\s+(\S.*)$")
 REC_TYPES = {"EBR", "CR", "PP"}
 
 
@@ -45,7 +44,7 @@ def parse_guideline_xml(xml_text):
             cells = [c for c in cells if c]
             if not cells:
                 continue
-            if not started:  # skip to the table header
+            if not started:
                 started = cells[0].upper().startswith("NO") and "RECOMMENDATION" in " ".join(cells).upper()
                 continue
             rec_idx = next((i for i, c in enumerate(cells[:2]) if REC_ID.match(c)), None)
@@ -54,9 +53,9 @@ def parse_guideline_xml(xml_text):
                 rest = cells[(rec_idx + 1) if rec_idx is not None else 0:]
                 rtype = next((c for c in rest if c in REC_TYPES), "")
                 body = [c for c in rest if c not in REC_TYPES]
-                text = max(body, key=len) if body else ""  # grade cells are short
+                text = max(body, key=len) if body else ""
                 if rec_no and not rtype and len(text) < 120 and rec_no.count(".") == 2:
-                    lines += [f"### {rec_no} {text}", ""]   # numbered sub-heading, e.g. 2.6.1
+                    lines += [f"### {rec_no} {text}", ""]
                     continue
                 if text:
                     label = " ".join(x for x in (rec_no, f"({rtype})" if rtype else "") if x)
@@ -78,7 +77,6 @@ def parse_guideline_xml(xml_text):
                 m = TOP_ID.match(joined)
                 lines += [f"# {m.group(1)} {m.group(2)}", ""]
             elif len(cells) == 1:
-                # General principles opens a chapter, other single cells are sub-headings
                 level = "##" if joined.lower().startswith("general principles") else "###"
                 lines += [f"{level} {joined}", ""]
     return "\n".join(lines), n_recs
@@ -87,7 +85,7 @@ def parse_guideline_xml(xml_text):
 def fetch_hub(raw_dir):
     r = requests.get(HUB_XML, headers=UA, timeout=60)
     r.raise_for_status()
-    (raw_dir / "_pcos_guideline.xml").write_text(r.text, encoding="utf-8")  # kept for debugging
+    (raw_dir / "_pcos_guideline.xml").write_text(r.text, encoding="utf-8")
     md, n = parse_guideline_xml(r.text)
     out = raw_dir / "pcos_guideline.md"
     out.write_text(f"source: {HUB_SOURCE}\nurl: {HUB_URL}\nlayer: hub\n\n{md}\n", encoding="utf-8")
@@ -99,11 +97,9 @@ def fetch_hub(raw_dir):
             "source": HUB_SOURCE, "n_recommendations": n}
 
 
-# neighbours: womenshealth.gov
 OWH = "https://www.womenshealth.gov"
 OWH_INDEX = f"{OWH}/a-z-topics"
 
-# pages confirmed to exist
 SEED_URLS = [
     f"{OWH}/a-z-topics/polycystic-ovary-syndrome",
     f"{OWH}/a-z-topics/depression",
@@ -118,7 +114,6 @@ SEED_URLS = [
     f"{OWH}/heart-disease-and-stroke/heart-disease/heart-disease-risk-factors/health-conditions",
 ]
 
-# extra topics matched on A-Z index link text
 INDEX_KEYWORDS = [
     "anxiety", "diabetes", "sleep", "heart disease", "healthy weight", "overweight",
     "eating disorder", "anorexia", "bulimia", "binge", "body image", "menopause",
@@ -127,8 +122,8 @@ INDEX_KEYWORDS = [
     "healthy eating", "physical activity", "stress and your health",
 ]
 EXCLUDE = ["caregiver", "migraine"]
-LANDING_WORDS = 400      # shorter pages are treated as landing pages and expanded
-MAX_CHILDREN = 8         # sub-pages followed per landing page
+LANDING_WORDS = 400
+MAX_CHILDREN = 8
 
 SKIP_HEADINGS = re.compile(
     r"^(sources?|references?|did we answer your question|more information|"
@@ -154,9 +149,9 @@ def html_to_markdown(html):
                 lines += ["#" * int(el.name[1]) + " " + text, ""]
         elif not skipping:
             if el.name == "li" and el.find(["p", "li"]):
-                continue  # nested content is emitted by its own element
+                continue
             if re.match(r"^\d+\.?\s+\S.*\(\d{4}\)", text):
-                continue  # numbered citation
+                continue
             lines += [("- " if el.name == "li" else "") + text, ""]
     return title, "\n".join(lines)
 
@@ -197,7 +192,7 @@ def index_links():
 
 def fetch_neighbours(raw_dir, pause=1.0):
     for old in raw_dir.glob("owh_*.md"):
-        old.write_text("", encoding="utf-8")  # emptied, then skipped by the chunker
+        old.write_text("", encoding="utf-8")
     urls = {u: "seed" for u in SEED_URLS}
     try:
         for u, text in index_links().items():

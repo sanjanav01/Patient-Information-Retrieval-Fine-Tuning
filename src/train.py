@@ -16,7 +16,6 @@ def build_examples(train, records, corpus, condition, selector=None, seed=13):
     rng = random.Random(seed)
     by_id = {p["passage_id"]: p for p in corpus}
     used = {r["positive_id"] for r in train} | {n for r in train for n in r["negative_ids"]}
-    # random negatives only from training passages, nothing reserved for test
     pool = sorted(used)
     out = []
     for r in train:
@@ -67,14 +66,12 @@ def main():
     corpus = load_jsonl(args.corpus)
 
     model = SentenceTransformer(args.base_model)
-    # float32 weights, bf16 default breaks AMP and hides small updates
     model.float()
     if torch.cuda.is_available():
         print(f"GPU {torch.cuda.get_device_name(0)}, "
               f"{torch.cuda.get_device_properties(0).total_memory / 1e9:.1f} GB; "
               f"weights {next(model.parameters()).dtype}; mini-batch {args.mini_batch_size}; "
               f"mixed precision {'off' if args.no_fp16 else 'fp16'}", flush=True)
-    # base model selects facts so selection matches at evaluation
     selector = model if args.condition == "selected" else None
     examples = build_examples(train, records, corpus, args.condition, selector, args.seed)
     dataset = Dataset.from_list(examples)
@@ -118,7 +115,7 @@ def main():
     if not math.isfinite(result.training_loss):
         raise SystemExit("training loss is not a number; rerun with --no-fp16")
 
-    model.max_seq_length = original_max_len       # evaluate with the same limit as the base model
+    model.max_seq_length = original_max_len
     model.save(args.out)
     config = {**vars(args), "n_examples": len(dataset), "train_loss": result.training_loss,
               "loss": "CachedMultipleNegativesRankingLoss", "warmup_ratio": 0.1,

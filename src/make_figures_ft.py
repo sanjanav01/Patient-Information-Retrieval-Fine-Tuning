@@ -10,7 +10,6 @@ from matplotlib.patches import Patch
 
 from .make_figures import INK, MUTED, SURFACE, save, style
 
-# colour follows item type, named questions take a fourth hue
 HUE = {"B": "#2a78d6", "C": "#eb6834", "A": "#1baf7a", "N": "#6250d6"}
 FORMATS = {"raw": "Raw record", "summary": "Summary"}
 SEED_RUNS = lambda fmt: [f"ft_{fmt}", f"ft_{fmt}_seed21", f"ft_{fmt}_seed34"]
@@ -63,7 +62,6 @@ def main():
                     & (by_cell.link_split == split)]
         return float(r[metric].iloc[0])
 
-    # fig 4: base vs fine-tuned by item type
     groups = [("B", "Linked topic,\nfact present\n(n = 87)"), ("C", "Linked topic,\ntwin record\n(n = 45)"),
               ("A", "Unlinked\ntopic\n(n = 48)")]
     fig, axes = plt.subplots(1, 2, figsize=(7.2, 3.3), sharey=True)
@@ -82,7 +80,6 @@ def main():
     save(fig, out, "fig4_finetune_recall")
     plt.close(fig)
 
-    # fig 5: training links vs held-out links
     cells = [("linked_fact_present", "train", "B", "Linked\nseen links\n(n = 63)"),
              ("linked_fact_present", "heldout", "B", "Linked\nheld-out\n(n = 24)"),
              ("linked_fact_absent", "train", "C", "Twin\nseen links\n(n = 33)"),
@@ -109,7 +106,6 @@ def main():
     save(fig, out, "fig5_seen_vs_heldout")
     plt.close(fig)
 
-    # fig 6: questions that name PCOS
     measures = [("recall@5", "Guideline passage\nin top 5"), ("generic@5", "General passage\nin top 5"),
                 ("both@5", "Both\nin top 5")]
     fig, axes = plt.subplots(1, 2, figsize=(7.2, 3.3), sharey=True)

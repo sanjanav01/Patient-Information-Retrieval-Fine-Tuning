@@ -70,13 +70,12 @@ def main():
             "example_question": link["example_question"],
             "gold_passage_id": gold_ids[0] if gold_ids else None,
             "support_recs": link["support_recs"],
-            "generic_passage_ids": generic,     # fallback passage without the record
+            "generic_passage_ids": generic,
             "mentions_pcos": [g for g in generic if re.search(r"pcos|polycystic", by_id[g]["text"], re.I)],
             "reviewed": False,
         }
         rows.append(row)
 
-    # held-out link must not share its gold passage with a training link
     train_gold = {r["gold_passage_id"] for r in rows if r["split"] == "train"}
     for r in rows:
         if r["split"] == "heldout" and r["gold_passage_id"] in train_gold:
